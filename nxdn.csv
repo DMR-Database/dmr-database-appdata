@@ -495,7 +495,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 505,KB4FHP,Joseph,Lake Wales,Florida,United States
 506,VU3WXH,Vineesh,Kollam,Kerala,India
 507,KB2JYN,Antonio,Bronx,New York,United States
-508,KC2TZA,Steven J,Melbourne,Florida,United States
+508,KC2TZA,Steven,Palm Bay,Florida,United States
 509,N0KQG,Steven,Lathrop,Missouri,United States
 510,K4KSA,Steven J,Seminole,Florida,United States
 511,K4KSA,Steven J,Seminole,Florida,United States
@@ -1324,7 +1324,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1351,XE2MCC,Guillermo,Durango,Durango,Mexico
 1352,DK9CZ,Hermann,Unterostendorf,Bayern,Germany
 1353,K4QY,Andrew,Ponte Vedra Beach,Florida,United States
-1354,M1NER,Andy Taylor,Whittlesey,England,United Kingdom
+1354,M1NER,Andy,Whittlesey,England,United Kingdom
 1355,WR5G,Jerry,Peoria,Arizona,United States
 1356,NR4R,Michael,Dyersburg,Tennessee,United States
 1357,PY2AAN,ALESSANDRO,Sertaozinho Sp,Sao Paulo,Brazil
@@ -5197,7 +5197,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 5316,K9AWM,Andrew W,Washington,Indiana,United States
 5317,WB6DIK,Richard,PALM DESERT,California,United States
 5318,N7PRC,Dan,Prescott,Arizona,United States
-5319,VE3WJX,William,Kitchener,Ontario,Canada
+5319,VE3WJX,Bill,Kitchener,Ontario,Canada
 5320,SP8ZAL,Bernd,Grodkow,opolskie,Poland
 5322,YU5KOS,Marinko,Sombor,All Regions,Serbia
 5323,TA3VAY,Orhan,Balikesir,Aegean Region,Turkiye
@@ -10022,7 +10022,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 10229,CD2VGK,David,Quillota,Valparaiso,Chile
 10230,KJ5LFD,Donna,Romance,Arkansas,United States
 10232,R0WBT,Andrei,Beya Khakassia,All Regions,Russia
-10233,K5CID,James,Jackson,Mississippi,United States
 10234,VE3JO,Randy,Stratford,Ontario,Canada
 10235,N9MTS,Daniel,Milwaukee,Wisconsin,United States
 10236,R1PBH,Arsen,None,All Regions,Russia
@@ -10166,7 +10165,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 10375,JR5YDB,Tosachobosaihamclub,Kochi Tosacho,Shikoku,Japan
 10376,EA5ITS,Marcos,Ribera De Molina,Murcia,Spain
 10377,AA6LL,Jun,Torrance,California,United States
-10378,JE6LSA,Shinichi,Miyazaki City  Miyazaki,Kyushu,Japan
+10378,JE6LSA,Shinichi,Miyazaki City,Kyushu,Japan
 10379,CE8WDB,Rodrigo,Punta Arenas,Magallanes,Chile
 10380,VK3FTP,Tim,Kalkallo,Victoria,Australia
 10381,DK2JH,Bernd,Hemer,,Germany
@@ -11896,7 +11895,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 12140,VK4XM,Ben,Pitt Town,New South Wales,Australia
 12141,DO3DL,Markus,Herne,Nordrhein-Westfalen,Germany
 12142,M7HPQ,Martin,Birmingham,England,United Kingdom
-12143,PD0AAE,Frank,Rijswijk,Zuid-Holland,Netherlands
+12143,PD8FK,Frank,Rijswijk,Zuid-Holland,Netherlands
 12144,9V1CX,PANG,SINGAPORE,Singapore,Singapore
 12145,TA2DGU,DOGU,ANKARA,Central Anatolia Region,Turkiye
 12146,PU1PHS,Paulo,Teresopolis,Rio de Janeiro,Brazil
@@ -12055,7 +12054,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 12303,HZ1ZH,Maan,JEDDAH,Makkah,Saudi Arabia
 12304,IK1JGS,Massimo,Cairo Montenotte,Piedmont  Liguria  Aosta,Italy
 12305,KJ5MLZ,Ezra,Belle Chasse,Louisiana,United States
-12306,W7IF,Dick,Spokane Valley,Washington,United States
+12306,W7IF,Richard,Spokane Valley,Washington,United States
 12307,TA6UNT,Ihsan,samsun,Black Sea Region,Turkiye
 12308,KR4BKZ,Chris,Piedmont,South Carolina,United States
 12309,ON4VMA,Martin,Brugge,West-Vlaanderen,Belgium
@@ -12929,7 +12928,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 13188,K0WHO,Kenneth,Phoenix,Arizona,United States
 13189,N9USO,Bruce,Morton,Illinois,United States
 13190,AK6QN,Chuck,Oceanside,California,United States
-13191,N1EDX,Eddie,Reno,Nevada,United States
+13191,W7IS,Eddie,Reno,Nevada,United States
 13194,PA3OZB,John,LINSCHOTEN,Utrecht,Netherlands
 13195,TB1DVT,Volktyurk,Istanbul,Marmara Region,Turkiye
 13196,M0LII,Daniel,London,England,United Kingdom
@@ -14181,6 +14180,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 14465,CD2IYA,Jose,San Antonio,Valparaiso,Chile
 14466,OK1MIT,Mirek,Slatinany,Pardubice Region,Czech Republic
 14467,K4DBC,James,Pinetta,Florida,United States
+14468,TA2THB,Tunchakan,Istanbul,Marmara Region,Turkiye
 14470,KG5IE,Billy,Denton,Texas,United States
 14471,KD2OVM,Axel,Brooklyn,New York,United States
 14472,KR4MCE,Jesse,Indian Land,South Carolina,United States
@@ -17958,8 +17958,48 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 18288,N2RSR,Peter,Cape Coral,Florida,United States
 18289,KF6FJD,Michael,Cape Coral,Florida,United States
 18290,VK3EI,Lino,Balwyn North,Victoria,Australia
+18291,KJ4KFW,Ron,Clifton Forge,Virginia,United States
+18292,AE5JI,Richard,Helotes,Texas,United States
+18293,VA5IW,Patrick,Rabbit Lake,Saskatchewan,Canada
+18294,N0AGR,Zed,Lincoln,Nebraska,United States
+18295,KD7JL,Jerry,Meridian,Idaho,United States
+18296,SP3KCJ,Jacek,Wagrowiec,wielkopolskie,Poland
+18297,EA8DOW,Hans,Icod Tenerife,Santa Cruz de Tenerife,Spain
+18298,ON7GD,Daniel,Lillois-Witterzee,Wal. Brabant,Belgium
+18299,JH3VKI,Yoshihito,Kyoto City,Kinki,Japan
+18300,ON3PN,Pascal,Bulskamp,West-Vlaanderen,Belgium
+18301,TA3IOS,Onuralp,Manisa,Aegean Region,Turkiye
+18302,NT5PH,Pat,Dallas,Texas,United States
+18303,KJ5IEB,Benjamin,Edmond,Oklahoma,United States
+18304,K8CAG,Cody,Swanton,Ohio,United States
+18305,N8EYF,Jack,Cape Coral,Florida,United States
+18306,KJ5EOA,James,Dewey,Oklahoma,United States
+18307,N5NRM,Norman,Bullhead City,Arizona,United States
+18308,N1DZR,Jay,Suffield,Connecticut,United States
+18309,K3HIN,Louis,Punta Gorda,Florida,United States
+18310,KF0TMS,Charles,Wentzville,Missouri,United States
+18311,G0VPY,Eric,Tunbridge Wells,England,United Kingdom
+18312,EA5JIF,Belen,Castellon,Castellon,Spain
+18313,K5DVM,Daniel,Lewisville,Texas,United States
 18314,K9JTV,Jeff,Martinsville,Indiana,United States
 18315,F0DXQ,Halim,Vernon,,France
+18316,IU5IWS,Giampiero,Grosseto,Tuscany,Italy
+18317,KO6KOE,John,Redondo Beach,California,United States
+18318,KQ4YRS,Michael,Kingsland,Georgia,United States
+18319,VE3NVO,Alexander,Markham,Ontario,Canada
+18320,DO2EN,Edgar,Ostbevern Lk Warendorf,Nordrhein-Westfalen,Germany
+18321,KZ8Z,David,Rochester Hills,Michigan,United States
+18322,NA4GS,Richard,Hardyville,Virginia,United States
+18323,KA2ZEY,Demian,Brooklyn,New York,United States
+18324,CR7CBK,Hugo,Lisbon,Regiao de Lisboa,Portugal
+18325,UR5FEL,Oleksandr,Odessa,All Regions,Ukraine
+18326,KC6UXQ,Mark,Buena Park,California,United States
+18327,Z32IT,Dragan,Skopje,All Regions,Macedonia
+18328,CR7CAS,Jaime,,,Portugal
+18329,N3JZE,Scott,Topton,Pennsylvania,United States
+18330,EA1JBB,Miguel,ARENAS DE SAN PEDRO,Avila,Spain
+18331,WP4TNV,Jose,Carolina,All Regions,Puerto Rico
+18332,IZ2GMK,Roberto,Ghisalba,Lombardy,Italy
 18335,KB2WZX,John W,Conway,South Carolina,United States
 18336,NE1U,Edward,Providence,Rhode Island,United States
 18337,W7SVT,Andrew,Hereford,Arizona,United States
@@ -17968,6 +18008,22 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 18340,VE7LTX,Matthew,Vernon,British Columbia,Canada
 18341,N4UCP,David,Georgetown,Kentucky,United States
 18342,G6EIH,Rob EIH,Burton upon Trent,England,United Kingdom
+18343,VE9KTW,Kyle,Charlotte County,New Brunswick,Canada
+18344,IW1CAB,Luca,Aosta,Piedmont  Liguria  Aosta,Italy
+18345,SP5SPB,Piotr,Warszawa,mazowieckie,Poland
+18346,KC9UNS,Benjamin,Hammond,Indiana,United States
+18347,VE7QJ,Earl,Maple Ridge,British Columbia,Canada
+18348,N0LIQ,David,The Villages,Florida,United States
+18349,KJ5SBA,Greg,Abilene,Texas,United States
+18350,K0CKS,Red Rooster Amateur Radio Club,Kenosha,Wisconsin,United States
+18351,KR9RK,Lakeshore Repeater Assn,Racine,Wisconsin,United States
+18352,KF5JUQ,Joseph,Kaufman,Texas,United States
+18353,DO7FUX,Harry,Buettelborn,,Germany
+18354,KB1PWR,Alan,Palmer,Massachusetts,United States
+18355,N1TGE,Shawn,Guilford,Connecticut,United States
+18356,VE5HRC,Saskatoon And District Amateur Radio Association,Saskatoon,Saskatchewan,Canada
+18357,HL3EPO,Jin,,ChungChong Nam-Do,Korea Republic of
+18358,VE3SKH,Christopher,Burlington,Ontario,Canada
 18363,WB9TLH,Dwight,Kirksville,Indiana,United States
 18364,KE6H,David W,Torrance,California,United States
 18365,NA9VY,Chris,Freetown,Indiana,United States
@@ -18812,7 +18868,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 36241,AE2JM,Josh,Newburgh,New York,United States
 36242,IZ4KJU,Matteo,Ferrara,Emilia-Romagna,Italy
 36244,K2COP,Gregory R,Daytona Beach,Florida,United States
-36245,IZ4YYB,Nico,Forli,Emilia-Romagna,Italy
+36245,IZ4YYB,Nicolo,Forli,Emilia-Romagna,Italy
 36251,KB2VQS,Michael T,Schenectady,New York,United States
 36252,F4EOC,Martial,Freyming Merlebach,Grand Est,France
 36365,AB5VJ,Daniel,Waynesboro,Pennsylvania,United States

@@ -450,6 +450,7 @@ F4KOL,Toulouse,Occitanie,France,Master,0,439.82500,208116,Brandmeister,208116,1,
 F6ZHF,Chatenay-Malabry,Ile-de-France,France,Peer,1,430.12500,208117,Brandmeister,208117,1,None,+9.400,F1IUQ,TS1 TS2
 F6ZFI,Chateaubourg,Bretagne,France,Peer,2,430.03750,208118,brandmeister,208118,1,None,+9.400,F1UOT,TS1 TS2
 F1ZSU,Aspremont,Ile-de-France,France,Master,1,430.42500,208119,BM,208119,1,,+9.400,F1BEH,TS1 TS2
+F6ZFR,BOURGBARRE,Bretagne,France,Peer,8,430.23750,208120,Brandmeister,208120,1,None,+9.400,F5LLX,TS1 TS2
 F1ZSX,VILLENEUVE-LOUBET,,France,,1,439.88750,208146,None,208146,1,,-9.400,F1ATB,
 F1ZAS,Saint Saturnin les Avignon,Provence-Alpes-Cote d Azur,France,Peer,1,439.65000,208157,DMR-plus,208157,1,,-9.400,F1VN,TS1 TS2
 F5ZON,Roquebrune-sur-Argen,,France,,0,430.10000,208159,BM,208159,0,,1.600,F6FCE,TS1 TS2
@@ -1089,7 +1090,7 @@ IR2UEW,Almenno S. Salvatore,Lombardy,Italy,,1,431.41250,222207,BM,222207,1,,1.60
 IR2UCS,M. CAMPIONE (BS),Lombardy,Italy,,1,430.25000,222208,BM,222208,1,,1.600,IW2DCK,TS1 TS2
 IR2UED,Valcava  (LC),Lombardy,Italy,,1,431.51250,222209,BM,222209,1,,1.600,IW2DCK,TS1 TS2
 IR2DN,Vedano Olona,Lombardy,Italy,,1,145.63750,222210,DMR-plus,222210,1,,-0.600,IW2JXY,TS1 TS2
-IR2UGN,Cassolnovo,Lombardy,Italy,,1,431.40000,222211,BM,222211,1,,1.600,IZ2EVE,TS1 TS2
+IR2UGN,Cassolnovo,Lombardy,Italy,Master,1,431.40000,222211,BM,222211,1,,1.600,IZ2EVE,TS1 TS2
 IR2DP,Maresana Ponteranica,Lombardy,Italy,,1,431.26250,222212,BM,222212,1,,1.600,IW2DCK,TS1 TS2
 IR9ZZG,Messina,Sicily,Italy,Peer,1,430.15000,222213,BM,222213,1,,+5.000,IT9FTD,TS1 TS2
 IR2AY,Lodi,Lombardy,Italy,,1,435.85000,222214,DMR-plus,222214,1,,0.000,IW2GOB,TS1 TS2
@@ -1438,6 +1439,7 @@ IR8UCE,Monte Virgo,,Italy,,0,430.28750,222806,BM,222806,0,,5.000,IK8AUC,TS1 TS2
 IR8UCQ,Monte Frigento CE,,Italy,,15,431.33750,222808,DMR-plus,222808,0,,1.600,IK8AUC,TS1 TS2
 IR8BA,Calitri Av,,Italy,,1,145.58750,222809,BM,222809,1,,-0.600,IW8EQE,TS1 TS2
 IR8UDB,Monte Patalecchia,,Italy,,1,430.32500,222810,BM,222810,1,,5.000,IZ0ZIP,TS1 TS2
+IR8UCO,Villa San Giovanni,Molise / Campania / Calabria,Italy,Peer,1,145.78750,222811,DMR-plus,222811,1,,-0.600,IK8TGH,TS1 TS2
 IW8RBP,Belvedere Marittimo,,Italy,,0,430.86250,222814,DMR-plus,222814,0,,5.000,IW8RBP,TS1 TS2
 IR8UBV,M.Vergine,,Italy,,1,430.21250,222815,BM,222815,1,,5.000,IK8SYZ,
 IR8UCN,Villa San Giovanni,Molise / Campania / Calabria,Italy,Peer,1,430.32500,222818,DMR-plus,222818,1,,1.600,IK8TGH,TS1 TS2
@@ -2674,7 +2676,7 @@ OH3RNE,Tampere,,Finland,,1,145.57500,244302,None,244302,1,,-0.600,OH3KGR,
 OH3DMRV,Virrat,All Regions,Finland,Peer,1,438.13750,244303,BM,244303,1,,-5.000,OH3MBC,TS1 TS2
 OH3RNE,Tesoma,,Finland,Master,1,434.55000,244310,BM,244310,1,,-2.000,OH3KGR,TS1 TS2
 OH3DMRA,Lahti,All Regions,Finland,Peer,1,434.55000,244320,BM,244320,1,,-2.000,"OH3HZ, OH3LFQ",TS1 TS2
-OH3RAA,Haemeenlinna,,Finland,,1,434.58750,244330,BM,244330,1,,-2.000,OH7Z,TS1 TS2
+OH3RAA,Haemeenlinna,All Regions,Finland,Peer,1,434.58750,244330,BM,244330,1,,-2.000,OH7Z,TS1 TS2
 OH4RUC,Tuomaalanmaeki,,Finland,,1,434.75000,244401,None,244401,1,,-2.000,OH4SK,
 OH4RUB,Pieksamaki,,Finland,,1,434.80000,244402,None,244402,1,,-2.000,OH4EA,
 OH5RUD,Lappeenranta,,Finland,,1,434.53750,244501,BM,244501,1,,-2.000,OH5HCJ,TS1 TS2
@@ -3245,7 +3247,6 @@ DB0DES,Dessau-Rosslau,,Germany,,1,439.55000,262040,None,262040,0,,-7.600,DL3HQD,
 DO0BKS,Graach an der Mosel,Rheinland-Pfalz / Saarland,Germany,Master,1,439.90000,262042,BM,262042,1,"Dieser Repeater ist mit BM DMR Netz verbunden, luft im Slot 1 mit TG 262 TG 9112 TG 26259 TG 270100 im Slot 2 mit TG 2625 TG 8 TG 9 TG 26258",-9.4,DO4DW,TS1 TS2
 DB0TUX,Berlin - Perwenitz,Berlin / Brandenburg,Germany,Master,1,439.52500,262043,BM,262043,1,,-7.600,DL7TA,TS1 TS2
 DO0KPB,Kapaunberg bei Burg,Sachsen-Anhalt / Mecklenburg-Vorpommen,Germany,Master,1,439.51250,262044,Brandmeister,262044,1,,-7.6,DO2HKR,TS1 TS2
-DB0PM,Hausham,Bayern,Germany,Master,1,439.07500,262045,BM,262045,1,TEST,-7.600,DL6FZ,TS1 TS2
 DO0BT,Buehlertann,Baden-Wuerttemberg,Germany,Peer,1,438.25000,262046,BM,262046,1,,-7.6,DO9STP,TS1 TS2
 DB0WUN,Marktredwitz-Haingruen,Bayern,Germany,Master,1,439.57500,262047,"BM, DMR+, D-Star",262047,1,,-7.600,DL3NDS,Mixed Mode
 DB0BLG,Blumberg,Baden-Wuerttemberg,Germany,Master,1,439.03750,262048,BM,262048,1,,-7.600,DL2GFH,Mixed Mode
@@ -3857,7 +3858,6 @@ DB0ZKA,Augsburg,Bayern,Germany,,1,438.40000,262850,DMR-plus,262850,1,,-7.600,DB3
 DB0TVM,Muenchen,Bayern,Germany,Peer,1,439.80000,262851,DMR-plus,262851,1,,-9.400,DC5SL,TS1 TS2
 DB0NJ,Muenchen,Bayern,Germany,Peer,1,439.43750,262853,BM,262853,1,,-7.600,DD5KI,TS1 TS2
 DB0MIO,Michelau,Bayern,Germany,Peer,1,438.70000,262854,BM,262854,1,,-7.600,DG2NBJ,TS1 TS2
-DB0PME,Schliersee Tegernsee,Bayern,Germany,Peer,1,439.82500,262855,BM,262855,1,,-9.400,DL6FZ,TS1 TS2
 DB0HKN,Holzkirchen,Bayern,Germany,Peer,1,438.30000,262856,BM,262856,1,,-7.600,DD5KI,TS1 TS2
 DB0FSG,Freising,Bayern,Germany,Master,1,439.93750,262857,BM,262857,1,,-9.400,DL2XP,TS1 TS2
 DB0UFO,Neubiberg,Bayern,Germany,,1,438.31250,262858,BM,262858,1,,-7.600,DL2MEE,TS1 TS2
@@ -3872,7 +3872,7 @@ DB0RTA,Gilching,Bayern,Germany,Peer,1,438.36250,262866,BM,262866,1,,-7.600,DK5RT
 DB0PUC,Puchheim,Bayern,Germany,Peer,1,439.95000,262867,BM,262867,1,,-9.400,DK5RTA,TS1 TS2
 DB0RTA,Gilching,Bayern,Germany,Master,1,439.16250,262868,BM,262868,1,,-7.600,DK5RTA,TS1 TS2
 DB0NOT,Unterhaching,Bayern,Germany,,1,438.33750,262869,None,262869,1,,7.600,DL3RJ,
-DB0TS,Moosbach,Bayern,Germany,,1,439.16250,262870,BM,262870,1,,-7.600,DM3TS,TS1 TS2
+DB0TS,Moosbach,Bayern,Germany,Master,1,439.16250,262870,BM,262870,1,,-7.600,DM3TS,TS1 TS2
 DM0ESS,Sonthofen-Allgaeu,Bayern,Germany,Peer,1,439.31250,262871,BM,262871,1,,-7.600,DB7MJ,TS1 TS2
 DB0CJ,Amberg,Bayern,Germany,,1,439.43750,262872,BM,262872,1,,-7.600,DC6RN,TS1 TS2
 DB0BAY,Schwandorf,Bayern,Germany,,1,438.25000,262873,BM,262873,1,,-7.600,DK5RQ,TS1 TS2
@@ -4200,7 +4200,7 @@ YM2KCL,KOCAELI,Marmara Region,Turkiye,Master,1,439.41250,286062,BM,286062,1,,-7.
 YM3KYM,Izmir,Aegean Region,Turkiye,Master,1,439.16250,286063,BM,286063,1,TG-28635,-7.600,YM3KYM,TS1 TS2
 YM8KSU,Sanliurfa,Southeastern Anatolia Region,Turkiye,Master,1,439.31250,286064,BM,286064,1,TRAC SANLIURFA SUBESI DMR ROLE,-7.600,YM8KSU,Mixed Mode
 YM5KIS,Hatay,Mediterranean Region,Turkiye,Master,1,439.26250,286065,BM,286065,1,,-7.600,YM5KIS,TS1 TS2
-YM5KIS,Hatay,Mediterranean Region,Turkiye,Peer,1,439.37500,286066,BM,286066,1,,-7.600,YM5KIS,TS1 TS2
+YM5KIS,Hatay,Mediterranean Region,Turkiye,Peer,1,439.40000,286066,BM,286066,1,,-7.600,"TA5KW, YM5KIS, TA5FW",TS2
 YM3KMA,Manisa,Aegean Region,Turkiye,Master,1,439.22500,286067,BM,286067,1,,-7.600,TA3F,TS2
 YM8KA,Sahinbey Gaziantep,Southeastern Anatolia Region,Turkiye,Peer,1,431.65000,286068,BM,286068,1,,-7.600,YM8KA,TS1
 YM3CKN,Canakkale,Marmara Region,Turkiye,Peer,1,439.27500,286069,BM,286069,1,None,-7.600,"TA3OER, TA3OWL",TS2
@@ -4309,6 +4309,7 @@ S55DLE,Vinarium Lendava,Pomurska,Slovenia,Peer,2,438.43750,293055,BM,293055,1,,-
 S55VKO,Mala Kopa,Koroka,Slovenia,Peer,1,145.61250,293056,BM,293056,1,,-0.600,S56CT,Mixed Mode
 S55VKP,Nanos,Primorsko - Notranjska,Slovenia,Peer,1,145.62500,293057,BM,293057,1,,-0.600,S56CT,Mixed Mode
 S55ULX,Jance,Osrednjeslovenska,Slovenia,Peer,1,438.87500,293058,BM,293058,1,Repeater is located on Jane and covers Sava valley between capital city Ljubljana and Litija.,-7.600,S56CT,Mixed Mode
+S55DGA,Radece,Posavska,Slovenia,Peer,4,438.52500,293059,BM,293059,1,Local repeater owned and maintained by Radioclub Radece S59DGA,-7.600,S56CT,Mixed Mode
 S55DGV,Gorenja vas,Gorenjska,Slovenia,Peer,1,438.72500,293100,BM,293100,1,,-7.600,"S56WDN, S56CT",TS1 TS2
 Z35UIT,Skopje,All Regions,Macedonia,Master,2,438.65000,294001,BrandMeister,294001,1,,-7.600,Z32IT,TS1 TS2
 Z36AEC,Gostivar City,,Macedonia,,1,434.60000,294002,None,294002,0,,-1.600,Z31AEC,
@@ -7314,7 +7315,6 @@ KC0NPA,Shakopee,Minnesota,United States,Peer,1,444.72500,312729,Brandmeister,312
 K0WPD,Clara City,Minnesota,United States,Master,3,443.35000,312730,brandmeister,312730,1,Home Brew Repeater using 2 Motorola GM300 Radios interfaced with MMDVM board on a Rasbian os.  (Switching to PI-Star software)<br>Located in Clara City MN. Running @ approx 10 Watts ON A 20FT MAST POLE.<br>DMR repeater 443.3500 + 5 CC 3 Approx 10 mile coverage.<br>MN STATE 3127 TS1 (10min limit)<br>CM DMR 31271 TS 2<br>SOUTHERN MN 31275 TS 2<br>MIDWEST 3169 TS 2<br>NORTHSTAR 31273 TS 2<br>METRO 31272 TS2<br><br>THANKS FOR USING THE CLARA CITY DMR REPEATER. ENJOY!,+5.000,K0WPD,TS1 TS2
 WJ0U,St Cloud,Minnesota,United States,Peer,3,442.22500,312731,Brandmister,312731,1,,+5.000,WJ0U,TS1 TS2
 N4SFU,Twin City,Georgia,United States,Master,1,443.56250,312732,DMR-MARC,312732,1,,+5.00,N4SFU,TS1 TS2
-W0REA,White Bear Lake,Minnesota,United States,Peer,11,147.39000,312733,K4USD,312733,1,,+0.600,K0LAV,TS2
 KD0TGF,Waseca,Minnesota,United States,Peer,10,442.02500,312734,KD0TGF-Network,312734,1,TS1 TG 31272<br>TS1 TG 312734<br>TS2 TG 3127,+5.000,KD0TGF,TS1 TS2
 K0GOI,Woodbury,Minnesota,United States,None,11,442.82500,312735,mndmr,312735,1,,+5.000,N0GOI,TS1 TS2
 N0VZC,Saint Bonifacius,Minnesota,United States,Peer,2,444.72500,312736,MNTRBO,312736,1,"www.mntrbo.net<br>Located at my house in St. Bonifacius, MN.",+5.000,N0VZC,TS1 TS2
@@ -9511,7 +9511,7 @@ N3QEM,Arlington,Virginia,United States,Peer,1,443.06250,315131,Interstate,315131
 N8RAT,Fredericksburg,Virginia,United States,Master,1,442.11250,315132,DMRVA,315132,1,,+5.000,N8RAT,TS1 TS2
 KJ5PQD,Dublin,Texas,United States,Peer,1,438.80000,315133,Brandmiester,315133,1,None,5.000,KJ5PQD,TS2
 N3QEM,Ashburn,Virginia,United States,Peer,1,442.90000,315134,AWSVirginia,315134,1,,+5.000,N3QEM,TS1 TS2
-KD4EG,Roanoke Co.,Virginia,United States,Master,1,440.70000,315135,BrandMeister,315135,1,"Time Slot 1, TG 2 Local cluster  linked to Roanoke Local DMRVA<br>Time Slot 2, 3151 Va State Wide",+5.000,KD4EG,TS1 TS2
+KD4EG,Roanoke County,Virginia,United States,Master,1,440.70000,315135,BrandMeister,315135,1,"Time Slot 1, TG 2 Local cluster  linked to Roanoke Local DMRVA<br>Time Slot 2, 3151 Va State Wide",+5.000,"KD4EG, WB4EOT",TS1 TS2
 WB4EOT,Roanoke,Virginia,United States,Master,1,440.80000,315136,DMRVA,315136,1,"Itinerant repeater used for events, demos and hamfest coverage.<br><br>VA Statewide,  TG 3151, TS 2<br>Local,  TG 27500, TS 1<br>TAC A,  TG 27501, TS 1<br>TAC B,  TG 27502, TS 1",+5.000,WB4EOT,TS1 TS2
 KK4WDG,Roanoke,Virginia,United States,None,1,441.82500,315137,Brandmeister MMDVM,315137,1,,-5.000,K4FDS,None
 N2TEK,MARTINSVILLE,Virginia,United States,Peer,15,441.85000,315138,K4USD,315138,1,,+5.000,N2TEK,TS1 TS2
@@ -9884,6 +9884,7 @@ XE2GF,Tijuana,Baja California Norte,Mexico,Peer,1,438.32500,334056,DMR+,334056,1
 XE2TCP,Monterrey,Nuevo Leon,Mexico,Master,2,438.27500,334057,Brandmeister,334057,1,None,-5.000,XE2TCP,TS1 TS2
 XE2W,MONTERREY,Nuevo Leon,Mexico,Master,1,438.05000,334058,Brandmeister,334058,1,None,-5.000,XE2W,TS1 TS2
 XE2TCP,Monterrey,Nuevo Leon,Mexico,Peer,1,146.76000,334059,Brandmeister,334059,1,None,-0.600,XE2TCP,TS1 TS2
+XE2TCP,Monterrey,Nuevo Leon,Mexico,Peer,1,438.22500,334060,Brandmeister,334060,1,None,-5.000,XE2TCP,TS1 TS2
 XE1EFQ,Mexico City,Mexico City,Mexico,Peer,1,438.22500,334101,URAM Net,334101,1,"Time Slot #1 - Grp Call 1 = World Wide PTT 2 min<br>Time Slot #1 - Grp Call 3 = North America PTT 15 <br>Time Slot #1 - Grp Call 14 = WW Spanish <br>Time Slot #1 - Grp Call 334 = Mexico<br>Time Slot #2 - Grp Call 2 = Local D.F. <br>Time Slot #2 - Grp Call 9998 = Parrot PTT 2 <br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Contact Name: Jose, XE1EFQ<br>Email: xe1efq@gmail.com",-5.000,XE1EFQ,TS1 TS2
 XE1EFQ,Mexico City,Mexico City,Mexico,Peer,1,438.25625,334102,URAM Net,334102,1,"Time Slot #1 - Grp Call 1 = World Wide PTT 2 min<br>Time Slot #1 - Grp Call 3 = North America PTT 15<br>Time Slot #1 - Grp Call 14 = WW Spanish <br>Time Slot #1 - Grp Call 334 = Mexico<br>Time Slot #2 - Grp Call 2 = Local D.F. <br>Time Slot #2 - Grp Call 9998 = Parrot PTT 2 <br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Contact Name: Jose, XE1EFQ<br>Email: xe1efq@gmail.com",-5.000,XE1EFQ,TS1 TS2
 XE1EL,Atotonilco,Jalisco,Mexico,Peer,1,146.97000,334103,DMR+ IPSC2,334103,1,,-0.600,XE1EL,TS1 TS2
@@ -10335,7 +10336,7 @@ VK3RSB,Mt St Leonard,Victoria,Australia,Peer,1,438.93750,505040,VK-DMR,505040,1,
 VK3RYN,Yallourn North,Victoria,Australia,Peer,1,438.72500,505041,VK-DMR,505041,1,,-7.000,VK3AJ,TS1 TS2
 VK3RPL,Portland,Victoria,Australia,Peer,1,438.72500,505042,VK-DMR,505042,1,,-7.000,VK3AJ,TS1 TS2
 VK3RRC,Riddles Creek,Victoria,Australia,Peer,1,439.95000,505043,VK-DMR,505043,1,,-5.000,VK3AJ,TS1 TS2
-VK3RSR,Victoria Wide,Victoria,Australia,Peer,1,146.97500,505044,VK-DMR,505044,0,,-0.600,VK3AJ,TS1 TS2
+VK3RSR,Victoria Wide,Victoria,Australia,Peer,1,146.97500,505044,VK-DMR,505044,1,,-0.600,VK3AJ,TS1 TS2
 VK3RSS,Gembrook,Victoria,Australia,Peer,1,439.97500,505045,VK-DMR,505045,1,,-5.000,VK3AJ,TS1 TS2
 VK4RSB,Trinity Beach,Queensland,Australia,Master,1,438.10000,505046,BM,505046,1,,-7.000,VK4SJB,Mixed Mode
 VK3PRG,Gladstone,Queensland,Australia,Master,1,441.07500,505047,BM,505047,1,Mobile/Event Repeater,+8.87,VK3FUR,TS2
@@ -10797,7 +10798,6 @@ ZU9PKN,Potchefstroom,Gauteng,South Africa,Peer,1,431.27500,655612,None,655612,0,
 ZU9PKN,Potchefstroom,,South Africa,,1,431.27500,655613,None,655613,0,,-7.600,ZS6RL,
 ZS6POT,Potchefstroom,Gauteng,South Africa,Peer,1,438.35000,655614,BM,655614,1,,-7.600,ZS6RL,TS1 TS2
 TG8AHQ,Quetzaltenango,,Guatemala,Master,1,147.09000,704001,BrandMeister,704001,1,1st. Guatemalan DMR Repeater,-2.000,TG8AHQ,TS1 TS2
-TG9AOR,GUATEMALA,,Guatemala,Peer,1,145.22000,704002,BM,704002,1,,-0.600,TG9AOR,TS1 TS2
 TG0AA,Guatemala,,Guatemala,Master,1,147.01500,704003,BrandMeister,704003,1,Repetidora DMR CRAG,+0.600,TG0AA,TS1 TS2
 TG0AA,Guatemala,,Guatemala,Master,1,438.07500,704004,BrandMeister,704004,1,,-5.000,TG0AA,TS1 TS2
 TG0AA,Guatemala,,Guatemala,Master,1,438.05000,704005,XLX,704005,1,,-5.000,TG0AA,TS1 TS2
