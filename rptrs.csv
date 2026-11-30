@@ -204,6 +204,7 @@ SW8R,CORFU,Ionian Islands,Greece,Peer,1,438.67500,202802,BM,202802,1,,-7.600,SY8
 SW8S,Kefalonia Island,Attiki / Sterea Ellada / Dytiki Ellada,Greece,Peer,1,438.76250,202803,DMR-plus,202803,1,,-7.600,SV1EDZ,TS1 TS2
 SW8T,Evoia Island,Attiki / Sterea Ellada / Dytiki Ellada,Greece,Peer,1,438.76250,202804,DMR-plus,202804,1,,-7.600,SV1EDZ,TS1 TS2
 SV9J,Ierapetra,Kriti,Greece,Peer,1,438.68750,202901,DMR-plus,202901,1,,-7.600,SV1EDZ,TS1 TS2
+SV9L,Rethymno,Kriti,Greece,Peer,1,439.40000,202902,DMR,202902,1,,-7.600,"SV9KNA, SV9CJO",TS1 TS2
 SV9K,Agios Nikolaos,Kriti,Greece,,1,438.83750,202903,None,202903,1,,-7.600,SV9CAG,TS1 TS2
 SV9N,OROS VASILIKO,Kriti,Greece,,1,438.67500,202904,None,202904,1,,-7.600,SV9SIT,
 SV9O,Chania City,Kriti,Greece,Peer,1,439.03750,202906,DMR-plus,202906,1,,-7.600,SV1EDZ,TS1 TS2
@@ -1520,7 +1521,6 @@ YO2KQT,Jimbolia Timis,,Romania,,1,439.90000,226202,DMR-plus,226202,1,,-9.400,YO2
 YO2Q,Timisoara,,Romania,,1,438.50000,226203,BrandMeister,226203,0,,-7.600,YO2LLQ,
 YO2KQT,Urseni Timis,,Romania,,2,439.90000,226206,BrandMeister,226206,1,,-9.400,YO2LLQ,
 YO2KCB,Resita,Hunedoara / Timis,Romania,Peer,1,439.32500,226210,BM,226210,1,226<br>2262,-7.600,YO2LYN,TS1 TS2
-YO2KCB,Dealul Ciorii,Hunedoara / Timis,Romania,Peer,1,439.55000,226211,BM,226211,1,,-9.400,YO2LYN,TS1 TS2
 YO2KJG,Oravita,Hunedoara / Timis,Romania,Peer,1,439.92500,226220,BM,226220,1,,-9.400,YO2LYN,TS1 TS2
 YO3D,Bucharest,,Romania,Master,1,439.90000,226300,DMR-plus,226300,1,,-9.400,YO3HJV,TS1 TS2
 YO3B,Bucharest,,Romania,,1,438.60000,226310,DMR-plus,226310,1,,-7.600,YO3HJV,TS1 TS2
@@ -1983,7 +1983,6 @@ GB7HF,Newton Abbot,England,United Kingdom,Peer,5,439.50000,234138,Free DMR,23413
 GB7RG,Stranraer,Scotland,United Kingdom,Peer,5,430.98750,234140,Brandmeister,234140,1,,+7.6,GM7RYR,TS1 TS2
 GB7IX,Westcliff-On-Sea,England,United Kingdom,Master,0,430.93750,234141,FreeSTAR Network,234141,1,,+7.6,2E1HWE,TS1
 MB5KT,KEIGHLEY,England,United Kingdom,Master,5,430.30000,234142,"DVS Phoenix, FreeDMR, BM",234142,1,Part of the Yorkshire Net (TG23450 TS1). Follows the DVS Phoenix Talkgroup scheme at https://dvsph.net/talk-groups<br>Also allows Brandmeister TG91-TG95 and HubNet UK TG23526 on time slot 2 with no prefix required.,+9.000,M0DIT,TS1 TS2
-GB3BU,Bude,England,United Kingdom,Peer,1,430.96250,234145,SW Cluster,234145,1,TS1 - 9 Local<br>TS2 - 950 South West Cluster,+7.6,G1BHM,TS1 TS2
 GB3BG,near Winkleigh,England,United Kingdom,Peer,1,145.75000,234146,dmr,234146,1,TG950<br>TG9,-0.600,G7SOJ,TS1 TS2
 MB5BW,Wakefield,England,United Kingdom,Master,5,145.58750,234148,YN-DMR,234148,1,,-0.600,M0YDG,TS1 TS2
 GB7FX,Chatham,England,United Kingdom,Peer,12,433.12500,234149,BM,234149,1,CC12,+5.000,2E0MIK,Mixed Mode
@@ -3583,7 +3582,6 @@ DB0NG,Marl,Nordrhein-Westfalen,Germany,Peer,1,438.57500,262420,DMR-plus,262420,1
 DB0WE,Essen/Ruhrgebiet,Nordrhein-Westfalen,Germany,,1,439.95000,262421,BM,262421,1,,-9.400,DL8DAV,TS1 TS2
 DB0OTV,Meerbusch,Nordrhein-Westfalen,Germany,,1,439.50000,262422,DMR-plus,262422,1,,-7.600,DB1EPO,TS1 TS2
 DO0UN,Luenen,Nordrhein-Westfalen,Germany,,1,439.90000,262423,DMR-plus,262423,1,,-9.400,DO3DO,TS1 TS2
-DF2MM,Detmold,Nordrhein-Westfalen,Germany,Peer,1,439.92500,262425,DMR-plus,262425,1,,-9.400,DF2MM,TS1 TS2
 DB0WUP,Wuppertal,Nordrhein-Westfalen,Germany,Peer,1,438.33750,262426,BrandMeister,262426,1,,-7.600,DM1SW,TS1 TS2
 DB0DDO,Dortmund,Nordrhein-Westfalen,Germany,,1,145.72500,262429,None,262429,1,,-0.600,DG7DBX,
 DB0AVR,Stolberg,Nordrhein-Westfalen,Germany,Peer,1,439.83750,262430,MARC,262430,1,,-9.400,DH6KQ,TS1 TS2
@@ -3967,7 +3965,6 @@ CQ1DBE,Horta   Faial,Azores,Portugal,Master,1,438.20000,268007,Brandmeister,2680
 CQ1DAM,Horta,Azores,Portugal,Master,1,145.57500,268008,Brandmeister,268008,0,,-0.600,CU7AM,TS1 TS2
 CQ0DSB,Serra Bornes,Regiao Norte,Portugal,Peer,1,438.37500,268009,BM,268009,1,"Slot2 TG 2, TG 8 (clusters)",-7.600,CT1DQV,TS1 TS2
 CQ0EAML,Pontinha,Regiao de Lisboa,Portugal,Master,1,438.17500,268010,TetraPack,268010,1,,-7.6,"CS7ATL, CT2HEW, CT7AJM",Mixed Mode
-CQ0DMT,Lisboa,Regiao de Lisboa,Portugal,Peer,1,438.38750,268011,BM,268011,1,,-7.600,CT7AFY,TS1 TS2
 CQ0DARS,Aveiro,Regiao Norte,Portugal,Peer,1,438.57500,268012,BM,268012,1,,-7.6,CT2GNH,TS1 TS2
 CQ0EAMS,Oeiras,Regiao de Lisboa,Portugal,Peer,0,433.85000,268014,HamTetra Portugal,268014,1,None,0.000,"CS7ATL, CT2HEW, F4VSE",Mixed Mode
 CQ0EODI,Odivelas,Regiao de Lisboa,Portugal,Peer,0,433.62500,268015,HamTetra Portugal,268015,1,None,0.000,"CS7ATL, CT2HEW, F4VSE",Mixed Mode
@@ -4968,7 +4965,7 @@ W4BAD,HILLSBOROUGH,North Carolina,United States,Peer,1,147.36000,310152,Brandmei
 AB5CC,Durant,Oklahoma,United States,Peer,1,444.12500,310153,Brandmeister,310153,1,,+5.000,AB5CC,TS1 TS2
 N0SZ,Rangely,Colorado,United States,Master,7,445.26250,310154,RMHAM,310154,1,RMHAM Network NOT BRANDMEISTER<br>TS1 TG 700 RM WIDE<br>TS2 TG 720 CENTRAL,-5.000,W0VG,TS1 TS2
 KF6FM,Amboy,California,United States,Master,5,430.96250,310156,Western States DMR,310156,1,,+9.000,KF6FM,TS1 TS2
-K0NXA,Conway,Missouri,United States,Peer,12,145.47000,310157,Brandmeister,310157,1,TS1 - 31291 SW Missouri<br>TS1 - 31297 - SW Missouri SkyWarn<br>TS1 - 310439 - Missouri DIgital Calling Network (MO-DCN)<br>TS2 - 31293 - Branson<br>TS2 - 31201 - BYRG (Kansas City)<br>,-0.600,KB0E,TS1 TS2
+K0NXA,Conway,Missouri,United States,Peer,12,145.47000,310157,Brandmeister,310157,1,TS1 - 31291 SW Missouri<br>TS1 - 31297 - SW Missouri SkyWarn<br>TS1 - 310439 - Missouri DIgital Calling Network (MO-DCN)<br>TS2 - 31293 - Branson<br>TS2 - 31201 - BYRG (Kansas City),-0.600,KB0E,TS1 TS2
 N2NSA,Bronx,New York,United States,Master,1,443.30000,310158,Bronx-Trbo,310158,1,,+05.000,N2NSA,TS1 TS2
 W3PC,Lancaster,Pennsylvania,United States,Lancaster,1,448.57500,310159,Brandmeister,310159,1,,-5.00,W3PC,2
 KD0IOE,West Fargo,North Dakota,United States,Peer,1,444.62500,310160,BrandMeister/TGIF,310160,1,"West Fargo DMR repeater. MMDVM on a Rpi 3+.<br><br>Talkgroup 707 linked to TGIF 707/YSF/NXDN/P25, timeslot 1",+5.000,KD0IOE,TS1 TS2
@@ -5026,7 +5023,7 @@ N5AMD,Augusta,Michigan,United States,Master,1,441.76250,310217,Brandmeister,3102
 W6FM,Tassajara,California,United States,master,1,444.47500,310218,Western States DMR,310218,1,,+5.0,W6FM,TS1 TS2
 KA0KMJ,BROOKLYN PARK,Minnesota,United States,Peer,1,445.42500,310219,Brandmeister,310219,1,,-5.000,KA0KMJ,TS1 TS2
 WC3PS,GREENSBURG,Pennsylvania,United States,Master,1,145.44000,310220,BRANDMASTER,310220,1,,-0.600,N3BAH,TS1 TS2
-WC3PS,GREENSBURG,Pennsylvania,United States,None,1,442.15000,310221,BRANDMASTER,310221,1,,+5.000,N3BAH,TS1 TS2
+WC3PS,GREENSBURG,Pennsylvania,United States,Master,1,442.15000,310221,BRANDMASTER,310221,1,,+5.000,N3BAH,TS1 TS2
 N9CZV,Winchester,Indiana,United States,Peer,1,441.80000,310222,Navocom,310222,1,,+5.000,N9CZV,TS1 TS2
 KD8XB,Lisbon,Ohio,United States,Peer,10,443.93750,310223,Brandmeister,310223,1,,+5.000,KD8XB,TS1 TS2
 W2CM,Syracuse,New York,United States,Master,1,443.30000,310224,Upstate NY,310224,1,,+5.000,NY2V,TS1 TS2
@@ -6780,7 +6777,7 @@ N6JFO,Pahrump,Nevada,United States,Peer,15,445.02500,312146,BM,312146,1,"PINOY-L
 N6JFO,Santa Ynez,California,United States,Peer,15,447.70000,312147,BM,312147,1,Santa Ynez<br>TG51522<br>TG51505<br><br>,-5.00,N6JFO,TS1 TS2
 WA7DMR,Low Gap,Washington,United States,Peer,1,440.73750,312148,PNWDigital,312148,1,Removed from service per DNR,+5.0000,NO7RF,TS1 TS2
 KB7APU,MMDVM LINK,Oregon,United States,Peer,1,440.63750,312149,OR SAR,312149,1,"OREGON SAR REPEATER--SEE USER GUIDE--WWW.SARDMR.COM<br>TALK GROUPS--TS1  3187 PNW 1, NO QSO, CALLING ONLY<br>3141 OREGON 1, ACTIVATED BY SCHEDULE AND PTT ONLY<br>3153 WASHINGTON 1, PTT SPECIAL USE ONLY<br>3181 LOCAL 1--PRIMARY USE- ALL STATIONS ON THE NETWORK MONITOR LOCAL 1, LINKED WITH ALL REPEATERS<br>9998 PARROT AUDIO READBACK<br>TIME SLOT 2--3166 LOCAL 2, LOCAL REPEATER CHAT, DOES NOT TIE UP ENTIRE NETWORK<br>31771 PNW REGIONAL, ACTIVED BY SCHEDULE ONLY FOR NET<br>3 SEARCH AND RESCUE TALK GROUPS ARE NOT PUBLISHED BUT FOLKS ARE WELCOME TO LISTEN IN.<br>NOTE--NOT A BRANDMEISTER REPEATER.  ONLY USE SUPPORTED TALK GROUPS LISTED HERE.  SYSTEM SUPPORTS MOTOROLA ROAMING ONLY, NO OTHER ROAMING OR APRS SUPPORTED.",+5.00,KB7APU,TS1 TS2
-K0XM,Blue Springs,Missouri,United States,Peer,1,443.45000,312150,TGIF,312150,1,,+5.000,K0XM,TS1 TS2
+K0XM,Blue Springs,Missouri,United States,Peer,1,443.45000,312150,HBLink,312150,1,,+5.000,K0XM,TS1 TS2
 K0XM,Blue Springs,Missouri,United States,Peer,1,441.06250,312151,BM,312151,1,,+5.0,K0XM,TS1 TS2
 N7GV,Green Valley,Arizona,United States,Peer,1,449.37500,312152,BM,312152,1,,-5.000,N7GV,TS1 TS2
 WB9COY,Del Mar,California,United States,Master,1,449.46250,312153,BM,312153,1,"This is a multi mode repeater based on the KI6ZUM MMDVM board.  The repeater is linked to the YSF America network, BM and P25.",-5.000,WB9COY,Mixed Mode
@@ -7494,7 +7491,7 @@ WB0YRG,Pleasant Hill,Missouri,United States,Peer,4,146.45000,312922,Brandmeister
 AD0JA,Wright City,Missouri,United States,Peer,2,444.52500,312923,BrandMeister,312923,1,TS1 Dynamic TGs,+5.000,AD0JA,TS1 TS2
 K0AMJ,Excelsior Springs,Missouri,United States,Peer,4,443.32500,312925,BM,312925,1,,+5.000,K0BSJ,TS1 TS2
 AD0JA,High Hill,Missouri,United States,Peer,2,444.02500,312926,BrandMeister,312926,1,TS1 Dynamic TGs,+5.000,AD0JA,TS1 TS2
-K0NXA,Ozark,Missouri,United States,Peer,5,146.77500,312927,Brandmeister,312927,1,TS1 - 31291 - Southwest Missouri (SWMO)<br>TS1 - 31297 - Southwest Missouri SkyWarn<br>TS1 - 310439 - Missouri Digital Calling Network<br>TS2 - 31201 - BYRG<br>,-0.600,KB0E,TS1 TS2
+K0NXA,Ozark,Missouri,United States,Peer,5,146.77500,312927,Brandmeister,312927,1,TS1 - 31291 - Southwest Missouri (SWMO)<br>TS1 - 31297 - Southwest Missouri SkyWarn<br>TS1 - 310439 - Missouri Digital Calling Network<br>TS2 - 31201 - BYRG,-0.600,KB0E,TS1 TS2
 WB0OKX,Saint Joseph,Missouri,United States,Peer,7,443.95000,312928,Brandmeister,312928,1,,+5.000,NI0R,TS1 TS2
 KC0NQE,Neosho,Missouri,United States,Peer,5,444.52500,312929,Brandmeister,312929,1,TS1: 3129/31291/31297<br>TS2: 31201/31801,+5.000,KC0NQE,TS1 TS2
 KG0PE,Springfield,Missouri,United States,Peer,5,444.67500,312930,Brandmeister,312930,1,,+5.000,W0AV,TS1 TS2
@@ -8155,7 +8152,7 @@ N2NSA,Bronx,New York,United States,Master,1,440.36750,313638,Bronx-TRBO,313638,1
 W2KPQ,Plainview,New York,United States,Peer,1,449.37500,313639,Bronx-TRBO,313639,1,"Time Slot<br>#1 - Group Call TG 444 NY Metro System wide-FT<br>#1 - Group Call TG 1 = World Wide -PTT<br>#1 - Group Call TG 3 = North America-PTT<br>#1 - Group Call TG 13 = World Wide English-PTT<br>#1 - Group Call TG 3172 = NE / Regional - PTT<br>#1 - Group Call TG 310 = Tac 310 -PTT<br>#1 - Group Call TG 311 = Tac 311 -PTT<br>#1 - Group Call TG 3100 = DCI Bridge-PTT<br>#1 - Group Call TG 312 = Tac 312 -PTT<br>#1 - Group Call TG 9998 = ParrotPTT <br>#2 - member only private Talk Groups<br><br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Contact Name: Bernie, NY4Z<br>Email: ny4z@yahoo.com",-5.000,WB2WAK,TS1 TS2
 WB2WAK,Malverne,New York,United States,Peer,1,445.52500,313640,Bronx-TRBO,313640,1,"Time Slot<br>#1 - Group Call TG 444 NY Metro System wide-FT<br>#1 - Group Call TG 1 = World Wide -PTT<br>#1 - Group Call TG 3 = North America-PTT<br>#1 - Group Call TG 13 = World Wide English-PTT<br>#1 - Group Call TG 3172 = NE / Regional-PTT<br>#1 - Group Call TG 310 = Tac 310 -PTT<br>#1 - Group Call TG 311 = Tac 311 -PTT<br>#1 - Group Call TG 312 = Tac 312 -PTT<br>#1 - Group Call TG 3100 = DCI Bridge (Brainmeister)-PTT<br>#1 - Group Call TG 9998 = Parrot , Audio Test Server-PTT<br>#2 - member only private Talk Groups<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Contact Name: Bernie, NY4Z<br>Email: ny4z@yahoo.com",-5.000,WB2WAK,TS1 TS2
 WB2WAK,Glen Oaks,New York,United States,Peer,1,438.51250,313641,Bronx Trbo,313641,1,"Time Slot<br>#1 - Group Call TG 444 NY Metro System wide-FT<br>#1 - Group Call TG 1 = World Wide -PTT<br>#1 - Group Call TG 3 = North America-PTT <br>#1 - Group Call TG 13 = World Wide English-PTT<br>#1 - Group Call TG 3172 = NE / Regional-PTT<br>#1 - Group Call TG 310 = Tac 310 -PTT<br>#1 - Group Call TG 311 = Tac 311 -PTT<br>#1 - Group Call TG 9998 = Parrot , Audio Test Server-PTT<br>#2 - member only private Talk Groups<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Contact Name: Bernie, NY4Z<br>Email: ny4z@yahoo.com",-5.000,WB2WAK,TS1 TS2
-KC2OBW,Highland,New York,United States,Peer,11,440.31250,313642,None at the moment,313642,0,,+5.000,KC2OBW,TS2
+KC2OBW,Highland,New York,United States,Peer,11,440.31250,313642,None at the moment,313642,1,,+5.000,KC2OBW,TS2
 K2HR,Test Box,New York,United States,Peer,1,442.15000,313643,Bronx TRBO,313643,1,For repeater information please go to:<br>www.nydmr.net<br>contact : Bernie NY4Z,+5.000,NY4Z,TS1 TS2
 KC2KVE,Russell,New York,United States,Peer,1,442.35000,313644,Upstate NY,313644,0,Upstate NY - TG 31361 TS 1<br>New York Statewide- TG 3136 TS 2<br>North America- TG 3 TS 1 *<br>Worldwide-TG 1 TS 1-*<br>New England -TG 3181 TS 2- *<br>North East- TG 3172  TS 1<br>Canada Wide-TG 302 TS 1-*<br>Ontario Wide- TG 3023 TS 2-*<br>Tac 310- TG 310 TS 1-*<br>Tac 311- TG 311 TS 1-*<br>*PTT ACTIVATED<br><br>You Must Have [ARS] Disabled in Your Radio<br><br>Trustee-KE2EMS<br>Contact Email- KE2EMS@TWC.COM,+5.000,KC2KVE,TS1 TS2
 W2LGB,Thiells,New York,United States,Peer,1,443.20000,313645,NJ-TRBO,313645,1,Time Slot: 1<br>Group Call: 31361 = Upstate NY (ON)<br>Group Call: 1 = Worldwide*<br>Group Call: 3 = North America*<br>Group Call: 9 = Local Repeater*<br>Group Call: 13 = Worldwide English*<br>Group Call: 91 = BrandMeister Worldwide*<br>Group Call: 93 = BrandMeister North America*<br>Group Call: 113 = UA English 1*<br>Group Call: 123 = UA English 2*<br>Group Call: 133 = DMR Plus USA*<br>Group Call: 310 = TAC-310*<br>Group Call: 311 = TAC-311*<br>Group Call: 312 = TAC-312*<br>Group Call: 313 = TAC-313*<br>Group Call: 314 = TAC-314*<br>Group Call: 315 = TAC-315*<br>Group Call: 316 = TAC-316*<br>Group Call: 317 = TAC-317*<br>Group Call: 318 = TAC-318*<br>Group Call: 319 = TAC-319*<br>Group Call: 3100 = Bridge-3100*<br>Group Call: 3172 = Northeast Region*<br>Group Call: 9998 = Parrot*<br>Group Call: 31001 = DMR Net 1<br>Group Call: 31630 = HVDN STEM*<br><br><br>Time Slot: 2<br>Group Call: 444 = NY-Metro (ON)<br>Group Call: 3136 = New York (ON)<br>Group Call: 3134 = New Jersey*<br>Group Call: 31360 = NY-NJ-PA Tri-State*<br>Group Call: 31363 = Adirondack*<br><br>* = PTT Activated 15 Minutes<br><br>Group Call: 4000 = Disconnect  (Disconnects everything on the Selected Time Slot),+5.000,W2LGB,TS1 TS2
@@ -8744,7 +8741,6 @@ NN9P,Rockford,Illinois,United States,Master,1,443.32500,314291,BM,314291,1,,+5.0
 W9NTP,Rushville,Indiana,United States,Peer,1,441.32500,314293,BM,314293,1,Indiana (3118) TS2<br>Indiana Link (31181) TS2<br>Indiana WX Ops (31183) TS2<br>Crossroads Statewide (31189) TS2<br>Alaska LF (311485) TS2<br>Shelby Local (311840) TS1<br>Rush Local  (314293) TS1,+5.000,K9SVL,TS1 TS2
 W2ARM,Rochester,New York,United States,Peer,1,443.05000,314294,Brandmeister,314294,0,,+5.000,W2ARM,Mixed Mode
 NN9P,Rockford,Illinois,United States,Master,1,443.32500,314295,BM,314295,1,,+5.000,AH2I,TS1 TS2
-K0NXA,Clever,Missouri,United States,Peer,5,443.77500,314296,Brandmeister,314296,1,,+5.000,KB0E,TS1 TS2
 K0NXA,Carthage,Missouri,United States,Peer,5,443.77500,314297,Brandmeister,314297,1,31291 - Southwest Missouri - TS1<br>31297 - Southwest Missouri SkyWarn TS1<br>310439 - MO Digital Calling Network - TS1<br>3205642 - Joplin Middle School DMR Group<br><br>31201 - BYRG - TS2,+5.000,KB0E,TS1 TS2
 NV5TX,Laredo,Texas,United States,Master,7,443.10000,314298,BM,314298,1,New Repeater Setup.,+5.000,W5EVH,TS1
 AB6Z,Picayune,Mississippi,United States,Master,1,144.94000,314299,BM,314299,1,"TG   314299   ""PEARL League"" Amateur radio club  and Pearl River Co. Emergency Operations Center<br>       using same id on both Amcomm  and Brandmeister<br><br>TG   3208476  ""KELLY FAMILY""    Family talkgroup...",+2.5000,AB6Z,Mixed Mode
@@ -9107,7 +9103,6 @@ KJ6ZD,Kingman,Arizona,United States,Master,7,445.85000,314683,BM,314683,1,,-5.00
 K6IG,Colorado Springs,Colorado,United States,Master,1,439.45000,314684,BM,314684,1,TS 2 is for TGIF TG 7352<br>TS 1 is BM US-wide,-5.000,K6IG,TS1
 K5VHM,Joplin,Missouri,United States,Master,1,444.07500,314685,BM,314685,1,31209,+5.000,K5VHM,Mixed Mode
 K4BLA,Mills River,North Carolina,United States,Peer,1,442.56250,314686,BM,314686,1,,+5.00,KQ4CLZ,TS1 TS2
-N4EMA,Defuniak Springs,Florida,United States,Master,1,443.75000,314687,TGIF,314687,1,"Welcome to the Walton County Florida ARES repeater. When Activated we may use our TGIF talk group 9625 to coordinate assets. When not activated we hope to provide a TG to connect with local and out of town Hams interested in everything from Emergency Service, POTA, Satellites, to you name it. All are invited to join us.",+5.000,N4EMA,TS2
 W9MBD,Mattoon,Illinois,United States,Master,4,444.97500,314688,BM,314688,1,,+5.000,W9MBD,Mixed Mode
 AA4CD,Toro Peak,California,United States,Peer,5,447.26000,314689,BM,314689,1,See www.papasys.com,-5.000,AA4CD,TS1 TS2
 AA4CD,San Marcos,California,United States,Peer,0,447.30000,314690,P25,314690,1,This is a P25 repeater with NAC 4CD.<br>Use TG 31077<br>www.papasys.com,-5.000,AA4CD,Mixed Mode
@@ -9513,7 +9508,6 @@ KJ5PQD,Dublin,Texas,United States,Peer,1,438.80000,315133,Brandmiester,315133,1,
 N3QEM,Ashburn,Virginia,United States,Peer,1,442.90000,315134,AWSVirginia,315134,1,,+5.000,N3QEM,TS1 TS2
 KD4EG,Roanoke County,Virginia,United States,Master,1,440.70000,315135,BrandMeister,315135,1,"Time Slot 1, TG 2 Local cluster  linked to Roanoke Local DMRVA<br>Time Slot 2, 3151 Va State Wide",+5.000,"KD4EG, WB4EOT",TS1 TS2
 WB4EOT,Roanoke,Virginia,United States,Master,1,440.80000,315136,DMRVA,315136,1,"Itinerant repeater used for events, demos and hamfest coverage.<br><br>VA Statewide,  TG 3151, TS 2<br>Local,  TG 27500, TS 1<br>TAC A,  TG 27501, TS 1<br>TAC B,  TG 27502, TS 1",+5.000,WB4EOT,TS1 TS2
-KK4WDG,Roanoke,Virginia,United States,None,1,441.82500,315137,Brandmeister MMDVM,315137,1,,-5.000,K4FDS,None
 N2TEK,MARTINSVILLE,Virginia,United States,Peer,15,441.85000,315138,K4USD,315138,1,,+5.000,N2TEK,TS1 TS2
 N3QEM,Herndon,Virginia,United States,Peer,1,927.66250,315139,Interstate,315139,1,,-25.000,N3QEM,TS1 TS2
 WA1ZMS,Bedford,Virginia,United States,Peer,1,443.80000,315140,brandmeister,315140,1,,+5.000,WA1ZMS,TS1 TS2
@@ -10040,6 +10034,7 @@ A47SL,SALALAH,,Oman,Peer,1,145.75000,422002,BrandMeister,422002,1,422,-0.600,A47
 4X400R,Mitzpe-Ramon,Southern,Israel,Master,1,145.60000,425006,BM,425006,1,,-0.600,4X5NI,TS1 TS2
 4X3BSV,Beer Sheva,Southern,Israel,Master,1,431.17500,425007,BM,425007,1,,-7.6,4X5NI,Mixed Mode
 4X3GLB,Hermon,Northern,Israel,Master,1,431.25000,425008,BM,425008,1,,-7.6,4X5NI,Mixed Mode
+4X5EW,Kiryat gat,Southern,Israel,Master,1,438.55000,425009,42550,425009,1,"None<br>The repeater and talkgroup pertain to the southern part of Israel, the Lachish Darom (Southern Lachish) region.",-6.000,4X5EW,TS1
 4X1HF,Tel Aviv,Tel Aviv,Israel,Master,1,438.65000,425201,SF-TRBO,425201,1,"4X4R70 438.650 -7.6 MHz, Color Code 1",-7.600,4X1HF,Mixed Mode
 4X1HF,ROSH HAYN,Central,Israel,Peer,1,438.67500,425401,BRANDMISTER,425401,1,,-7.600,4X1HF,Mixed Mode
 4Z1JD,Netanya,Central,Israel,None,1,438.80000,425402,Brandmeister,425402,0,,-7.600,4Z1JD,TS1 TS2
@@ -11335,7 +11330,6 @@ HK6REC,DOSQUEBRADAS  RISARALDA,Risaralda,Colombia,Master,1,432.87500,732004,BM,7
 HK6REC,DOSQUEBRADAS  RISARALDA,Risaralda,Colombia,Master,1,146.03000,732005,BM,732005,1,Repetidor prueba VHF 146.030 -600,-0.600,HK6REC,TS1 TS2
 HK1NA,Barranquilla,Atlantico,Colombia,Master,1,438.27500,732006,BM,732006,1,Repetidora Digital DMR de la Integracin Costea / Zona HK1 Barranquilla-Colombia,-5.000,HK1NA,TS1
 HK4VDW,PUERTO BERRIO ANTIOQIA,Antioquia,Colombia,Peer,1,144.59000,732007,DMR,732007,1,,+0.600,HK4VDW,TS2
-HK4RAU,Medellin,Antioquia,Colombia,Master,10,146.67500,732008,186.85.240.38,732008,1,None,-0.600,HK4RAU,Mixed Mode
 HK6RM,Manizales,Caldas,Colombia,Master,1,146.97000,732101,Mixed Mode,732101,1,,-0.600,HK4D,Mixed Mode
 YV4DMR,Valencia,Carabobo,Venezuela,Peer,1,147.33000,734001,X,734001,1,,+0.600,YV4EGG,TS1 TS2
 YY4EOP,Parroquia Cana de Azucar Municipio Mario Briceno Iragorry,Aragua,Venezuela,Peer,1,147.24000,734003,DMR,734003,1,,+0.600,YV4EOP,TS1 TS2
