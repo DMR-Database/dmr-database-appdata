@@ -167,7 +167,7 @@ SV9P,Agios Nikolaos,Kriti,Greece,Peer,1,438.88750,202017,DMR+,202017,1,,-7.600,S
 SV3K,Kalamata,Peloponnisos,Greece,Peer,1,439.37500,202018,BM,202018,1,"TG202, TG2023",-7.600,SZ1SV,TS1 TS2
 SV6S,Arta,Ipeiros,Greece,Master,1,145.58750,202019,TGIF,202019,1,,-0.600,SZ6ARTA,TS1 TS2
 SV2G,54351 Thessaloniki,Dytiki Makedonia / Kentriki Makedonia,Greece,Master,1,434.75000,202020,None,202020,1,,-1.6000,SZ2TSL,Mixed Mode
-SW8AA,Lemnos,N. Aegean,Greece,Peer,1,439.38750,202021,BM,202021,0,,-7.600,SZ8LES,TS1 TS2
+SW8AA,Lemnos,N. Aegean,Greece,Peer,1,439.38750,202021,BM,202021,1,,-7.600,SZ8LES,TS1 TS2
 SZ4THE,LARISSA,Thessalia,Greece,Peer,3,438.73700,202022,DMR-plus,202022,1,None,-7.600,SZ4THE,TS1 TS2
 SV9M,Hrakleio City,Kriti,Greece,Peer,1,438.91250,202023,DMR+,202023,1,TS1 / TG 202<br>TS2 / TG 8 + TG 9,-7.600,"SV1EDZ, SZ1E",TS1 TS2
 SV6G,Ioannina,Ipeiros,Greece,Peer,1,438.75000,202024,BrandMesiter,202024,1,None,-7.600,SV6NOB,TS1 TS2
@@ -226,7 +226,6 @@ PI1VLD,VLAARDINGEN,Zuid-Holland,Netherlands,,1,438.82150,204210,None,204210,1,,-
 PI1DEC,Dordrecht,Zuid-Holland,Netherlands,Master,1,438.02500,204220,BrandMeister,204220,1,,-7.600,PA3L,TS1 TS2
 PI1DOR,Dordrecht,Zuid-Holland,Netherlands,Peer,2,438.08750,204221,BM,204221,1,,-7.600,PA1ER,TS1 TS2
 PI1UTR,Ijsselstein,Utrecht,Netherlands,Master,1,438.35000,204300,BM,204300,1,,-7.600,PE1RJV,TS1 TS2
-PI1UTR,Ijsselstein,Utrecht,Netherlands,,1,438.47500,204301,None,204301,1,,-7.000,PE1RJV,
 PI1SPA,Spakenburg,Utrecht,Netherlands,,2,438.30000,204342,BM,204342,1,,-7.600,PD0RAF,TS1 TS2
 PI1HRL,Heerlen,Limburg,Netherlands,Peer,2,438.26250,204400,BM,204400,1,,-7.600,PD4RS,TS1 TS2
 PI1ZLB,Maastricht,Limburg,Netherlands,Peer,3,438.15000,204402,BM,204402,1,,-7.600,"PA0FOT, PE2KMV",TS1 TS2
@@ -591,7 +590,7 @@ F1ZKS,MOIRANS-EN-MONTAGNE,,France,,0,145.70000,208940,BM,208940,1,,-0.600,F4ALM,
 F1ZJE,Cherbourg-en-Cotentin,Normandie,France,Master,0,430.43750,208950,BM,208950,1,,9.400,F4HGI,TS1 TS2
 F1ZHJ,TOURS,,France,,1,439.90000,208953,DMR-plus,208953,1,,-9.400,F1GXY,TS1 TS2
 F1ZET,Nancy,Grand Est,France,Master,1,439.40000,208954,BM,208954,1,TG208 France Slot 1<br>TG20854 Slot2<br>,-7.600,F4GEN,TS1 TS2
-F1ZGK,Nancy (54),,France,,1,439.50000,208955,BM,208955,1,,-7.600,F4GEN,TS1 TS2
+F1ZGK,Nancy,Grand Est,France,Peer,1,439.50000,208955,BM,208955,1,,-7.600,F4GEN,TS1 TS2
 F5ZFM,METZ,Grand Est,France,Master,1,439.45000,208958,BM2081,208958,1,,-7.600,F8ARO,TS1 TS2
 F1ZBE,Valenciennes,Hauts-de-France,France,Peer,0,433.02500,208959,BM,208959,1,,-1.600,F1MIJ,TS1 TS2
 F1ZIX,Montataire,,France,,1,430.10000,208960,BM,208960,0,,9.400,F4FSD,TS1 TS2
@@ -994,6 +993,7 @@ IR0UDY,Monte Limbara,Lazio / Umbria / Sardinia,Italy,Peer,1,430.71250,222095,BM,
 IR0DA,Quartu S.E.,,Italy,,1,430.65000,222096,DMR-plus,222096,1,,5.000,IS0AML,TS1 TS2
 IR0UAP,Meana Sardo,Lazio / Umbria / Sardinia,Italy,Peer,1,430.70000,222097,BrandMeister,222097,1,,5.000,IS0XDA,TS1 TS2
 IR0UFV,Monte S.Onofrio,,Italy,,1,430.96250,222098,DMR-plus,222098,1,,5.000,IW0CPK,TS1 TS2
+IW1BZH,Mottarone,Piedmont / Liguria / Aosta,Italy,Master,1,431.52500,222100,BM,222100,1,,1.600,IW1BZH,TS1 TS2
 I1HJP,Nizza Monferrato,,Italy,,1,430.85000,222101,DMR-plus,222101,0,,5.000,I1HJP,TS1 TS2
 I1YRB,Torino,,Italy,,1,430.96250,222102,DMR-plus,222102,0,,5.000,I1YRB,TS1 TS2
 IZ1EZN,Frabosa Soprana,,Italy,,1,430.98750,222103,DMR-plus,222103,0,,5.000,IZ1EZN,TS1 TS2
@@ -1010,6 +1010,8 @@ IR1UGE,Mt Grande Carpasio,Piedmont / Liguria / Aosta,Italy,Master,1,430.28750,22
 IR1DT,Castellamonte,,Italy,,1,145.76200,222116,DMR-plus,222116,1,,-0.600,IK1BQD,TS1 TS2
 IR1UIO,Castellamonte,,Italy,,1,430.61250,222117,DMR-plus,222117,1,,5.000,IK1BQD,TS1 TS2
 IR1UIU,CASTELLAMONTE,Piedmont / Liguria / Aosta,Italy,Master,1,435.61250,222119,DMR-plus,222119,1,,-5.000,IK1BQD,TS1 TS2
+IR1UIQ,Domodossola Casalavera,Piedmont / Liguria / Aosta,Italy,Peer,1,430.21250,222120,BM,222120,1,,1.600,IW1BZH,TS1 TS2
+IR1UIP,Trontano,Piedmont / Liguria / Aosta,Italy,Peer,1,430.02500,222121,BM,222121,1,,1.600,IW1BZH,TS1 TS2
 IR1DF,Carasco,Piedmont / Liguria / Aosta,Italy,Peer,1,430.96250,222122,Brandmeister,222122,1,,5.000,IK1WHN,TS1 TS2
 IR1CT,Levanto,,Italy,,1,430.92500,222123,DMR-plus,222123,1,,5.000,IK1YPD,TS1 TS2
 IR1UDK,Monte Burot  SV,Piedmont / Liguria / Aosta,Italy,Master,1,430.88750,222125,BM,222125,1,TS1 TG222 Italy<br>TS1 TG22287 CISAR<br>TS2 Network Savona 222108<br>other TS1 & TS2 ON DEMAND,+5.000,IW1PPB,TS1 TS2
@@ -1200,7 +1202,7 @@ IR3UEZ,Monte Grisa,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,431.45000,222
 IR3ZZV,Cazzaso Tolmezzo UD,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,145.61250,222322,BM,222322,1,,-1.600,IW3QOJ,TS1 TS2
 IR3ZZG,Colli berici,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,430.17500,222323,BM,222323,1,,+1.600,IU3KOE,TS1 TS2
 IR3UIV,San Dona di Piave,,Italy,,1,145.77500,222324,DMR-plus,222324,1,,-0.600,IZ3LSV,TS1 TS2
-IR3UW,Aviano,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,1,430.15000,222325,Brandmeistet,222325,1,,1.600,"IQ3MV, IK3XTW, IV3BVK",TS1 TS2
+IR3UW,Aviano,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,1,430.15000,222325,Brandmeister,222325,1,,1.600,"IQ3MV, IK3XTW, IV3BVK",TS1 TS2
 IR3UAN,Helm - Elmo,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,430.58750,222326,BM,222326,1,,+5.000,IW3AMQ,Mixed Mode
 IR3UAP,Plose,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,145.57500,222327,BM,222327,1,,-0.600,IW3AMQ,Mixed Mode
 IR3UGM,Gantkofel - Maccaion,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,431.51250,222328,BM,222328,1,,+1.600,IW3AMQ,Mixed Mode
@@ -1379,6 +1381,7 @@ IR5UO,Montecarlo Lucca,Tuscany,Italy,Master,1,432.67500,222522,BM,222522,1,22251
 IR6UCC,Monte Majella CH,Marche / Abruzzo,Italy,Peer,1,430.21250,222523,HamThings,222523,1,None,1.600,IU6SSZ,TS1 TS2
 IR5UDP,Monte Cascetto,Tuscany,Italy,,1,430.62500,222525,DMR-plus,222525,1,,5.000,IZ5MMN,TS1 TS2
 IK2TIF,Sesto Calende,Lombardy,Italy,Peer,1,430.95000,222526,BrandMeister,222526,1,None,5.000,IK2TIF,TS1 TS2
+IR3ZWW,Belluno,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,0,430.71250,222527,BrandMeister,222527,1,None,+1.600,IU3OVK,TS1 TS2
 IR5UCK,Monte Fiore Quarrata  PT,Tuscany,Italy,Master,1,431.48750,222535,BM,222535,1,22251/Toscana,+1.600,I5NOD,TS1 TS2
 IR5UCT,Loc . campi,Tuscany,Italy,,1,430.42500,222539,DMR-plus,222539,1,,5.000,IZ5OQO,TS1 TS2
 IR5UDV,Loc.la Noce Vernio P,Tuscany,Italy,,1,430.40000,222545,None,222545,1,,5.000,IZ5GTN,TS1 TS2
@@ -1900,12 +1903,10 @@ GB7FT,Portsmouth,England,United Kingdom,Master,3,439.71250,234027,BM,234027,1,,-
 GB3EB,Newhaven,England,United Kingdom,Peer,3,145.78750,234031,BM,234031,1,,-0.600,G0TJH,Mixed Mode
 GB7NV,Hucknall,England,United Kingdom,Master,1,430.82500,234032,FreeDMR,234032,1,,+7.6,G0HRV,TS1 TS2
 GB7KV,Kemnay,Scotland,United Kingdom,Master,5,430.81250,234033,Extended Freedom Network,234033,1,,+7.6,"G0WUR, M0UKB",Mixed Mode
-GB7BE,BECCLES,England,United Kingdom,Peer,2,439.66250,234034,DVSPH,234034,1,,-9.000,M0JGX,TS1 TS2
 GB3IS,East Kilbride South Uist,Scotland,United Kingdom,Peer,7,430.88750,234035,BM,234035,1,,+7.600,G8SAU,Mixed Mode
 GB7IL,Inverness,Scotland,United Kingdom,Master,5,145.66250,234036,BM,234036,1,,-0.600,GM6GRE,TS1 TS2
 GB7NQ,EMF Camp Eastnor UK,England,United Kingdom,Master,10,430.87500,234037,BM,234037,1,,+7.6,M0VNA,TS1 TS2
 GB7GL,Glasgow  City Centre,Scotland,United Kingdom,Peer,7,430.85000,234038,Brandmeister,234038,1,,+7.600,GM7RYR,TS1 TS2
-GB7TX,Beccles,England,United Kingdom,Peer,0,434.01875,234039,DVSPH,234039,1,Type 1A DMO TETRA repeater.,+0.000,M0JGX,TS1 TS2
 GB3JB,Willoughby Hedge Wiltshire,England,United Kingdom,Peer,5,145.78750,234041,South West Cluster,234041,1,"The South West Cluster of 19 LINKED DMR Repeaters.<br><br>Slot 1, only TG 9, Stand alone coverage.  Plus, Dial-On-Demand TG's to other Networks.<br><br>Slot 2, only TG 950, Connected to the South West Cluster of 19 LINKED DMR Repeaters.<br><br>GB7AA 70cm, GB7BS 70cm, GB7DT 70cm, GB7DW 2m, GB7EW 70cm, GB7FB 70cm, GB7HD 2m, GB3JB 2m, GB7JB 70cm, GB7KT 70cm, GB7LZ 70cm, GB7MJ 70cm, GB7ND 70cm, GB7PF 70cm, GB7RD 70cm, GB7SD 70cm, GB7SP 70cm, GB7WW 70cm, GB7YD 70cm.<br><br>More details at: https://gb3jb-repeater.mailchimpsites.com<br>More details also available at: http://thesouthwestcluster.co.uk<br>",-0.600,G3ZXX,TS1 TS2
 GB7MJ,ROMSEY,England,United Kingdom,Master,5,430.63750,234042,SWC,234042,1,"Slot 1, only TG 9, Stand alone coverage.<br>Slot 2, only TG 950, Stand olone coverage<br>More details at: https://gb3jb-repeater.mailchimpsites.com",+9.000,G3KYG,TS1 TS2
 GB7CB,Livingston,Scotland,United Kingdom,Peer,4,439.71250,234044,Brandmeister,234044,1,,-9.000,GM7RYR,TS1 TS2
@@ -2046,7 +2047,6 @@ GB7BG,BATHGATW,Scotland,United Kingdom,Peer,1,439.66250,234212,BM,234212,1,TG1 2
 GB7BU,Bude,England,United Kingdom,Peer,1,439.62500,234213,SW Cluster,234213,1,,-9.000,G1BHM,TS1 TS2
 GB7VM,Aylesbury,England,United Kingdom,Peer,3,439.75000,234214,BM,234214,1,TS 1 RAYNET UK TS 2 BM,-9.00,G0RAS,TS1 TS2
 MB5YN,Wakefield,England,United Kingdom,Master,4,433.12500,234215,YNDMR,234215,1,,+5.000,M0YDG,Mixed Mode
-MB7IBK,Bracknell,England,United Kingdom,Peer,3,430.10000,234216,"BM, DMR-MARC",234216,1,"FM link to MB6BK and BM Talkgroup 23529, DMR-MARC TG 801, 810.",-0.00,G0NEF,Mixed Mode
 GB7LJ,Manchester,England,United Kingdom,Master,1,439.67500,234217,TGIF,234217,1,Repeater under construction<br>Talkgroups TBA,-9.000,G4FZP,TS1 TS2
 GB7RO,Haslingden,England,United Kingdom,Peer,3,430.26250,234218,IPSC2-FreeSTAR,234218,1,"Situated at 1000 ft above Haslingden. Overlooking the Rossendale Valley, Bury, Manchester and beyond.<br>Hoping to improve DMR coverage south of Rossendale, particularly for the North West of England users.",+9.000,M0LMN,TS1 TS2
 GB3RV,Haslingden,England,United Kingdom,Master,1,145.73750,234219,BM_2341_United_Kingdom,234219,1,None,-0.600,M0LMN,TS2
@@ -2176,7 +2176,6 @@ GB7JC,Liverpool,England,United Kingdom,,3,439.46250,235217,BM,235217,1,,-9.000,G
 GB7KU,Kirkby Underwood,England,United Kingdom,Peer,5,430.96250,235218,Freestar,235218,1,,7.600,G6SSN,TS1 TS2
 GB7TQ,Great hill Torquay,England,United Kingdom,,4,430.88750,235219,None,235219,1,,7.600,G8XST,
 GB7XX,Felling,England,United Kingdom,Peer,10,439.46250,235220,BM,235220,1,,-9.000,G4MSF,TS1 TS2
-GB7EB,Beccles,England,United Kingdom,Peer,2,439.57500,235222,DVSPH,235222,1,,-9.000,M0JGX,TS1 TS2
 GB7YL,Lowestoft,England,United Kingdom,Peer,1,145.78750,235223,Brandmeister,235223,1,,-0.600,G4TAD,TS1 TS2
 GB7OK,BECKENHAM,England,United Kingdom,Peer,3,145.71250,235224,"D-Star, C4FM",235224,1,,-0.600,G1HIG,Mixed Mode
 GB3WL,Wythall,England,United Kingdom,Master,5,430.95000,235225,dstar,235225,1,23580,+7.600,G4VPD,TS2
@@ -3092,7 +3091,6 @@ SR4DGD,Gora Dylewska,warmisko-mazurskie,Poland,Master,1,438.25000,260410,Brandme
 SR4OND,Olsztyn,warmisko-mazurskie,Poland,Master,1,438.27500,260420,Brandmeister,260420,1,,-7.600,SQ4LWO,TS1 TS2
 SR4BAU,Augustow,,Poland,,4,438.36250,260433,DMR-plus,260433,0,,-7.600,SP4MPN,TS1 TS2
 SR4UVE,Paslek,warmisko-mazurskie,Poland,Master,1,438.60000,260440,Brandmeister,260440,1,,-7.600,SP4KDK,TS1 TS2
-SR4MR,Mragowo,warmisko-mazurskie,Poland,Master,4,439.15000,260444,"DMR-plus, BM",260444,1,,-7.600,SQ4FAE,TS1 TS2
 SR4L,Lomza,podlaskie,Poland,Peer,1,438.10000,260445,"BM, DMR-plus",260445,1,,-7.600,SQ4NJQ,TS1 TS2
 SR4MWO,Mragowo,warmisko-mazurskie,Poland,Master,4,438.15000,260446,"DMRplus, BM",260446,1,,-7.600,SQ4FAE,TS1 TS2
 SR4BI,Juchnowiec,podlaskie,Poland,Master,4,438.46250,260454,BM,260454,1,"260,2604,26043,26045,260454",-7.600,SP4FEU,TS1 TS2
@@ -3672,7 +3670,6 @@ DB0DTR,Trier,Rheinland-Pfalz / Saarland,Germany,Peer,1,439.53750,262555,BM,26255
 DB0OHM,Hauptstr. 3A,,Germany,,1,144.85000,262556,None,262556,1,,0.000,DL1OHM,
 DB0IKS,Bergwerk Goettelborn,,Germany,,5,439.46250,262566,None,262566,0,,-7.600,DL8VQ,
 DO0BIT,Stockem  - Brimingen,Rheinland-Pfalz / Saarland,Germany,Peer,1,438.97500,262570,BM,262570,1,,-7.600,DO6PI,TS1 TS2
-DO0WIL,Greimerath,Rheinland-Pfalz / Saarland,Germany,Peer,1,438.40000,262580,Brandmeister,262580,1,,-7.600,DO8ALX,TS1 TS2
 DB0EW,Saarbruecken,,Germany,,1,439.52500,262588,DMR-plus,262588,1,,-7.600,DB7VM,TS1 TS2
 DB0ZDF,Mainz,Rheinland-Pfalz / Saarland,Germany,Peer,1,439.30000,262592,BM,262592,0,,-7.600,DL1ITU,TS1 TS2
 DF0MOT,Gr.Feldberg/Ts.,,Germany,Master,1,438.20000,262600,BM,262600,1,,-7.600,DF6RK,TS1 TS2
@@ -4190,7 +4187,7 @@ YM5KAA,Adana,Mediterranean Region,Turkiye,Peer,1,145.78750,286055,DMR,286055,1,2
 YM5KAA,Adana,Mediterranean Region,Turkiye,Peer,1,439.38750,286056,BM,286056,1,2002-28601,-7.600,YM5VKA,TS1 TS2
 YM6KTC,CANKIRI,Central Anatolia Region,Turkiye,Peer,1,439.17500,286057,BM,286057,1,AKRAD TG: 2862012<br>YM6KTC TG: 286057,-7.600,TA5HY,TS1 TS2
 YM3KO,Manisa,Aegean Region,Turkiye,Master,1,439.40000,286058,BM,286058,1,TG28645,-7.600,YM3KO,TS2
-YM4KSO,Aydin,Aegean Region,Turkiye,Master,1,439.16250,286059,Dmr,286059,1,286096<br>28609<br>286091<br>286092,-7.6000,"TB4DIK, YM4KSO",TS2
+YM4KSO,Aydin,Aegean Region,Turkiye,Master,2,439.16250,286059,Dmr,286059,1,286096<br>28609<br>286091<br>286092,-7.6000,"TB4DIK, YM4KSO",TS2
 YM2KA,Ankara,Central Anatolia Region,Turkiye,Peer,1,439.25000,286060,BM,286060,1,,-7.600,TA3AS,TS1 TS2
 YM2KRD,Ankara,Central Anatolia Region,Turkiye,Master,1,439.17500,286061,BM,286061,1,2862012,-7.600,"TA2ZE, TA5HY",TS1 TS2
 YM2KCL,KOCAELI,Marmara Region,Turkiye,Master,1,439.41250,286062,BM,286062,1,,-7.600,YM2KCL,TS1 TS2
@@ -5003,7 +5000,6 @@ N9CZV,Richmond,Indiana,United States,Peer,1,444.60000,310192,Navocom,310192,1,,+
 WA7DMR,Snoqualmie,Washington,United States,Peer,1,440.73750,310193,PNWDigital,310193,1,Valley Camp,+5.000,NO7RF,TS1 TS2
 KC5HWB,Corpus Christi,Texas,United States,Peer,9,444.60000,310194,CBridge 2.0,310194,1,www.DMRTexas.net,+5.000,KC5HWB,TS1 TS2
 W8LRK,HOWELL,Michigan,United States,Master,1,442.57500,310195,BrandMeister,310195,1,DMR ColorCode 01 / Slot 02 / TG 310195,+5.000,W8DSB,Mixed Mode
-W4DMM,Murfreesboro,Tennessee,United States,Peer,1,145.12000,310196,Brandmeister,310196,1,,-0.600,W4DMM,TS1 TS2
 KC4ANB,Trussville,Alabama,United States,Peer,1,442.10000,310197,BrandMeister,310197,1,Down for Maintenance until further notice.<br><br>More Info: https://www.kk4yoe.info<br>Contact Name: Wally KC4ANB<br>Email: kc4anb at gmail dot com<br>,+5.000,KC4ANB,TS1 TS2
 KC1FRJ,Presque Isle,Maine,United States,Peer,12,145.18000,310198,NEDECN,310198,1,"*Updated List - 12/2024*<br><br>Time Slot #1  Group Call 759 = SKYWARN<br>Time Slot #1  Group Call 9998 = Parrot*<br>Time Slot #1 - Group Call 9999 Audio Watch*<br>Time Slot #1  Group Call 1 = World Wide*<br>Time Slot #1  Group Call 3 = North America<br>Time Slot #1  Group Call 3172 = Northeast<br>Time Slot #1  Group Call 310 = TAC310*<br>Time Slot #1  Group Call 311 = TAC311*<br>Time Slot #1 - Group Call 312 = TAC312*<br>Time Slot #1  Group Call 8801 = NETAC 1*<br>Time Slot #1  Group Call 3109 = CT Statewide*<br>Time Slot #1  Group Call 3125 = MA Statewide*<br>Time Slot #1  Group Call 3133 = NH Statewide*<br>Time Slot #1  Group Call 3144 = RI Statewide*<br>Time Slot #1  Group Call 3150 = VT Statewide*<br><br>Time Slot #2  Group Call 8802 = NETAC 2*<br>Time Slot #2  Group Call 3181 = New England Wide (Mon. 8 PM Net)<br>Time Slot #2  Group Call 3029 = New Brunswick<br>Time Slot #2  Group Call 3123 = ME Statewide<br>Time Slot #2  Group Call 9 = Local Site<br>* PTT Activated<br><br>You Must Have [ARS] Disabled Within Your Radio<br> <br>Contact: Gerry, KC1FRJ<br>Email: gerryo@atlanticradio.com<br>Website: http://nedecn.org<br>",-0.600,KC1FRJ,TS1 TS2
 KD5QZD,Baton Rouge,Louisiana,United States,Master,1,443.10000,310199,Brandmeister,310199,1,,+5.000,KB5YSC,Mixed Mode
@@ -5290,7 +5286,7 @@ K5NEA,Jonesboro,Arkansas,United States,Peer,1,442.21250,310514,Brandmeister,3105
 K5CS,Russellville,Arkansas,United States,Peer,1,442.36250,310515,Brandmeister,310515,1,,+5.000,K5CS,TS1 TS2
 K5NSX,Sherwood,Arkansas,United States,Peer,1,443.90000,310516,BrandMeister,310516,1,,+5.000,AE5AU,Mixed Mode
 KC5MMW,Mena,Arkansas,United States,Master,1,147.99000,310517,Brandmeister,310517,1,,-3.480,KC5MMW,TS1 TS2
-N5CG,Little Rock,Arkansas,United States,Master,1,443.60000,310518,Branmeister,310518,1,,+5.000,K5TEL,TS1 TS2
+N5CG,Little Rock,Arkansas,United States,Master,1,443.60000,310518,Branmeister,310518,1,,+5.000,"K5TEL, N5QLC",TS1 TS2
 W1ZM,Searcy,Arkansas,United States,Peer,1,444.87500,310520,BrandMeister,310520,1,,+5.000,KJ5ORD,TS1 TS2
 W5KMP,Fayetteville,Arkansas,United States,None,1,443.12500,310521,Brandmeister,310521,1,,+5.000,W5KMP,TS1 TS2
 W5AUU,Conway,Arkansas,United States,Master,1,145.21000,310522,Brandmeister,310522,1,,-0.600,K5FRP,Mixed Mode
@@ -6092,6 +6088,7 @@ N4KVL,Loxahatchee,Florida,United States,Peer,1,443.72500,311385,BM,311385,1,TS:1
 N7LF,Hood River,Oregon,United States,Peer,1,443.07500,311387,PNW Digital,311387,1,,+5.000,N7LF,TS1 TS2
 N7LF,Cascade Locks,Oregon,United States,Peer,1,443.32500,311388,PNW Digital,311388,1,,+5.000,N7LF,TS1 TS2
 N7LF,Biggs Junction,Oregon,United States,Peer,1,443.32500,311389,PNW Digital,311389,1,,+5.000,N7LF,TS1 TS2
+N7LF,The Dalles,Oregon,United States,Peer,1,443.10000,311390,PNW Digital,311390,1,,+5.000,N7LF,TS1 TS2
 K7RPT,Portland,Oregon,United States,Peer,1,440.51250,311391,PNW Digital,311391,1,,+5.000,N7LF,TS1 TS2
 KN4EHX,Rogersville,Tennessee,United States,Master,1,440.56250,311392,BrandMeister,311392,1,,+5.000,KN4EHX,TS1 TS2
 N2MH,West Orange,New Jersey,United States,Peer,1,442.60000,311393,BrandMeister,311393,1,Under construction,+5.000,N2MH,Mixed Mode
@@ -6131,7 +6128,6 @@ KC7Z,Bremerton,Washington,United States,Peer,1,444.07500,311429,BrandMeister,311
 AK7DX,Marsing,Idaho,United States,Master,7,442.30000,311430,BM,311430,1,,+5.000,AK7DX,TS1
 NA7Q,Hammond,Oregon,United States,Peer,1,444.77500,311431,PNW Digital,311431,0,Pending Install,+5.000,NA7Q,TS1 TS2
 NA7Q,Seaside,Oregon,United States,Peer,1,444.90000,311432,PNW Digital,311432,0,Off-air,+5.000,NA7Q,TS1 TS2
-W6BSD,Redwood City,California,United States,Master,1,440.17000,311433,BrandMeister,311433,1,Bayarea Talk Group,+5.000,W6BSD,TS1 TS2
 KD5NDU,Water Valley,Mississippi,United States,Master,1,147.27000,311434,BrandMeister,311434,1,"The Repeater is located east of Water Valley, MS on Hwy 32.<br>Static TG's North Mississippi and NWS Memphis",+0.600,KD5NDU,TS1 TS2
 W7XM,North Las Vegas,Nevada,United States,Master,15,445.30000,311435,BrandMeister,311435,1,,+5.000,W7XM,TS1 TS2
 KA3JIJ,Gainesville,Georgia,United States,Peer,1,145.31000,311436,Brandmeister,311436,1,"Kenwood TKR750 with MMDVM operating wideband FM (123 Hz PL), DMR, Fusion, and D-Star.  Use PTT for TG selection",-0.600,KA3JIJ,Mixed Mode
@@ -6611,6 +6607,7 @@ K7STI,Las Vegas,Nevada,United States,Master,1,441.85000,311963,BM,311963,1,MMDVM
 WA7JH,Bremerton,Washington,United States,Peer,1,440.00000,311964,BrandMeister,311964,0,,+5.000,WA7JH,Mixed Mode
 KC5MOL,Harlingen,Texas,United States,Peer,1,443.37500,311965,BM,311965,1,TG3148 TS1<br>TG31482 TS2<br>TG3100 TS1,+5.000,KC5MOL,TS1 TS2
 WS5B,Salt Flat,Texas,United States,Master,1,444.62500,311967,"BM,TGIF,P25",311967,1,,+5.000,WS5B,Mixed Mode
+K3WRB,Jamestown,Pennsylvania,United States,Peer,8,444.82500,311968,BrandMeister,311968,1,"Time slot 1 is connected to the SVARC linked repeaters to talk group 314242 and is not aloud to be linked to anything other then 314242<br>Time slot 2 is for any linking anyone wants to do<br><br>Freq              City                State    Zip   Call            DMR Id   County<br>444.82500   Jamestown  , Pa   16134  K3WRB      311968   Crawford<br>444.37500  Greenville     , Pa   16125  KE3JP         314242   Mercer<br>444.02500  New Castle   , Pa               KB3YBB      310576   Lawrence<br>444.96250  Andover        , Oh  44003  W8VFD      310895    Ashtabula",+5.00,KE3JP,TS1 TS2
 KE6YEP,WEST COVINA,California,United States,Master,1,433.55000,311969,DMR,311969,1,,+5.000,KE6YEP,TS1 TS2
 WB6PHE,Las Vegas,Nevada,United States,Peer,1,449.70000,311970,BrandMeister,311970,1,,-5.0,WB6PHE,TS1 TS2
 KE6YJC,Bakersfield,California,United States,Peer,1,443.03750,311971,BM,311971,1,<b>DMR Recommended Talkgroups</b><br><b>Timeslot 1</b><br>California - 3106 (static)<br>Local - 2 (static)<br>Mountain West 1 - 31063 (static)<br>North America - 93<br>Worldwide - 91<br>TAC-310 - 310Nationwide - 3100<br><br><b>Timeslot 2</b><br>Mountain West - 31062 (static)<br><br>When adding your own talkgroups please use timeslot 1. Timeslot 2 is reserved for local traffic only.<br><br>Please email support@mountainwestdmr.org if you have any questions or issues.,+5.000,KE6YJC,TS1 TS2
@@ -7105,7 +7102,7 @@ W1DSR,Boston,Massachusetts,United States,Peer,1,447.07500,312507,MIT-NET,312507,
 N1IW,Chelmsford,Massachusetts,United States,Peer,2,145.18000,312508,NEDECN,312508,1,"(c-Bridge Partner of DMR-MARC)<br><br>Time Slot #1 - Group Call 759 = SKYWARN/911<br>Time Slot #1 - Group Call 9998 = Parrot*<br>Time Slot #1 - Group Call 1 = World Wide (Sat. Net)*<br>Time Slot #1 - Group Call 13 = WW English*<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 3172 = Northeast<br>Time Slot #1 - Group Call 3133 = NH Statewide<br>Time Slot #1 - Group Call 8801 = NETAC1*<br>Time Slot #1 - Group Call 113 = UA113*<br>Time Slot #1 - Group Call 123 = UA123*<br>Time Slot #1 - Group Call 310 = TAC310*<br>Time Slot #1 - Group Call 311 = TAC311<br>--------------------------------------<br>Time Slot #2 - Group Call 3181 = New England Wide<br>Time Slot #2 - Group Call 8 = Region North<br>Time Slot #2 - Group Call 3125 = MA Statewide<br>Time Slot #2 - Group Call 8802 = NETAC2*<br>Time Slot #2 - Group Call 9 = Local Site<br><br>* = PTT Activated<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br><br>Contact: Peter, K1SUB<br><br>Email: k1sub@arrl.net<br><br>Website: http://nedecn.org",-0.600,K1SUB,TS1 TS2
 NO1A,Acton,Massachusetts,United States,Master,1,146.42000,312509,NO1A,312509,1,,-1.500,NO1A,TS1 TS2
 W1MLL,Eastham,Massachusetts,United States,Peer,10,145.36000,312510,NEDECN,312510,1,Time Slot #1 - Group Call 1 = World Wide*<br>Time Slot #1 - Group Call 13 = WW English*<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 3172 = Northeast<br>Time Slot #1 - Group Call 310 = TAC310*<br>Time Slot #1 - Group Call 311 = TAC311*<br>Time Slot #1 - Group Call 113 = UA English 1*<br>Time Slot #1 - Group Call 123 = UA English 2*<br>Time Slot #1 - Group Call 759 = SKYWARN<br>Time Slot #1 - Group Call 8801 = NETAC 1*<br>Time Slot #1 - Group Call 9998 = Parrot<br>Time Slot #1 - Group Call 9999 = Audio Watch<br>****************************************<br>Time Slot #2 - Group Call 3181= New England (Mon. 8 PM Net)<br>Time Slot #2 - Group Call 8 = Region North<br>Time Slot #2 - Group Call 3125 = MA Statewide<br>Time Slot #2 - Group Call 8804 = Cape Net<br>Time Slot #2 - Group Call 9 = Local Site<br>Time Slot #2 - Group Call 8802 = NETAC 2* <br><br>* = PTT Activated<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br> Website: http://nedecn.org,-0.600,W1MLL,TS1 TS2
-N0VZC,Saint Bonifacius,Minnesota,United States,Peer,5,444.72500,312511,MNTRBO,312511,1,This is repeater is mostly used for for Events and special activities.<br>Repeater Testing,+5.000,N0VZC,TS1 TS2
+N0VZC,Saint Bonifacius,Minnesota,United States,Peer,2,444.72500,312511,MNTRBO,312511,1,This is repeater is mostly used for for Events and special activities.<br>Repeater Testing,+5.000,N0VZC,TS1 TS2
 W1JFR,Walpole,Massachusetts,United States,Peer,12,145.38000,312512,NEDECN,312512,1,(c-Bridge Partner of DMR-MARC)<br><br>Time Slot #1 - Group Call 759 = SKYWARN<br>Time Slot #1 - Group Call 9998 = Parrot*<br>Time Slot #1 - Group Call 1 = World Wide (Sat. Net)*<br>Time Slot #1 - Group Call 13 = WW English*<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 3172 = Northeast<br>Time Slot #1 - Group Call 8801 = NETAC1*<br>Time Slot #1 - Group Call 8804 = CAPENET*<br>Time Slot #1 - Group Call 3144 = RI Statewide*<br>Time Slot #1 - Group Call 113 = UA113*<br>Time Slot #1 - Group Call 123 = UA123*<br>Time Slot #1 - Group Call 310 = TAC310*<br>Time Slot #1 - Group Call 311 = TAC311<br>---------------------------------------------------------------------------------------------<br>Time Slot #2 - Group Call 3181 = New England Wide (Mon. Net 8 PM)<br>Time Slot #2 - Group Call 8 = Region North<br>Time Slot #2 - Group Call 3125 = MA Statewide<br>Time Slot #2 - Group Call 8802 = NETAC2*<br>Time Slot #2 - Group Call 9 = Local Site<br><br>* = PTT Activated<br><br>You Must Have [ARS] Disabled Within Your Radio<br>,-0.600,W1JFR,TS1 TS2
 K1XML,Marblehead,Massachusetts,United States,Peer,0,145.37000,312513,NEDECN,312513,1,"(c-Bridge Partner of DMR-MARC)<br><br>Time Slot #1 - Group Call 759 = SKYWARN<br>Time Slot #1 - Group Call 9998 = Parrot*<br>Time Slot #1 - Group Call 1 = World Wide (Sat. Net)*<br>Time Slot #1 - Group Call 13 = WW English*<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 3172 = Northeast<br>Time Slot #1 - Group Call 8801 = NETAC1*<br>Time Slot #1 - Group Call 113 = UA113*<br>Time Slot #1 - Group Call 123 = UA123*<br>Time Slot #1 - Group Call 310 = TAC310*<br>Time Slot #1 - Group Call 311 = TAC311*<br>Time Slot #2 - Group Call 3181 = New England Wide<br>Time Slot #2 - Group Call 8 = Region North<br>Time Slot #2 - Group Call 3125 = MA Statewide<br>Time Slot #2 - Group Call 8802 = NETAC2*<br>Time Slot #2 - Group Call 9 = Local Site<br><br>* = PTT Activated<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Contact: Alexander, K1XML<br><br>Email: k1xml@k1xml.net<br>Website: http://nedecn.org",-0.600,K1XML,TS1 TS2
 K1GAS,Hingham,Massachusetts,United States,Peer,1,146.43000,312514,NEDECN,312514,1,"(c-Bridge Partner of DMR-MARC)<br><br>Time Slot #1 - Group Call 9998 = Parrot*<br>Time Slot #1 - Group Call 1 = World Wide (Sat. Net)*<br>Time Slot #1 - Group Call 13 = WW English*<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 3172 = Northeast<br>Time Slot #1 - Group Call 8804 = CapeNet<br>Time Slot #1 - Group Call 8801 = NETAC1*<br>Time Slot #1 - Group Call 113 = UA113*<br>Time Slot #1 - Group Call 123 = UA123*<br>Time Slot #1 - Group Call 310 = TAC310*<br>Time Slot #1 - Group Call 311 = TAC311*<br>Time Slot #1 - Group Call 759 = SKYWARN/911<br>--------------------------------------<br>Time Slot #2 - Group Call 3181 = New England Wide<br>Time Slot #2 - Group Call 8 = Region North<br>Time Slot #2 - Group Call 3125 = MA Statewide<br>Time Slot #2 - Group Call 8802 = NETAC2*<br>Time Slot #2 - Group Call 9 = Local Site<br><br>* = PTT Activated<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Contact: Glenn, K1GAS<br><br>Email: <br>Website: http://nedecn.org",-1.500,K1GAS,TS1 TS2
@@ -7415,7 +7412,7 @@ W8TCM,Traverse City,Michigan,United States,Master,1,442.50000,312839,"BM, TGIF",
 W4GEM,Moore Haven,Florida,United States,Peer,6,927.68750,312840,BM,312840,1,,-25.000,W4GEM,TS1 TS2
 N6DOZ,Pahrump,Nevada,United States,Peer,15,445.02500,312841,TGIF.network,312841,1,"TS1 = TG51522<br>TS2 = TG31775, 51547",-5.000,N6DOZ,TS1 TS2
 N6DOZ,Angel Peak,Nevada,United States,Peer,15,449.80000,312842,TGIF.network,312842,1,"TS1 = TG51522<br>TS2 = TG31775, 51547",-5.000,N6DOZ,TS1 TS2
-N2MKT,NEWARK,New York,United States,Master,1,443.25000,312843,"BM,DMR+",312843,0,,+5.00,N2MKT,Mixed Mode
+N2MKT,NEWARK,New York,United States,Master,1,443.25000,312843,"BM,DMR+",312843,1,,+5.00,N2MKT,Mixed Mode
 WA6GDF,Seligman,Arizona,United States,Master,1,449.82500,312844,BM,312844,1,,-5.000,WA6GDF,TS1 TS2
 WA6GDF,Mohave Valley,Arizona,United States,Master,1,449.82500,312845,BM,312845,1,,-5.000,WA6GDF,TS1 TS2
 KD7FPK,Carson City,Nevada,United States,Master,4,444.32500,312846,BrandMiester,312846,1,,+5.000,KD7FPK,Mixed Mode
@@ -9474,7 +9471,7 @@ W4BAD,Carolina Beach,North Carolina,United States,Peer,1,444.26250,315094,Brandm
 N5EPP,Philadelphia,Mississippi,United States,Peer,1,147.33000,315095,Brandmiester,315095,1,None,0.600,K5NDW,TS2
 KK6X,Fairfield,California,United States,Peer,0,443.40000,315096,Brandmeister,315096,1,None,+5.000,KK6X,TS1 TS2
 NG6K,Layton,Utah,United States,Peer,1,927.26250,315097,AmComm,315097,1,None,-25.000,NG6K,TS1 TS2
-KK7GKG,Salt Lake City,Utah,United States,Peer,1,447.82500,315098,Brandmeister,315098,1,None,-5.000,"K7JL, KK7GKG",TS1 TS2
+KK7GKG,Salt Lake City,Utah,United States,Peer,1,447.85000,315098,Brandmeister,315098,1,None,-5.000,"K7JL, KK7GKG",TS1 TS2
 W4RAT,Richmond,Virginia,United States,Peer,1,443.58750,315101,DMRVA,315101,1,List of talkgroups at this link: http://www.dmrva.org/talkgroups/<br>See full system information at: http://www.dmrva.org/,+5.000,KD4BPZ,TS1 TS2
 WX4F,Fancy Gap,North Carolina,United States,Peer,1,443.93750,315102,NC-PRN-,315102,1,"Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #1 - Group Call 3 = N. America<br>Time Slot #2 - Group Call 2 = North Carolina/Tennessee<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Click here to view the Repeater's Coverage Area (http://24.172.25.174:85/resources/fancy_gap_coverage_map.jpg) <br><br>Contact Name: Gray, WX4F<br><br>Email: grayfulk@embarqmail.com",+5.000,WX4F,TS1 TS2
 K4IJ,Wytheville,Virginia,United States,Peer,1,443.26250,315103,NC-PRN,315103,1,Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #1 - Group Call 3 = N. America<br>Time Slot #2 - Group Call 2 = North Carolina/Tennessee<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Click here to view the Repeater's Coverage Area (http://24.172.25.174:85/resources/wytheville_coverage_map.jpg) <br><br>Contact Name: Mike Fariss<br><br>Email: mike.fariss@gmail.com,+5.000,K4IJ,TS1 TS2
@@ -10004,6 +10001,7 @@ AP2ARS,Islamabad,All Regions,Pakistan,Master,1,144.98500,410002,DMR,410002,1,PAR
 AP2ARS,Islamabad,All Regions,Pakistan,Peer,1,144.82500,410003,DMR,410003,1,PARS DMR Islamabad Repeater<br>TG 41033,+2.0,AP2ARS,TS1 TS2
 AP5CG,Islamabad,All Regions,Pakistan,Master,1,144.01000,410004,BM,410004,1,,+3.980,AP2HD,TS1 TS2
 AP2MHC,Multan,,Pakistan,Peer,1,438.50000,410005,BM,410005,1,,-8.300,AP2MHC,TS1 TS2
+AP2HD,Islamabad,All Regions,Pakistan,Master,1,444.00000,410006,BM,410006,1,,+5.000,AP2HD,TS1 TS2
 AP5ARS,Changla gali,,Pakistan,Peer,1,438.21500,410007,BM,410007,1,TG 410,-2.400,AP5ARS,TS1 TS2
 AP2ZAF,Faisalabad,,Pakistan,Master,1,432.21500,410008,"BM,DMR-FSD",410008,1,,+5.000,AP2ZAF,TS1 TS2
 AP5LHR,Lahore,All Regions,Pakistan,Peer,1,146.44000,410009,BM,410009,1,TG410,+2.40,AP2BDR,TS1 TS2
@@ -10813,6 +10811,7 @@ HR2RCH,Comayagua,Comayagua,Honduras,Peer,1,434.30000,708001,BM,708001,1,Time Slo
 HQ2WDP,Si Manuel,Cortes y Yoro,Honduras,Master,14,146.89000,708002,ADN SYSTEMS,708002,1,,-0.600,HQ2WDP,TS1
 HR2RCH,San Pedro Sula,Cortes y Yoro,Honduras,Peer,1,146.76000,708201,BM,708201,1,Time Slot 1= TG708<br>Time Slot 2= TG7082,-0.600,HR2DDL,TS1 TS2
 TI4DMR,San Jose,San Jose,Costa Rica,Peer,1,145.35000,712001,brandmeister,712001,1,RPT DGR6175 VHF 140-148MHZ<br>,-0.600,TI4DMR,TS1 TS2
+TI0RHU,San Jose,San Carlos,Costa Rica,Select Repeater Type,1,145.10000,712002,brandmeister,712002,1,,+0.600,TI2CVJ,TS1 TS2
 TI4DMR,San Jose,San Jose,Costa Rica,Peer,1,146.61000,712003,brandmeister,712003,1,tg-712<br>,-0.600,TI4DMR,TS1 TS2
 TI4OP,Alajuelita,San Jose,Costa Rica,Master,1,434.62500,712004,BrandMeister,712004,1,MMDVM Repeater Radios EM-400 TX - EM200 RX / TG712,+0.500,TI4OP,TS1 TS2
 TI4OP,Vazquez de Coronado,San Jose,Costa Rica,Master,1,439.85000,712005,BrandMeister,712005,1,Second Repeater,-0.500,TI4OP,TS1 TS2
