@@ -546,7 +546,7 @@ F5ZTF,Pic Neulos,Occitanie,France,Master,1,439.91250,208701,DSTAR,208701,1,,-9.4
 F1ZLQ,Narbonne,Alsace,France,,7,439.67500,208711,BM,208711,1,,-9.400,F4GKZ,TS1 TS2
 F1ZNP,Nmes,Alsace,France,,0,439.35000,208720,BM,208720,1,,7.600,F4HTU,TS1 TS2
 F1ZOO,Anduze,Alsace,France,,0,430.52500,208721,BM,208721,1,,9.400,F4HTU,TS1 TS2
-F1ZLM,Mejannes le clap,Alsace,France,,1,430.05000,208730,BM,208730,1,,9.400,F1MXG,TS1 TS2
+F1ZLM,Mejannes le Clap,Occitanie,France,Peer,1,430.05000,208730,BM,208730,1,,9.400,F1MXG,TS1 TS2
 F1ZLD,LEUCATE 11,Occitanie,France,Master,7,430.28750,208747,DMR-plus,208747,1,,+9.400,F1TUV,TS1 TS2
 F1ZOZ,MALVES EN MINERVOIS,Alsace,France,,1,430.02500,208765,BM,208765,1,,9.400,F1EUU,TS1 TS2
 F5ZJA,Pic Neulos,Occitanie,France,Master,1,439.82500,208766,BM,208766,1,,-9.400,F8BSY,TS1 TS2
@@ -1382,6 +1382,7 @@ IR6UCC,Monte Majella CH,Marche / Abruzzo,Italy,Peer,1,430.21250,222523,HamThings
 IR5UDP,Monte Cascetto,Tuscany,Italy,,1,430.62500,222525,DMR-plus,222525,1,,5.000,IZ5MMN,TS1 TS2
 IK2TIF,Sesto Calende,Lombardy,Italy,Peer,1,430.95000,222526,BrandMeister,222526,1,None,5.000,IK2TIF,TS1 TS2
 IR3ZWW,Belluno,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,0,430.71250,222527,BrandMeister,222527,1,None,+1.600,IU3OVK,TS1 TS2
+IR0ZWI,Rocca di Cave,Lazio / Umbria / Sardinia,Italy,Master,1,430.06250,222528,Brandmeister,222528,1,None,+1.600,IT9IFM,Mixed Mode
 IR5UCK,Monte Fiore Quarrata  PT,Tuscany,Italy,Master,1,431.48750,222535,BM,222535,1,22251/Toscana,+1.600,I5NOD,TS1 TS2
 IR5UCT,Loc . campi,Tuscany,Italy,,1,430.42500,222539,DMR-plus,222539,1,,5.000,IZ5OQO,TS1 TS2
 IR5UDV,Loc.la Noce Vernio P,Tuscany,Italy,,1,430.40000,222545,None,222545,1,,5.000,IZ5GTN,TS1 TS2
@@ -1541,11 +1542,11 @@ YO6OFL,Targu Mures,,Romania,,1,439.80000,226602,DMR-plus,226602,0,,-9.400,YO6OFL
 YO6NAM,brasov,Brasov / Covasna / Harghita / Mures / Sibiu,Romania,Peer,1,145.72500,226603,BM,226603,1,,-0.600,YO6NAM,TS1 TS2
 YO6NAM,Tampa,,Romania,,1,439.82500,226604,BM,226604,1,,-9.400,YO6FLW,TS1 TS2
 YO6NAM,Tampa,,Romania,,1,439.85000,226605,DMR-plus,226605,1,,-9.400,YO6FLW,TS1 TS2
-YO6F,Targu Mures,,Romania,,1,145.67500,226606,DMR-plus,226606,1,,-0.600,YO6OSC,TS1 TS2
+YO6F,Targu Mures,Brasov / Covasna / Harghita / Mures / Sibiu,Romania,Peer,1,145.67500,226606,DMR-plus,226606,1,,-0.600,YO6OSC,TS1 TS2
 YO6PWD,Paltinis,,Romania,,1,439.85000,226608,DMR-plus,226608,1,,-9.400,YO2LLQ,TS1 TS2
 YO6R,Reghin,Brasov / Covasna / Harghita / Mures / Sibiu,Romania,Peer,1,145.60000,226609,BM,226609,1,,-0.600,YO6SM,TS1
 YO6HDJ,FAGARAS BRASOV,,Romania,,1,431.40000,226610,DMR-plus,226610,0,,7.600,YO6Z,TS1 TS2
-YO6C,Targu Mures,,Romania,,1,439.80000,226612,DMR-plus,226612,1,,-7.600,YO6OSC,TS1 TS2
+YO6C,Targu Mures,Brasov / Covasna / Harghita / Mures / Sibiu,Romania,Peer,1,439.80000,226612,DMR-plus,226612,1,,-7.600,YO6OSC,TS1 TS2
 YO6KEK,REGHIN,,Romania,,1,439.95000,226699,None,226699,0,,-9.400,YO6ORO,
 YO8KIS,Str. Voinesti nr. 38,,Romania,,1,439.85000,226801,DMR-plus,226801,1,,-9.400,YO8OY,TS1 TS2
 YO9D,Ploiesti,,Romania,Master,1,438.77500,226901,BM,226901,1,,-7.600,YO3HJV,TS1 TS2
@@ -2052,7 +2053,7 @@ GB7RO,Haslingden,England,United Kingdom,Peer,3,430.26250,234218,IPSC2-FreeSTAR,2
 GB3RV,Haslingden,England,United Kingdom,Master,1,145.73750,234219,BM_2341_United_Kingdom,234219,1,None,-0.600,M0LMN,TS2
 GB7YM,Birmingham,England,United Kingdom,Peer,8,439.40000,234220,BM,234220,1,TG75,-9.000,G8NDT,TS1 TS2
 GB3XR,Stockport Manchester,England,United Kingdom,Master,1,430.98750,234221,Brandmeister,234221,1,Time Slot 1 = Dynamic<br>Time Slot 2 = HubNet Static (6 AM - 12 PM),+7.600,G0DMX,TS1 TS2
-GB7XN,Worksop,England,United Kingdom,Master,2,439.56250,234222,Freestar network,234222,1,None,-9.000,M8KBZ,TS1 TS2
+GB7XN,Worksop,England,United Kingdom,Master,2,439.56250,234222,TGIF network,234222,1,None,-9.000,M8KBZ,TS1 TS2
 MB0SWC,Yelverton,England,United Kingdom,Peer,3,144.91250,234223,South West Cluster,234223,1,Experimental simplex repeater DMR slot 2 TG950 RF linked to GB7RD connected to the South West Cluster,0.000,G3XOU,TS2
 GB3LS,Lincoln,England,United Kingdom,Peer,1,433.05000,234224,Brandmeister,234224,1,None,1.600,M0TEF,TS1 TS2
 M1RXO,Lincoln,England,United Kingdom,Peer,3,439.60000,234225,Brandmeister,234225,1,None,-9.000,"M1RXO, M0IYE",TS1 TS2
@@ -3461,6 +3462,7 @@ DB0BUX,Buxtehude - JO43UL,,Germany,,1,438.58750,262283,None,262283,0,,-7.600,DL6
 DB0HCC,Neuhaus Oste,,Germany,,1,438.57500,262284,None,262284,1,,-7.600,DL6EAT,
 DM0IZH,JO43SW  Itzehoe,,Germany,,1,439.87500,262285,None,262285,0,,-9.400,DL6EAT,
 DP8MKK,Neuberg,Hessen,Germany,Peer,1,439.47500,262286,Brandmeister,262286,1,None,-7.600,DN9DDD,Mixed Mode
+DB0ORT,Appenweier,Baden-Wuerttemberg,Germany,Peer,1,438.77500,262287,Brandmeister,262287,1,None,-7.600,DL2EMC,Mixed Mode
 DB0HEW,Geesthacht,,Germany,,1,438.55000,262290,DMR-plus,262290,1,,-7.600,DK4HPA,TS1 TS2
 DB0HUS,Husum,Hamburg / Schleswig-Holstein,Germany,Master,1,438.42500,262295,BM,262295,1,,-7.600,DB5NU,TS1 TS2
 DB0HEI,Heide,Hamburg / Schleswig-Holstein,Germany,Master,1,438.33750,262296,BM,262296,1,TG8 - Cluster AFu-Nord<br>External TG 26225,-7.600,DJ3LE,TS1 TS2
@@ -3891,6 +3893,7 @@ DB0PID,Piding,Bayern,Germany,,1,430.37500,262889,BrandMeister,262889,1,,0.000,DL
 DM0ET,Frensdorf,Bayern,Germany,,1,439.11250,262890,DMR-plus,262890,1,,-7.600,DK2ET,TS1 TS2
 DM0ESS,Sonthofen-Allgaeu,Bayern,Germany,Peer,1,439.95000,262891,BM,262891,1,,-9.400,DB7MJ,TS1 TS2
 DM0BGH,Burghausen,Bayern,Germany,,1,438.62500,262892,None,262892,1,,-7.600,DM5HR,TS1 TS2
+DM0ING,Ingolstadt,Bayern,Germany,Peer,1,438.68750,262893,BM,262893,1,,-7.600,DL6MCO,TS1 TS2
 DB0YC,Haibach,Bayern,Germany,,1,438.47500,262894,None,262894,1,,-7.600,DL2FS,
 DO0WUG,Langenaltheim,Bayern,Germany,Peer,1,439.21250,262895,DMR-plus,262895,1,,-7.600,DO1NAK,TS1 TS2
 DB0ONA,Dietramszell,Bayern,Germany,,1,439.52500,262896,DMR-plus,262896,1,,-7.600,DK6PX,TS1 TS2
@@ -6574,7 +6577,7 @@ KI0EO,Sioux City,Iowa,United States,Peer,1,444.62500,311926,BrandMeister,311926,
 KG0CK,Spencer,Iowa,United States,Peer,1,146.82000,311927,BrandMeister,311927,1,,-0.600,KG0CK,TS1 TS2
 W0GEN,Monona,Iowa,United States,Master,1,443.65000,311928,Brandmeister,311928,1,,+5.000,W0GEN,TS1 TS2
 N0INX,Grimes,Iowa,United States,Peer,1,444.72500,311929,Brandmeister,311929,1,,+5.000,N0VPR,Mixed Mode
-KD0PMM,LeMars,Iowa,United States,None,1,444.92500,311930,BM,311930,1,,+5.000,N0SOI,TS1 TS2
+KD0PMM,LeMars,Iowa,United States,Peer,1,444.92500,311930,BM,311930,1,,+5.000,N0SOI,TS1 TS2
 K0HU,Otho,Iowa,United States,Peer,5,443.57500,311931,yes,311931,1,,+5.000,K0HU,TS1 TS2
 N0BKB,Greenfield,Iowa,United States,Peer,1,444.55000,311933,3001,311933,1,,+5.000,N0BKB,TS1 TS2
 N0VPR,Johnston,Iowa,United States,Peer,1,442.57500,311934,Brandmeister,311934,1,,+5.000,N0VPR,TS1 TS2
@@ -7718,7 +7721,6 @@ W4CMB,Carnesville,Georgia,United States,Peer,1,443.20000,313169,BM,313169,1,Bran
 KC2IRV,Tannersville,Pennsylvania,United States,Peer,1,443.70000,313170,BM,313170,1,,+5.000,KC2IRV,TS1 TS2
 KI5WME,Thibodaux,Louisiana,United States,Master,1,443.02500,313174,BM,313174,1,TS2 TG 31225 Southeast Louisiana,+5.000,KI5WME,TS1 TS2
 WP4VW,College Park,Texas,United States,Peer,1,442.42500,313175,TGIF,313175,1,,+5.000,WP4VW,TS1 TS2
-WR4BEG,Randleman,North Carolina,United States,Master,1,443.07500,313176,"BM,TGIF",313176,1,"Brandmeister Network TS2, Local TG 9 TS2<br>TGIF Network on TS1<br>",+5.000,WR4BEG,TS1 TS2
 W3WZN,New Bern,North Carolina,United States,Peer,1,444.10000,313178,NCPRN,313178,1,See NCPRN.net,+5.000,"W3WZN, W3WDD",TS1 TS2
 KB6MRC,Monterey Park,California,United States,Master,0,446.86000,313179,DMR-MARC,313179,1,,-5.000,KB6MRC,Mixed Mode
 KI5WME,Houma,Louisiana,United States,Master,1,444.02500,313180,BM,313180,1,TS2 TG 31225 Southeast Louisiana,+5.000,KI5WME,TS1 TS2
@@ -9577,7 +9579,8 @@ KK7VNR,Lynnwood,Washington,United States,Peer,1,442.51250,315211,BrandMeister,31
 KR4HVV,Kenbridge,Virginia,United States,Peer,1,145.05000,315212,brandmister,315212,1,None,-0.600,KR4HVV,TS1 TS2
 WD6AML,Alpine,California,United States,Master,1,447.90000,315213,Western States DMR,315213,1,See westernstatesdmr.com,-5.000,WA6PYJ,TS1 TS2
 W7PBC,Alsea,Oregon,United States,Master,7,443.55000,315214,BrandMesiter,315214,1,None,+5.000,W7PBC,Mixed Mode
-KE9CNK,Schaumburg,Illinois,United States,Peer,1,447.12500,315215,YSF14260,315215,1,None,-5.000,KE9CNK,TS2
+KE9CNK,Schaumburg,Illinois,United States,Peer,1,447.12500,315215,YSF14260,315215,1,In test phase,-5.000,KE9CNK,TS2
+K0XM,Blue Springs,Missouri,United States,Peer,1,224.00000,315216,HBLink,315216,1,None,-1.600,K0XM,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,3,145.21000,315301,PNWDigital,315301,1,"Time Slot #1- Group Call 3153 = Washington Statewide 1<br>Time Slot #1- Group Call 3191 = Cascades 1<br><br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: http://www.pnwdigital.net",+2.78,NO7RF,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,0,443.15000,315302,NO7RF,315302,1,Demo/Testing,+5.000,NO7RF,TS1 TS2
 WA7DMR,Couer d Alene,Idaho,United States,Peer,1,440.92500,315303,PNWDigital,315303,1,"Time Slot #1- Group Call 3116 = Idaho Statewide 1<br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: https://pnwdigital.net",+5.000,NO7RF,TS1 TS2
@@ -10018,7 +10021,6 @@ AP5HSP,kalar kahar,All Regions,Pakistan,Peer,1,432.21500,410016,BM,410016,1,,+4.
 4S5SC,Enasalwatta,,Sri Lanka,Master,1,439.90000,413004,BM,413004,1,,-4.8,4S5SC,TS2
 4S5SC,Galle,,Sri Lanka,Master,13,439.90000,413005,"BM,DMR,TGIF",413005,1,TG413,-4.8,4S5SC,TS2
 OD5RAL,Beirut,Beirut,Lebanon,Master,1,438.10000,415101,BM,415101,1,,-5.000,OD5TE,TS1 TS2
-9K2RF,Surra,Kuwait,Kuwait,Master,1,145.77500,419001,BM,419001,1,,-1.75,9K2RF,TS1 TS2
 9K2SJ,35456  ALDIEYA,Kuwait,Kuwait,Peer,1,433.70000,419002,BM,419002,1,Kuwait 9K2SJ DMR Repeater -  under maintenance and upgrade now will be live shortly,-0.600,9K2SJ,TS2
 HZ1ZT,JEDDAH,Makkah,Saudi Arabia,Peer,1,144.23750,420002,BM,420002,1,,+3.1000,HZ1ZT,TS1 TS2
 7Z1TT,Jeddah,Makkah,Saudi Arabia,Peer,2,145.85000,420004,BM,420004,1,ime Slot # 1 - Group Call 430 = UAE<br>Time Slot # 1 - Group Call 422 = Oman<br>Time Slot # 1 - Group Call 4200003 = 7Z1TT  TG<br>Time Slot # 2 - Group Call 419 = KUWAIT<br>Time Slot # 2 - Group Call 420 = SAUDI ARABIA<br>Time Slot # 2 - Group Call 4200003 = Mg,-1.000,7Z1TT,TS1 TS2
