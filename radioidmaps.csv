@@ -237,7 +237,7 @@ PI1EHV,Eindhoven,Noord-Brabant,Netherlands,Peer,1,438.10000,BM,51.4458367,5.4453
 PI1EHV,Eindhoven,Noord-Brabant,Netherlands,,1,438.25000,BM,51.469280,5.486310,204502,,-7.600,ACTIVE,PE1DGW,TS1 TS2
 PI2BRD,Breda,Noord-Brabant,Netherlands,Peer,1,430.32500,BM,51.58993163445209,4.825083349985668,204510,,+1.600,ACTIVE,PE0SSB,TS1 TS2
 PI1EHV,Eindhoven,Noord-Brabant,Netherlands,Master,1,144.87500,BM,51.4392648,5.478633,204515,,+0.600,ACTIVE,PE1DGW,TS1
-PI1GLP,Geldrop,Noord-Brabant,Netherlands,,1,144.96250,None,51.418430,5.573310,204523,,0.000,ACTIVE,PA3GUU,
+PI1GLP,Geldrop,Noord-Brabant,Netherlands,Peer,1,438.47500,Nonexistent,51.418430,5.573310,204523,,-7.600,ACTIVE,PA3GUU,TS1 TS2
 PI2EHV,Eindhoven,Noord-Brabant,Netherlands,,1,430.10000,None,51.4392648,5.478633,204568,,1.600,ACTIVE,PE1RXQ,
 PI1KAR,Bladel,Noord-Brabant,Netherlands,,1,144.92500,None,51.37121075,5.234630644566941,204599,,0.000,ACTIVE,PI4KAR,
 PI1ZHM,Zelhem,Gelderland,Netherlands,Peer,1,438.28750,BM,52.0068482,6.3500598,204601,,-7.600,ACTIVE,PA3ANB,TS1 TS2
@@ -3420,7 +3420,6 @@ DB0DWL,Luebeck,Hamburg / Schleswig-Holstein,Germany,Peer,1,439.95000,BM,53.85683
 DB0THL,Lemgo,Nordrhein-Westfalen,Germany,Peer,1,438.62500,BM,52.01595,8.90517,262235,,-7.6,ACTIVE,DC2PI,Mixed Mode
 DB0GRF,Grafing,Bayern,Germany,Master,1,438.91250,BM,48.0349,11.94366,262236,Test,-7.6,ACTIVE,DH4CW,TS1 TS2
 DB0MIA,Hohwacht Bucht,,Germany,,2,439.02500,DMR-plus,,,262237,,7.600,ACTIVE,DB9HE,TS1 TS2
-DB0AW,ahaus,Nordrhein-Westfalen,Germany,Peer,1,439.16250,BM,52.038346816013814,6.929990755229527,262239,,-7.600,ACTIVE,DO1BTW,TS1 TS2
 DB0HPA,Laegerdorf,,Germany,Peer,1,439.51250,DMR-plus,53.8873062,9.5797245,262240,,-7.600,ACTIVE,DL9HPA,TS1 TS2
 DB0DND,Oberhausen,Bayern,Germany,Peer,1,438.86250,BM,48.726137,11.148252,262241,,-7.6,ACTIVE,DL2UKH,TS1 TS2
 DB0DAN,Zernien,Niedersachsen / Bremen,Germany,Peer,1,438.65000,BM,53.0656160,10.8972860,262242,None,-7.600,ACTIVE,"DL6YEA, DA1XX",TS1 TS2
@@ -4770,7 +4769,7 @@ VE7RKO,Prince George,British Columbia,Canada,Peer,1,433.50000,BM,54.0158330,-122
 VE7KRX,cranbrook,British Columbia,Canada,Peer,1,444.92500,private hb link,49.5000000,115.0000000,302459,None,+5.000,ACTIVE,VE7CRX,TS1
 VE2SWH,Sainte-Sophie,Quebec,Canada,Peer,2,448.67500,HOME,45.7956921,-73.9391855,302460,None,-5,ACTIVE,VA2SSK,TS1 TS2
 VE1VO,Liverpool,Nova Scotia,Canada,Peer,1,444.30000,Brandmister,44.0678440,-64.7186490,302461,None,+5.000,ACTIVE,VE1SMC,TS1 TS2
-VE3UHF,Hanover,Ontario,Canada,Master,1,146.91000,BM,44.1474970,-81.0145000,302462,None,-.600,ACTIVE,VE3BM,TS1 TS2
+VE3UHF,Hanover,Ontario,Canada,Master,1,147.35000,BM,44.1474970,-81.0145000,302462,None,+0.600,ACTIVE,VE3BM,TS1 TS2
 VE3NEM,Dutton,Ontario,Canada,Peer,1,445.60000,Brandmeister,42.6662000,-81.4963200,302463,None,-5.000,ACTIVE,"VE3NEM, VE3NRJ",TS1 TS2
 VE7YDQ,Dawson Creek,British Columbia,Canada,Peer,0,1.00000,BM,55.7505000,-120.2355,302464,None,0.0,ACTIVE,"VA7TCM, VE7SST, VE7HPB",TS1 TS2
 VA3ODR,Oshawa,Ontario,Canada,Peer,6,442.87500,Brandmeister,43.8975790,-78.8654000,302465,None,+5.000,ACTIVE,VE3EAB,TS1 TS2
@@ -5903,7 +5902,6 @@ NO7RF,Edelweiss,Washington,United States,Peer,5,443.38500,NO7RF,46.7000000,-117.
 KL7AA,Anchorage,Alaska,United States,Peer,1,444.20000,BrandMeister,61.121300,-149.721603,311181,3102 TS 2 Alaska Statewide full time<br>311181 TS 2 Local Repeater full time,+5.000,ACTIVE,KL7AA,TS1 TS2
 N5DBH,Spring,Texas,United States,3103,1,441.37500,Brandmeister,30.032221,-95.519531,311182,,+5.000,ACTIVE,N5DBH,1 + 2
 N5QZ,Searcy,Arkansas,United States,Peer,1,442.20000,Brandmeister,35.359627,-92.009163,311183,,+5,ACTIVE,N5QZ,TS1 TS2
-K2CC,Potsdam,New York,United States,Peer,1,443.35000,BrandMeister,44.6634159,-74.9991302,311184,,+5.00,ACTIVE,KC2YXU,TS1
 N4ULM,Fairview,Tennessee,United States,Master,1,442.32500,BrandMeister,35.930473,-87.106384,311185,,+5.000,ACTIVE,N4ULM,TS1 TS2
 N7IEI,Seattle,Washington,United States,Peer,1,440.90000,BrandMeister,47.58649,-122.31174,311186,This repeater is still under construction and test,+5.000,ACTIVE,N7IEI,"TS1, TS2"
 AA2C,Pickens,South Carolina,United States,Master/Peer,1,444.75000,BrandMeister,34.93758,-82.80621,311187,"Rocky Bald Mountain, Pickens, SC, TG 3145",+5.000,ACTIVE,AA2C,1
@@ -6156,7 +6154,6 @@ K5VXN,Bastrop,Texas,United States,Master,1,443.26250,ChicagoLand,30.135611,-97.4
 KD0KMT,Shreveport Louisiana,Louisiana,United States,Master,10,444.77500,BrandMeister,32.525200,-93.750191,311458,,+5.00,ACTIVE,KD0KMT,Mixed Mode
 KG4LDK,Hartford,Tennessee,United States,Peer,1,443.77500,BrandMeister,35.865002,-83.143890,311459,TS2=3147 Tenessee State Wide Only All The Time!!!<br>TS1=Local Talk Group 9<br>TS1= TG311459 Static All Time <br><br>Use TS1 for any other Dynamic Talk Groups.<br><br><br><br>,+5.000,ACTIVE,KG4LHC,Mixed Mode
 KJ7PLR,Cave Creek,Arizona,United States,Master,1,444.07500,DMRLink,33.8334,-111.9507,311460,DMRLink master meant to serve various world talk groups.,+5.000,ACTIVE,KJ7PLR,TS1 TS2
-K2CC,Potsdam,New York,United States,Peer,1,146.89500,BrandMeister,44.6634159,-74.9991302,311461,"Mixed mode repeater, Analog PL 151.4 Narrowband (12.5 KHz)<br>Talkgroup 2 Timeslot 1 is local<br>All Brandmeister Talkgroups are available via PTT",-0.6,ACTIVE,KC2YXU,Mixed Mode
 K0RQ,Fargo,North Dakota,United States,Master,1,443.40000,BrandMeister,46.867222,-96.822502,311462,,+5.000,ACTIVE,K0RQ,TS1 TS2
 KF7EEL,Chelan,Washington,United States,Master,7,147.56000,Internal HBLink,0.0,0.0,311463,"DMR side presently at 147.560 MHz, CC7. FM side (presently down 5-27-20) at 446.530 MHz, CTCSS 100.0. More info at https://qsl.net/kf7eel",+0.000,ACTIVE,KF7EEL,TS2
 W7JFO,Rexford,Montana,United States,Master,6,444.72500,BrandMeister,48.864391,-115.125099,311464,"Time Slot 1 Dynamic except for Scheduled Static 3130 Montana Statewide Saturdays 1900-2000 MST<br>Time Slot 2 31301 MPRG1 (Mac Pass Repeater Group 1), 31304 NW7RG (Northwest Repeater Group)",+5.000,ACTIVE,W7JFO,TS1 TS2
@@ -9106,7 +9103,6 @@ AA4CD,San Marcos,California,United States,Peer,0,447.30000,P25,33.2140000,-117.1
 KE7UUJ,Rock Springs,Wyoming,United States,Peer,11,448.02500,BM,41.572766,-109.206647,314691,,-5.000,ACTIVE,KE7UUJ,TS1 TS2
 WN1R,New Orleans,Louisiana,United States,Peer,5,443.60000,BM,29.90016,-89.94834,314692,"GULF COAST DMR NETWORK<br>TIME SLOT 2  TG-31011<br><br>$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$<br><br>This is a Multi Mode  DMR / D-Star / P25 / YSF/ NXDN / FM Repeater<br>Located on the West Bank in New Orleans<br>Servicing Algiers, Bell Chase, Gretna, Chalmette<br><br>$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$<br><br>Time Slot # 2 - 31011 = Gulf Coast DMR<br>Time Slot # 2    3199  = Hurricane Net<br>Time Slot # 2 - 31225  = Southeast Louisiana<br><br>$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$<br><br>TIME SLOT #1 WEEKLY NETS<br><br>TG-312801 - Thursday 1930-2200  NET, DMR Round Table<br>and general discussions about radios and DMR<br>network operation  anyone is welcome to join in to the NET.<br>Check-ins typically start @ 1915 -  Net Control is KD4VVZ",+5.0,ACTIVE,WN1R,TS1 TS2
 KD4DRP,Alachua,Florida,United States,Master,1,442.01250,P25,29.72,-82.40,314693,P25 NAC293,+5.00,ACTIVE,KD4DRP,Mixed Mode
-K5DPS,Kingwood,Texas,United States,Master,1,142.82500,BM,30.07655730740038,-95.16939252212521,314694,TS 1 - 312681<br>TS 2 - Open for Use,+5.000,ACTIVE,K5DPS,TS1 TS2
 N5BDJ,Houston,Texas,United States,Master,1,440.22500,BM,30.02937,-95.597316,314695,,+5.000,ACTIVE,N5BDJ,TS1 TS2
 N5BDJ,Houston,Texas,United States,Master,1,145.23000,BM,30.02937,-95.597316,314696,,-0.600,ACTIVE,N5BDJ,TS1 TS2
 N5BDJ,Houston,Texas,United States,Master,1,441.57500,BM,30.024148,-95.636429,314697,,+5.000,ACTIVE,N5BDJ,TS1 TS2
@@ -9265,7 +9261,7 @@ KC5EZZ,San Angelo,Texas,United States,Master,1,444.12500,CBridge 2.0,31.4637723,
 KC5HWB,Hillsboro,Texas,United States,Master,9,443.27500,CBridge 2.0,32.0109886,-97.1300061,314878,www.DMRTexas.net,+5.000,ACTIVE,KC5HWB,TS1 TS2
 KF5UGN,Arlington,Texas,United States,Peer,1,441.33750,BrandMeister,32.668060,-97.192429,314879,,+5.000,ACTIVE,N5RFX,TS1 TS2
 K5PLD,Pearland,Texas,United States,Peer,3,443.05000,TXGULFCOAST,29.5635666,-95.2860474,314880,TIME SLOT 1<br>8288  Brazoria County<br>3100  DCI Bridge (PTT 15)<br>3        North America (PTT 15)<br>310    TAC 310 (PTT 15)<br>311    TAC 311 (PTT 15)<br>312    TAC 312 (PTT 15)<br><br>TIME SLOT 2<br>8207  Houston<br>8686  SETECG<br>3175  South (PTT 15)<br>3148  Texas,+5.00,ACTIVE,K3JMC,TS1 and TS2
-K8KTO,FINDLAY,Ohio,United States,Peer,1,442.80000,162.248.88.117,41.0733486,-83.6463991,314881,None,5.000,ACTIVE,"K8KTO, N1OF",TS1 TS2
+K8KTO,FINDLAY,Ohio,United States,Peer,1,442.80000,162.248.88.117,41.0733486,-83.6463991,314881,None,+5.000,ACTIVE,"K8KTO, N1OF",TS1 TS2
 KG5EEL,Fort Worth,Texas,United States,Peer,1,442.00000,DMR,32.7554883,-97.3307658,314882,,+5.000,ACTIVE,KG5EEL,TS1 TS2
 AE5RJ,El Paso,Texas,United States,Master,1,443.60000,ELP DMR,31.871,-106.4207,314883,AZ-TRBONET<br><br>Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #1 - Group Call 3 = N. America<br>Time Slot #2 = Group Call 2 = AZ/NM Local<br>Time Slot #2 = Group Call 3100 = DCI Bridge<br>Time Slot #2 = Group Call 3176 = Regional SW<br>Time Slot #2 - Group Call 310 = TAC310<br><br><br>You Must Have [ARS] Disabled Within Your Radio<br><br><br>Contact Information:<br>azham_dmr-owner@yahoogroups.com,+5.000,ACTIVE,AE5RJ,TS1 TS2
 KG5CNG,San Angelo,Texas,United States,None,1,444.55000,mixed,31.4637723,-100.4370375,314884,,+5.000,ACTIVE,W5ETJ,Mixed Mode
@@ -10215,7 +10211,7 @@ BR6IC,Zhengzhou,Henan Hubei Anhui,China,Peer,11,439.77500,HBLink,34.7400000,113.
 BR7WGL,Guilin,Hunan Guangdong Guangxi Hainan,China,Peer,1,439.60000,tg,25.1533,110.1840,460115,None,-5.000,ACTIVE,BG7QCD,TS1
 BR5IW,Nanchang,Zhejiang Fujian Jiangxi,China,Master,10,439.50000,BM,28.7463,115.9108,460116,Time Slot #1 - Group Call 46079 = JiangXi<br>Time Slot #1 - Group Call 460791 = NanChang<br>Time Slot #2 - Group Call 46001 = China,-5.000,ACTIVE,BG5IEU,TS2
 BR5IA,Shangrao,Zhejiang Fujian Jiangxi,China,Master,6,439.30000,BM,28.0972,117.6727,460117,Network:BrandMeaster --Color Code:6<br>Assigned Linked TS1:460793  TS2:460791 TS1::46079<br>Operator:BG5IEU ID:4606918<br>Time Slot 1# - Group Call 460793 = ShangRao Local Organizations<br>Time Slot 1# - Group Call 460797 = GanZhou Local Organizations<br>Time Slot 1# - Group Call 460791 = NanChang Local Organizations<br>Time Slot 1# - Group Call 46079 = JiangXi Local Organizations<br>,-5.000,ACTIVE,BG5IUO,TS1 TS2
-BR2AJ,伊春,Heilongjiang Jilin Liaoning,China,Master,1,430.50000,bm,47.72833333333333,128.89777777777778,460118,,+5.000,ACTIVE,BD2AAJ,TS1 TS2
+BR2AJ,yichun,Heilongjiang Jilin Liaoning,China,Master,1,144.80000,bm,47.72833333333333,128.89777777777778,460118,,-0.600,ACTIVE,BD2AAJ,TS1 TS2
 BG5IUO,Shangrao,Zhejiang Fujian Jiangxi,China,Peer,6,439.30000,BM,28.0972,117.6727,460119,Network:BrandMeaster --Color Code:6<br>Assigned Linked TS1:460793  TS2:460791 TS1::46079<br>Operator:BG5IEU ID:4606918<br>Time Slot 1# - Group Call 460793 = ShangRao Local Organizations<br>Time Slot 1# - Group Call 460797 = GanZhou Local Organizations<br>Time Slot 1# - Group Call 460791 = NanChang Local Organizations<br>Time Slot 1# - Group Call 46079 = JiangXi Local Organizations<br>,-5.000,ACTIVE,BG5IUO,TS1 TS2
 BR6QZY,Jingzhou,Henan Hubei Anhui,China,Master,1,438.86500,DMR,30.185594845663882,111.77254258705989,460120,,-5.000,ACTIVE,BG6SMZ,TS1 TS2
 BR6RAB,Yichang,Henan Hubei Anhui,China,Master,1,439.65000,BMR,30.16362468,110.98639275,460121,,-5.00000,ACTIVE,BG6UHZ,TS1 TS2
