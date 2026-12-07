@@ -427,7 +427,7 @@ F6ZEM,Chateaubourg,Bretagne,France,Peer,3,430.16250,208094,brandmeister,208094,1
 F1ZLJ,GALGON,Nouvelle-Aquitaine,France,Master,1,430.21250,208095,DMR-plus,208095,1,,+9.400,F4GLJ,TS1 TS2
 F1ZOE,Paris,Ile-de-France,France,Peer,1,430.17500,208096,DMRF,208096,1,None,9.400,F1TDI,TS1 TS2
 F1ZVZ,LE BURGAUD,Occitanie,France,Peer,0,439.72500,208097,1,208097,1,None,0.000,F4INI,Mixed Mode
-F9RCL,Boulay-Moselle,Grand Est,France,Master,1,145.60000,208098,FD_ADN_2082_France_Digital,208098,1,None,0.600,F9RCL,TS1
+F9RCL,Boulay-Moselle,Grand Est,France,Master,1,145.60000,208098,2082.master.brandmeister.network,208098,1,None,0.600,F9RCL,TS1 TS2
 F1ZHW,Montfermeil,,France,,7,430.53750,208099,BM,208099,1,,9.400,F1TUV,TS1 TS2
 F1ZLL,2205 route de BRAS,,France,,1,430.56250,208101,BM,208101,1,,9.400,F1SER,TS1 TS2
 F5ZAI,Serre-Chevalier,Provence-Alpes-Cote d Azur,France,Peer,5,145.78750,208102,IPSC2 France3,208102,1,Relais Mixte des Gondrans 2450M,-0.600,F4EGG,Mixed Mode
@@ -449,6 +449,7 @@ F6ZHF,Chatenay-Malabry,Ile-de-France,France,Peer,1,430.12500,208117,Brandmeister
 F6ZFI,Chateaubourg,Bretagne,France,Peer,2,430.03750,208118,brandmeister,208118,1,None,+9.400,F1UOT,TS1 TS2
 F1ZSU,Aspremont,Ile-de-France,France,Master,1,430.42500,208119,BM,208119,1,,+9.400,F1BEH,TS1 TS2
 F6ZFR,BOURGBARRE,Bretagne,France,Peer,8,430.23750,208120,Brandmeister,208120,1,None,+9.400,F5LLX,TS1 TS2
+F5ZPY,Mimizan,Nouvelle-Aquitaine,France,Peer,1,144.85000,208121,IN94IE,208121,1,None,0.000,F6HCM,TS2
 F1ZSX,VILLENEUVE-LOUBET,,France,,1,439.88750,208146,None,208146,1,,-9.400,F1ATB,
 F1ZAS,Saint Saturnin les Avignon,Provence-Alpes-Cote d Azur,France,Peer,1,439.65000,208157,DMR-plus,208157,1,,-9.400,F1VN,TS1 TS2
 F5ZON,Roquebrune-sur-Argen,,France,,0,430.10000,208159,BM,208159,0,,1.600,F6FCE,TS1 TS2
@@ -844,7 +845,7 @@ E79DPD,Prijedor,,Bosnia and Hercegovina,Peer,1,145.60000,218112,BM,218112,1,,-0.
 9A0DNM,Ivanscica,Varadin,Croatia,Peer,1,438.41250,219003,BM,219003,1,,-7.600,9A6NVI,TS1 TS2
 9A0UKS,Pustike,,Croatia,,1,439.06250,219004,DMR-plus,219004,1,,-7.600,9A1BN,TS1 TS2
 9A0DDJ,Djakovo,,Croatia,,1,438.35000,219005,BM,219005,1,,-7.600,9A5DAT,TS1 TS2
-9A0DKT,Kutina Mramor brdo,,Croatia,,1,439.25000,219007,None,219007,1,,-7.600,9A4AM,
+9A0DKT,Kutina,Sisak-Moslavina,Croatia,Peer,1,439.25000,219007,Brandmeister,219007,1,,-7.600,9A4AM,TS1 TS2
 9A0DOG,Josipdol,,Croatia,,1,438.42500,219008,BM,219008,1,,-7.600,9A3MAJ,TS1 TS2
 9A0DBJ,Bjelovar,Bjelovar-Bilogora,Croatia,Peer,1,438.55000,219009,BM,219009,1,,-7.600,9A7BL,TS1 TS2
 9A0DZG,Zagreb - Sljeme,,Croatia,,1,438.57500,219010,BM,219010,1,,-7.600,9A2JY,TS1 TS2
@@ -1036,7 +1037,7 @@ IR8ZZT,Castellammare Di Stabia,Molise / Campania / Calabria,Italy,Master,1,430.4
 IR1CS,Mompantero,Piedmont / Liguria / Aosta,Italy,Peer,1,430.75000,222150,BM,222150,1,,5.000,IZ1GCT,TS1 TS2
 IR8ZZR,Siano,Molise / Campania / Calabria,Italy,Master,1,430.71250,222151,BM,222151,1,,+5.000,IZ8QAH,TS1 TS2
 IR0ZZT,Latina,Lazio / Umbria / Sardinia,Italy,Master,1,430.21250,222152,BM,222152,1,,+5.000,IZ0PAP,TS1 TS2
-IR1ZZX,Tortona,Piedmont / Liguria / Aosta,Italy,Master,1,430.41250,222153,BM,222153,1,,+5.000,IZ1XBB,TS1 TS2
+IR1ZZX,Tortona,Piedmont / Liguria / Aosta,Italy,Master,1,431.52500,222153,BM,222153,1,,+1.600,IZ1XBB,TS1 TS2
 IR1ZZY,Tortona,Piedmont / Liguria / Aosta,Italy,Master,1,430.30000,222154,BM,222154,1,,+5.000,IZ1XBB,TS1 TS2
 IR1ZZW,Tortona,Piedmont / Liguria / Aosta,Italy,Master,2,145.86250,222155,BM,222155,1,,+0.000,IZ1XBB,Mixed Mode
 IR9ZZA,Carini,Sicily,Italy,Master,1,430.27500,222156,BM,222156,1,,+5.000,IT9FNG,TS1 TS2
@@ -1185,7 +1186,7 @@ IR3UJH,Bolzano city,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,1,430.93750,2223
 IR3ZYB,Verona,Veneto / Trentino-AA / Friuli-VG,Italy,Master,3,430.33750,222307,DMR-Marc,222307,1,,+1.600,IK3DNV,TS1 TS2
 IR3UGT,Monselice,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,430.85000,222308,BM,222308,1,For problem call me telephone number +393286100168 Telegram X @iz3clg_mobile,+5.000,IZ3CLG,TS1 TS2
 IQ3VN,Passo Broccon,,Italy,,1,430.95000,222309,BM,222309,0,,5.000,IW3BOV,TS1 TS2
-IR3DB,Peschiera del Garda,,Italy,,1,145.79370,222310,BM,222310,1,,-0.600,IK3ITU,TS1 TS2
+IR3DB,Peschiera del Garda,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,1,145.79370,222310,BM,222310,1,,-0.600,IK3ITU,TS1 TS2
 IZ3VBY,Col Visentin,,Italy,,2,430.98750,222311,BM,222311,1,,5.000,IZ3VBY,TS1 TS2
 IR3UHL,Rosolina,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,430.00000,222312,BM,222312,1,For problem call me telephone number +393286100168 Telegram X @iz3clg_mobile,+5.0000,IZ3CLG,TS1 TS2
 IR3UIG,Mareno di Piave,,Italy,,1,431.42500,222313,BrandMeister,222313,1,,1.600,IZ3JZF,
@@ -2179,7 +2180,6 @@ GB7YL,Lowestoft,England,United Kingdom,Peer,1,145.78750,235223,Brandmeister,2352
 GB7OK,BECKENHAM,England,United Kingdom,Peer,3,145.71250,235224,"D-Star, C4FM",235224,1,,-0.600,G1HIG,Mixed Mode
 GB3WL,Wythall,England,United Kingdom,Master,5,430.95000,235225,dstar,235225,1,23580,+7.600,G4VPD,TS2
 GB7HH,Romford,England,United Kingdom,Master,3,439.75000,235226,"BM, DMR-plus",235226,1,,-9.000,M0UPM,TS1 TS2
-GB7PL,Plymouth Devon,England,United Kingdom,Master,8,439.47500,235228,DMR-plus,235228,1,,-9.000,G7TEM,TS1 TS2
 GB7WN,Essington,England,United Kingdom,Master,8,439.75000,235230,BM,235230,1,"Please use TG9 on Slot 2 for Local, Then 23580 for West Midlands & 23590 for East Midlands<br>or<br>Only use TG75 (23575) Salop Cluster on Slot 1",-9.000,G8NDT,TS1 TS2
 GB7DC,Derby,England,United Kingdom,Peer,1,439.35000,235232,FreeDMR Brandmeister,235232,1,,-9.000,G7NPW,TS1 TS2
 GB7NO,Northampton,England,United Kingdom,,3,439.51250,235234,Motorola,235234,1,,-9.000,M0NCW,TS1 TS2
@@ -3016,7 +3016,7 @@ SR7ULM,Lodz,dzkie,Poland,Master,1,439.40000,260042,Brandmeister,260042,1,,-7.600
 SR8LST,Swidnik,lubelskie,Poland,Master,1,438.37500,260043,"TetraPack, BM",260043,1,TG10-TG90 Local TetraPack<br>TG20           FM-POLAND Group<br>TG91-          BrandMeister Group,-8.000,SP8MB,Mixed Mode
 SR6DJG,Jelenia Gora,dolnolskie,Poland,Master,1,439.16250,260044,BM,260044,1,,-7.600,SP6TKP,TS1 TS2
 SR9SIM,Sosnowiec,lskie,Poland,Master,0,439.03750,260045,D-STAR,260045,1,D-STAR repeater,-7.6,SQ9SIM,Mixed Mode
-SR8Y,Rzeszow,podkarpackie,Poland,Peer,8,145.72500,260046,BM,260046,1,,-0.600,SP8EDI,TS1 TS2
+SR8Y,Rzeszow,podkarpackie,Poland,Peer,8,145.65000,260046,BM,260046,1,,-0.600,SP8EDI,TS1 TS2
 SR9OMP,Cieszyn,lskie,Poland,Master,1,438.93750,260047,Brandmeister,260047,1,,-7.600,SQ9NOO,TS1 TS2
 SR6MI,Mikowice,dolnolskie,Poland,Master,1,438.15000,260048,"BM,TGIF,ADN",260048,1,"BM<br>TS2 26067 26068<br>TGIF<br>TS1 26066<br>TS2 26067<br>ADN<br>TS2 26066, 26067",-7.6,SP6AW,TS1 TS2
 SR3DKA,Kalisz,wielkopolskie,Poland,Master,1,438.40000,260049,"Brandmeister, BM",260049,1,DMR::D-STAR::C4FM/Fusion,-7.600,SP3VZT,TS1 TS2
@@ -8276,7 +8276,7 @@ KD0TGF,Oshawa,Minnesota,United States,Master,2,442.37500,313799,KD0TGF-Network,3
 NH7CY,Minneapolis,Minnesota,United States,Master,11,927.90000,313800,Brandmeister,313800,1,Mixed mode: Analog/DMR/P25,-25.00,NH7CY,Mixed Mode
 WV5D,Soso,Mississippi,United States,Master,1,444.97500,313802,bm,313802,1,3128,+5.00,WV5D,Mixed Mode
 KB0YDU,Springfield,Missouri,United States,Master,9,442.00000,313803,BM,313803,1,Mobile Repeater for use by the Central States Communications Association Amateur Radio Club,+5.000,KB0YDU,Mixed Mode
-K2UWC,Haycock,Pennsylvania,United States,Peer,1,447.37500,313804,East Coast Digital,313804,1,MOTOROLA XPR8300 TEST REPEATER (OFF AIR),-5.000,K2UWC,TS1 TS2
+K2UWC,Haycock,Pennsylvania,United States,Peer,1,447.37500,313804,Interstate-2 Network Test Repeater,313804,1,MOTOROLA XPR8300 TEST REPEATER (OFF AIR),-5.000,K2UWC,TS1 TS2
 K2UWC,Haycock,Pennsylvania,United States,Peer,1,449.47500,313805,Interstate-3  Network,313805,1,Motorola XPR8300 Interstate Network Test Repeater<br>Interstate Network C-Bridge 3 (port 44)<br>see www.delmarvadmr.com for time slot & talk group assignments.<br><br>TS1 - PA 3142 Full Time<br>TS1 - Local 9 Full Time<br>TS1 - Northeast Regional 3172 Full Time<br><br>TS2 - NEPA Local 2 (31424) Full Time<br>TS2 - SCPA 31423 Full Time<br>TS2 - Local 8 Penn-Mar Full Time,-5.000,K2UWC,TS1 TS2
 K3AVR,Marco Island,Florida,United States,Master,1,444.81250,313806,BM,313806,1,,+5.000,K3AVR,TS1 TS2
 K7QDX,Sacramento,California,United States,Master,1,443.30000,313807,BM,313807,1,,+5.000,K7QDX,TS1 TS2
@@ -8471,7 +8471,7 @@ NG6K,Cedar Hills,Utah,United States,Peer,1,927.96250,314031,AmComm,314031,1,Moto
 K7VU,Sheridan,Wyoming,United States,Peer,1,449.97500,314032,BM,314032,1,,-5.000,K7VU,Mixed Mode
 K3OTW,Frankfort,Kentucky,United States,Master,8,442.87500,314033,KentuckyDMR,314033,1,,+5.000,K3OTW,TS1 TS2
 AA4CD,Los Angeles,California,United States,Peer,1,447.54000,314034,BM,314034,1,www.papasys.com,-5.000,AA4CD,TS1 TS2
-N0FON,HOLYOKE,Colorado,United States,Peer,4,445.16250,314035,RMHAM,314035,1,,-5.000,N0FON,TS1 TS2
+N0FON,HOLYOKE,Colorado,United States,Peer,7,445.16250,314035,RMHAM,314035,1,,-5.000,N0FON,TS1 TS2
 NY4Z,Alpine,New Jersey,United States,Peer,8,438.46250,314036,NY-DMR,314036,1,TS1-<br>TG 444 NYMETRO  FT<br>TS2<br>Private,-5.000,NY4Z,TS1 TS2
 WR3IRS,Montclair,New Jersey,United States,Peer,1,445.47500,314038,Interstate,314038,1,TS1 NJ Statewide (3134) full-time.<br><br>TS2 Local 2 TriState full-time.<br><br>Visit http://www.wr3irs.com for more information,-5.000,WN3A,TS1 TS2
 N0NEO,Carson,California,United States,Master,8,443.80000,314039,BM,314039,1,,+5.00,N0NEO,TS1 TS2
@@ -9276,7 +9276,6 @@ KX3B,Kelton,Pennsylvania,United States,Peer,1,146.92500,314932,Brandmeister,3149
 WY8G,Mount Gilead,Ohio,United States,Peer,1,224.94000,314933,BM,314933,1,,-1.6000,WY8G,TS1 TS2
 W2JJT,Plainview,New York,United States,Peer,1,445.23125,314934,BrandMeister,314934,1,None,-5.000,W2JJT,TS1 TS2
 N3YMS,Selbyville,Delaware,United States,Peer,1,441.31250,314935,Interstate,314935,1,Delmarvadmr.com,+5.000,N3YMS,TS1 TS2
-W7DXJ,Lake Havasu City,Arizona,United States,Master,1,448.45000,314936,Western States DMR,314936,1,None,-5.000,"W7DXJ, WA6PYJ",TS1 TS2
 WA6PYJ,La Canada,California,United States,Master,1,448.36000,314937,Western States DMR,314937,1,None,-5.000,WA6PYJ,TS1 TS2
 KG9OV,Maryville,Illinois,United States,Peer,7,927.03750,314938,KG9OV,314938,1,None,-25.000,KG9OV,TS1 TS2
 KF4CWI,Hollister,Florida,United States,Master,1,147.06000,314939,Brandmeister,314939,1,TS1 314939 Local Repeater<br>TS1 3124802 Palatka ARC<br>TS1 311099 FDARN<br>TS1 31128 NE FL ARES<br>TS2 3112 FL Statewide<br>TS2 31121 First Coast DMR<br>TS2 31127 FL Statewide ARES,+0.600,"KF4CWI, KD4BEE, WO5CID",TS1 TS2
@@ -9485,7 +9484,7 @@ WX4NN,Waleska,Georgia,United States,Peer,6,444.32500,315156,brandmeister,315156,
 KI5HPE,Tesuque,New Mexico,United States,Master,7,442.50500,315157,RMHAM,315157,1,None,+5.000,KI5HPE,TS1 TS2
 KI5HPE,Lamy,New Mexico,United States,Master,7,146.78000,315158,TRBO,315158,1,TS1 TG1<br>TS2 TG2,-0.600,"KE5ZBG, NR5ON",Mixed Mode
 KB8VLL,BAXTER SPRINGS,Kansas,United States,Peer,2,443.25000,315159,Brand Meister,315159,1,None,5.000,KB8VLL,Mixed Mode
-K2UWC,Haycock,Pennsylvania,United States,Peer,1,447.37500,315160,Interstate-4 Network Test Repeater,315160,1,None,-5.000,K2UWC,TS1 TS2
+K2UWC,Dade City,Florida,United States,Peer,1,443.68750,315160,Interstate-2 Network,315160,1,None,+5.000,K2UWC,TS1 TS2
 NI5A,Jonesboro,Arkansas,United States,Master,1,444.47500,315161,BM,315161,1,None,5.000,NI5A,TS1 TS2
 KJ6GEW,fair bluff,North Carolina,United States,Peer,12,443.03750,315162,brand,315162,1,None,0.000,KJ6GEW,TS2
 KR4HVV,Kenbridge,Virginia,United States,Peer,1,444.17500,315163,brandmister,315163,1,None,+5.000,KR4HVV,TS1 TS2
@@ -9540,6 +9539,7 @@ W7PBC,Alsea,Oregon,United States,Master,7,443.65000,315214,BrandMesiter,315214,1
 KE9CNK,Schaumburg,Illinois,United States,Peer,1,447.12500,315215,YSF14260,315215,1,In test phase,-5.000,KE9CNK,TS2
 K0XM,Blue Springs,Missouri,United States,Peer,1,224.00000,315216,HBLink,315216,1,None,-1.600,K0XM,TS1 TS2
 W0MOD,Sioux Falls,South Dakota,United States,Peer,1,443.80000,315217,BrandMeister,315217,1,None,+5.000,W0MOD,TS1 TS2
+K2UWC,Haycock,Pennsylvania,United States,Peer,1,447.37500,315218,Interstate-4 Network Test Repeater,315218,1,None,-5.000,K2UWC,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,3,145.21000,315301,PNWDigital,315301,1,"Time Slot #1- Group Call 3153 = Washington Statewide 1<br>Time Slot #1- Group Call 3191 = Cascades 1<br><br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: http://www.pnwdigital.net",+2.78,NO7RF,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,0,443.15000,315302,NO7RF,315302,1,Demo/Testing,+5.000,NO7RF,TS1 TS2
 WA7DMR,Couer d Alene,Idaho,United States,Peer,1,440.92500,315303,PNWDigital,315303,1,"Time Slot #1- Group Call 3116 = Idaho Statewide 1<br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: https://pnwdigital.net",+5.000,NO7RF,TS1 TS2
@@ -10004,8 +10004,8 @@ A65BP,Umm Al Qwain,Umm al-Quwain,United Arab Emirates,Peer,1,145.41250,430003,Br
 EP4IRN,Tabriz,Teheran,Iran,Master,1,145.45000,432001,BM,432001,0,,-1.000,EP4IRN,TS1 TS2
 UK8FFB,Andijan,,Uzbekistan,Master,1,438.77500,434001,BrandMeister,434001,1,"2503,401,434,2501",-7.6,UK8FFB,TS1 TS2
 UK8FFB,Andijan,,Uzbekistan,Master,1,145.77500,434002,BrandMeister,434002,1,2501,-0.600,UK8FFB,TS1 TS2
-UK8APD,Tashkent,,Uzbekistan,Peer,1,438.72500,434003,BrandMeister,434003,1,434,-6.925,UK8APD,TS1 TS2
-UK8APD,Tashkent,,Uzbekistan,Peer,1,438.72500,434004,BrandMeister,434004,1,434,-6.925,UK8APD,TS1 TS2
+UK8APD,Tashkent,All Regions,Uzbekistan,Peer,1,438.72500,434003,BrandMeister,434003,1,434,-6.925,UK8APD,TS1 TS2
+UK8APD,Tashkent,All Regions,Uzbekistan,Peer,1,438.72500,434004,BrandMeister,434004,1,434,-6.925,UK8APD,TS1 TS2
 JQ1YUX,Tokyo,Kanto,Japan,local,1,431.00000,440001,network,440001,1,Under testing,0,JQ1YUX,TS2
 JQ1YUX,Oota-Ku Tokyo,Kanto,Japan,local,1,431.00000,440002,network,440002,1,,0,JQ1YUX,TS1 TS2
 JQ1ZWX,Yokohama,Kanto,Japan,Master,1,438.59000,440003,TGIF 44050,440003,1,The system is currently running on experiments at close range using dummy load.,0,JQ1ZWX,TS2
@@ -10128,7 +10128,7 @@ BR4SZD,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,438.72500,460057,BM4601,4
 BR4SZE,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,438.82500,460058,BM4601,460058,0,TS1:TG46001()<br>TS2:TG4600512,-7.250,BD4SQF,Mixed Mode
 BR4SZF,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,438.92500,460059,BM4601,460059,0,TS1:TG46001()<br>TS2:TG4600512,-7.250,BD4SQF,Mixed Mode
 BR4SZG,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,439.02500,460060,BM4601,460060,0,TS1:TG46001()<br>TS2:TG4600512,-7.250,BD4SQF,Mixed Mode
-BR7JAE,guangdong shanwei lufeng,Hunan Guangdong Guangxi Hainan,China,Peer,1,439.30000,460061,172.0.0.1,460061,1,,-5.0000,"BD7IMB, BA7ODN",TS1 TS2
+BR7JAE,guangdong shanwei lufeng,Hunan Guangdong Guangxi Hainan,China,Peer,1,439.30000,460061,172.0.0.1,460061,1,,-5.0000,"BD7IMB, BA7LBC, BA7ODN",TS1 TS2
 BR4UHM,Nantong,Shanghai Shandong Jiangsu,China,Master,1,437.25000,460062,BM,460062,0,TG46001,-5.000,BG4UOH,TS1 TS2
 BD6QX,Laohekou,Henan Hubei Anhui,China,Master,1,439.52500,460064,DMR,460064,1,,-0.500,BD6QX,TS1 TS2
 BR4UQD,Nan Tong,Shanghai Shandong Jiangsu,China,Master,1,439.30000,460065,BM,460065,0,,-5.000,BG4UVJ,TS1 TS2
