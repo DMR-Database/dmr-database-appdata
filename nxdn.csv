@@ -1867,7 +1867,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1907,BH8DHV,Weidong,Chengdu CitySichuan,,China
 1908,ON5SA,Mich,Arlon,,Belgium
 1909,SP8LNK,Stanislaw,Lezajsk,podkarpackie,Poland
-1910,9W2NUF,Naufal,Kelantan,West Malaysia,Malaysia
 1911,VU2DLX,Dinyar,Mumbai,Maharashtra,India
 1912,MM3SJJ,Sam,Montrose,Scotland,United Kingdom
 1913,KK4JRW,Les,Newton,North Carolina,United States
@@ -2271,6 +2270,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2322,TA4PS,Orcun,Antalya,Mediterranean Region,Turkiye
 2323,W6ADF,Todd,Valley Center,California,United States
 2324,KI5LFM,Joe,Shenandoah,Texas,United States
+2325,BD7IMB,Yongquan,Lufeng City  Shanwei City  Guangdong Province,Hunan Guangdong Guangxi Hainan,China
 2326,AA7GM,Janet,Reno,Nevada,United States
 2327,KB9LMJ,Travis,Watkins,Colorado,United States
 2328,GM4UPX,Ian,Jedburgh,Scotland,United Kingdom
@@ -2443,7 +2443,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2502,IT9XVU,Antonino,Agira,Sicily,Italy
 2504,IU2CAP,Filippo,Terno disola,Lombardy,Italy
 2505,CE7TD,Ruben,Temuco,La Araucania,Chile
-2506,XE1SSM,Omar,Agua Dulce,Veracruz,Mexico
 2507,LU4DQ,Radio Club Quilmes,QUILMES,Buenos Aires,Argentina Republic
 2508,WW4BSA,Jeffrey,Orange Park,Florida,United States
 2509,E29QZB,Dusit,Phangnga City,Phangnga,Thailand
@@ -9733,7 +9732,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 9945,KJ6FAA,Travis,Santee,California,United States
 9946,HB9HHF,Paul,Geneva,Geneva,Switzerland
 9947,DG1MJG,Thomas,Kaufbeuren,Bayern,Germany
-9948,BG3HAF,Renliming,,Inner Mongolia,China
 9949,M6YBL,Allan,Durham,England,United Kingdom
 9950,PE1AZX,John,Munnekezijl,Friesland,Netherlands
 9951,KF5HSH,Berrisford,Missouri City,Texas,United States
@@ -17392,7 +17390,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 17734,KR4IUE,Michael,Abbeville,South Carolina,United States
 17735,W2SOC,Tim,Myrtle Beach,South Carolina,United States
 17736,N0YSQ,Gary,Odessa,Missouri,United States
-17737,VE3YHW,Steve,St Thomas,Ontario,Canada
+17737,VE3YHW,Steve,,Ontario,Canada
 17738,HJ6MVV,Miguel,Dosquebradas,Risaralda,Colombia
 17739,KB1SEM,Jared,Thomaston,Maine,United States
 17740,BV1EU,Cc,Ilan,Eastern Taiwan,Taiwan
@@ -18425,7 +18423,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 18771,YG1RAF,Sidiq,Tangerang,Banten,Indonesia
 18772,KB3ITE,David,Shillington,Pennsylvania,United States
 18773,SP9CEK,Jacek,,,Poland
-18774,VR2WMI,Chiu-Ngai,Hong Kong,Hong Kong,Hong Kong
+18774,VR2WMI,Chiu-Ngai,,Hong Kong,Hong Kong
 18775,F4WFV,Ricky,None,Occitanie,France
 18776,KJ5CKM,Jorge,San Benito,Texas,United States
 18777,EA5JQP,Gonzalo,Valencia,Valencia,Spain
@@ -18459,7 +18457,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 18805,R8CFV,Sergey,Yekaterinburg,All Regions,Russia
 18806,W4JDY,Joe,Beavercreek,Ohio,United States
 18807,PY2FRG,Fabio,Sao Paulo,Sao Paulo,Brazil
-18808,KO6SAB,Stephen,Hollister,California,United States
+18808,KO6SAB,Stephen,Chattanooga,Tennessee,United States
 18809,EA4IMF,Juancarlos,Madrid,Madrid,Spain
 18810,NI4Y,Lin,Atlanta,Georgia,United States
 18811,KQ4YKF,Alexandre,Havana,Florida,United States
@@ -18474,12 +18472,54 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 18820,PY5NBX,Gilmar,Curitiba,Parana,Brazil
 18821,KD3CXM,Kenneth,Philadelphia,Pennsylvania,United States
 18822,KE2JSK,Anton,Port Washington,New York,United States
+18823,VE3XCS,Chris,London,Ontario,Canada
+18824,KB8KLK,Jonathan,Toledo,Ohio,United States
+18825,BG2KKQ,Guangwei,Changchun,Heilongjiang Jilin Liaoning,China
+18826,KF8ACW,Dustin,Hamilton,Ohio,United States
+18827,DU1QVK,Gerry,Quezon City,National Capital Region,Philippines
+18828,VK2NAT,Nathan,Sydney,New South Wales,Australia
+18829,VK6ISS,Ian,Bunbury,Western Australia,Australia
+18830,TB9GCC,Orhan,Bitlis,Southeastern Anatolia Region,Turkiye
+18831,N8IC,Geoffrey,Wayne,West Virginia,United States
+18832,KK7VKN,Thor,Pearce,Arizona,United States
+18833,DL8EM,Jan,Nidda,Hessen,Germany
+18834,ZL4CEL,Terry,Mosgiel,South Island,New Zealand
+18835,EA5KCC,Jorge,Valencia,Valencia,Spain
+18836,M6PWV,Peter,Wargarve,,United Kingdom
+18837,BH6TAC,Zard,Wuhan,Henan Hubei Anhui,China
+18838,HJ7APU,Alexander,Tunja,Boyaca,Colombia
+18839,KM8RTT,Jeffrey,Muskegon,Michigan,United States
+18840,PY6NJ,Natacio,Vitoria Da Conquista,Bahia,Brazil
+18841,SP5MG,Piotr,Warszawa,mazowieckie,Poland
+18842,G8XGT,Martin,Bury St Edmunds,England,United Kingdom
+18843,KC1PHM,Christopher,Wallingford,Connecticut,United States
+18844,KK7VBG,David,Graham,Washington,United States
+18845,SQ4KDE,Jaroslaw,Piatki Wielki,warmińsko-mazurskie,Poland
+18846,KO6OJN,Karl,Clayton,California,United States
+18847,F1RCQ,Denis,Mesnil Saint Laurent,,France
+18848,PY6JBE,Cleber,Vitoria Da Conquista,Bahia,Brazil
+18849,W4KNA,Robert,Sylva,North Carolina,United States
+18850,R3BHP,Pavel,Moscow,All Regions,Russia
+18851,KE4KNC,David,Middleburg,Florida,United States
+18852,G0VCW,Richard,Lowestoft,England,United Kingdom
+18853,WB9TJL,Aj,Belvidere,Illinois,United States
 18854,KC9MEC,Gene,South Bend,Indiana,United States
 18855,9W2JAP,Jabidin,Shah Alam,West Malaysia,Malaysia
 18856,N6RDT,David,Avondale,Arizona,United States
 18857,WA3QWA,Marc,Chesapeake,Virginia,United States
 18858,W9CPF,Christopher,Healdsburg,California,United States
 18859,PA3GYV,Werner,Alphen aan den Rijn,,Netherlands
+18860,KC9ETP,John,South Bend,Indiana,United States
+18861,WB4Y,William,Granite Falls,North Carolina,United States
+18862,KC1YIB,Jasper,Wallingford,Connecticut,United States
+18863,HK4XWZ,Mauricio,Medellin,Antioquia,Colombia
+18864,CN8TAG,RACHID,Bouznika,,Morocco
+18865,CT7BFX,Jose,Amora,Regiao de Lisboa,Portugal
+18866,KI5QCE,Brian,Albuquerque,New Mexico,United States
+18867,M0VGX,Robert,Hampshire,England,United Kingdom
+18868,K4MLB,George,Melbourne Beach,Florida,United States
+18869,CD3OTN,Sergio,Maipu,Reg.Metr. de Santiago,Chile
+18870,KD3EDA,Eric,Upper Darby,Pennsylvania,United States
 18888,BG7NNO,Ming,Nansha District Guangzhou City Guangdong Province,Hunan Guangdong Guangxi Hainan,China
 18889,BG6TWT,Tim,Wuhan,Henan Hubei Anhui,China
 18890,W6PGC,Patrick,San Jose,California,United States
