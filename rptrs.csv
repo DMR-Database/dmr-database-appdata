@@ -1129,7 +1129,7 @@ IR7ZZN,Torremaggiore,Apulia / Basilicata,Italy,Peer,1,431.40000,222247,BM,222247
 IR3ZXU,Castello Tesino,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,430.95000,222248,BM,222248,1,,+5.000,IW3BVS,TS1 TS2
 IR0ZYH,Rocca Priora RM,Lazio / Umbria / Sardinia,Italy,Peer,1,430.27500,222249,HamThings,222249,1,SL1 = TG222<br>SL1 = TG222995<br>SL2 = TG22201,+1.600,IU6SSZ,TS1 TS2
 IR1ZYN,Santo Stefano d Aveto,Piedmont / Liguria / Aosta,Italy,Master,1,430.52500,222250,BM,222250,1,,+5.000,IW4ELZ,TS1 TS2
-IR3ZXH,Domegge di Cadore,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,430.81250,222251,BM,222251,1,,-285.425,IW3GXX,TS1 TS2
+IR3ZXH,Domegge di Cadore,Veneto / Trentino-AA / Friuli-VG,Italy,Master,1,430.81250,222251,BM,222251,1,,0.000,IW3GXX,TS1 TS2
 IR3ZXX,Villorba,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,1,145.61250,222252,BM,222252,1,222345 RETE DOLOMITI,-0.600,IZ3HPC,TS1 TS2
 IR1ZZN,Perosa Argentina,Piedmont / Liguria / Aosta,Italy,Master,1,430.16250,222253,BM,222253,1,,+5.000,IW1ELM,TS1 TS2
 IR3ZVI,Bolzano,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,1,430.38750,222255,BM,222255,1,Hytera RD985.,+1.600,IW3BTS,TS1 TS2
@@ -1381,7 +1381,6 @@ IR6UCC,Monte Majella CH,Marche / Abruzzo,Italy,Peer,1,430.21250,222523,HamThings
 IR5UDP,Monte Cascetto,Tuscany,Italy,,1,430.62500,222525,DMR-plus,222525,1,,5.000,IZ5MMN,TS1 TS2
 IK2TIF,Sesto Calende,Lombardy,Italy,Peer,1,430.95000,222526,BrandMeister,222526,1,None,5.000,IK2TIF,TS1 TS2
 IR3ZWW,Belluno,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,0,430.71250,222527,BrandMeister,222527,1,None,+1.600,IU3OVK,TS1 TS2
-IR0ZWI,Rocca di Cave,Lazio / Umbria / Sardinia,Italy,Master,1,430.06250,222528,Brandmeister,222528,1,None,+1.600,IT9IFM,Mixed Mode
 IR5UCK,Monte Fiore Quarrata  PT,Tuscany,Italy,Master,1,431.48750,222535,BM,222535,1,22251/Toscana,+1.600,I5NOD,TS1 TS2
 IR5UCT,Loc . campi,Tuscany,Italy,,1,430.42500,222539,DMR-plus,222539,1,,5.000,IZ5OQO,TS1 TS2
 IR5UDV,Loc.la Noce Vernio P,Tuscany,Italy,,1,430.40000,222545,None,222545,1,,5.000,IZ5GTN,TS1 TS2
@@ -3016,7 +3015,7 @@ SR6DJG,Jelenia Gora,dolnolskie,Poland,Master,1,439.16250,260044,BM,260044,1,,-7.
 SR9SIM,Sosnowiec,lskie,Poland,Master,0,439.03750,260045,D-STAR,260045,1,D-STAR repeater,-7.6,SQ9SIM,Mixed Mode
 SR8Y,Rzeszow,podkarpackie,Poland,Peer,8,145.65000,260046,BM,260046,1,,-0.600,SP8EDI,TS1 TS2
 SR9OMP,Cieszyn,lskie,Poland,Master,1,438.93750,260047,Brandmeister,260047,1,,-7.600,SQ9NOO,TS1 TS2
-SR6MI,Mikowice,dolnolskie,Poland,Master,1,438.15000,260048,"BM,TGIF,ADN",260048,1,"BM<br>TS2 26067 26068<br>TGIF<br>TS1 26066<br>TS2 26067<br>ADN<br>TS2 26066, 26067",-7.6,SP6AW,TS1 TS2
+SR6MI,Milkowice,dolnolskie,Poland,Master,1,438.15000,260048,"BM,TGIF,ADN",260048,1,"BM<br>TS2 26067 26068<br>TGIF<br>TS1 26066<br>TS2 26067<br>ADN<br>TS2 26066, 26067",-7.6,SP6AW,TS1 TS2
 SR3DKA,Kalisz,wielkopolskie,Poland,Master,1,438.40000,260049,"Brandmeister, BM",260049,1,DMR::D-STAR::C4FM/Fusion,-7.600,SP3VZT,TS1 TS2
 SR9PSD,Pszw,lskie,Poland,Master,9,439.31250,260050,BM,260050,1,,-7.600,SQ9DIQ,TS1 TS2
 SR2GG,Szubin,kujawsko-pomorskie,Poland,Master,12,439.90000,260051,BM,260051,1,,-9.400,SP2GG,TS1 TS2
@@ -3890,7 +3889,7 @@ DM0ET,Frensdorf,Bayern,Germany,,1,439.11250,262890,DMR-plus,262890,1,,-7.600,DK2
 DM0ESS,Sonthofen-Allgaeu,Bayern,Germany,Peer,1,439.95000,262891,BM,262891,1,,-9.400,DB7MJ,TS1 TS2
 DM0BGH,Burghausen,Bayern,Germany,,1,438.62500,262892,None,262892,1,,-7.600,DM5HR,TS1 TS2
 DM0ING,Ingolstadt,Bayern,Germany,Peer,1,438.68750,262893,BM,262893,1,,-7.600,DL6MCO,TS1 TS2
-DB0YC,Haibach,Bayern,Germany,,1,438.47500,262894,None,262894,1,,-7.600,DL2FS,
+DB0YC,Haibach,Bayern,Germany,Peer,2,438.47500,262894,Brandmeister,262894,1,,-7.600,DL6XZ,TS1 TS2
 DO0WUG,Langenaltheim,Bayern,Germany,Peer,1,439.21250,262895,DMR-plus,262895,1,,-7.600,DO1NAK,TS1 TS2
 DB0ONA,Dietramszell,Bayern,Germany,,1,439.52500,262896,DMR-plus,262896,1,,-7.600,DK6PX,TS1 TS2
 DB0NU,Altenstein J050IE,Bayern,Germany,,1,439.50000,262897,BM,262897,1,,-7.600,DL8NCE,TS1 TS2
@@ -5283,7 +5282,6 @@ K5NEA,Jonesboro,Arkansas,United States,Peer,1,442.21250,310514,Brandmeister,3105
 K5CS,Russellville,Arkansas,United States,Peer,1,442.36250,310515,Brandmeister,310515,1,,+5.000,K5CS,TS1 TS2
 K5NSX,Sherwood,Arkansas,United States,Peer,1,443.90000,310516,BrandMeister,310516,1,,+5.000,AE5AU,Mixed Mode
 KC5MMW,Mena,Arkansas,United States,Master,1,147.99000,310517,Brandmeister,310517,1,,-3.480,KC5MMW,TS1 TS2
-N5CG,Little Rock,Arkansas,United States,Master,1,443.60000,310518,Branmeister,310518,1,,+5.000,"K5TEL, N5QLC",TS1 TS2
 W1ZM,Searcy,Arkansas,United States,Peer,1,444.87500,310520,BrandMeister,310520,1,,+5.000,KJ5ORD,TS1 TS2
 W5KMP,Fayetteville,Arkansas,United States,None,1,443.12500,310521,Brandmeister,310521,1,,+5.000,W5KMP,TS1 TS2
 W5AUU,Conway,Arkansas,United States,Master,1,145.21000,310522,Brandmeister,310522,1,,-0.600,K5FRP,Mixed Mode
@@ -6416,7 +6414,6 @@ K9QI,Crystal Lake,Illinois,United States,Peer,6,439.22500,311765,DMR-MARC,311765
 N9IRA,Rockford,Illinois,United States,Peer,1,443.45000,311766,Chicagoland C-Bridge,311766,1,,+5.000,N9MCS,TS1 TS2
 K9SA,River Grove,Illinois,United States,Peer,1,443.35000,311767,Chicago Land,311767,1,,+5.000,KB9UUU,TS1 TS2
 KM6VLB,La Mesa,California,United States,Peer,15,448.26000,311768,BrandMeister,311768,1,"La Mesa, Ca",-5.000,N0MIS,TS1 TS2
-WS9IDG,Shiloh,Illinois,United States,Peer,7,444.30000,311769,Brandmeister,311769,1,,+5.000,N9PBD,Mixed Mode
 W9DUA,Springfield,Illinois,United States,Master,5,443.70625,311770,BM,311770,1,,+5.000,KA9KQH,TS1 TS2
 K7QLL,Greenville,Illinois,United States,Peer,7,443.43125,311773,Chicagoland,311773,1,,+5.000,W9KXQ,TS1 TS2
 KB9TZQ,Pana,Illinois,United States,Peer,1,444.72500,311774,BM,311774,1,,+5.000,KB9TZQ,TS1 TS2
@@ -6547,7 +6544,6 @@ K0HU,Humboldt,Iowa,United States,Peer,3,145.50000,311911,Brandmeister,311911,1,,
 K0HU,Algona,Iowa,United States,Peer,2,444.82500,311912,BrandMeister,311912,1,,+5.000,K0HU,TS1 TS2
 KC0RMS,Independence,Iowa,United States,Master,1,442.90000,311913,Brandmeister,311913,1,,+5.000,W0GEN,TS1 TS2
 W0OEL,Fayette,Iowa,United States,Master,1,443.95000,311914,Brandmeister,311914,1,,+5.000,K0FEC,TS1 TS2
-WB0EMJ,Ackley,Iowa,United States,Master,1,448.05000,311915,Brandmeister,311915,1,,-5.000,WB0EMJ,TS1 TS2
 KI0EO,Le Mars,Iowa,United States,Peer,1,444.67500,311916,Brandmeister,311916,1,,+5.000,KI0EO,TS1 TS2
 NF0T,Gilman,Iowa,United States,Peer,1,444.15000,311917,Brandmeister,311917,1,,+5.000,NF0T,TS1 TS2
 K0HU,Humboldt,Iowa,United States,Peer,3,442.40000,311918,BrandMeister,311918,1,,+5.000,K0HU,TS1 TS2
@@ -9484,7 +9480,7 @@ WX4NN,Waleska,Georgia,United States,Peer,6,444.32500,315156,brandmeister,315156,
 KI5HPE,Tesuque,New Mexico,United States,Master,7,442.50500,315157,RMHAM,315157,1,None,+5.000,KI5HPE,TS1 TS2
 KI5HPE,Lamy,New Mexico,United States,Master,7,146.78000,315158,TRBO,315158,1,TS1 TG1<br>TS2 TG2,-0.600,"KE5ZBG, NR5ON",Mixed Mode
 KB8VLL,BAXTER SPRINGS,Kansas,United States,Peer,2,443.25000,315159,Brand Meister,315159,1,None,5.000,KB8VLL,Mixed Mode
-K2UWC,Dade City,Florida,United States,Peer,1,443.68750,315160,Interstate-2 Network,315160,1,None,+5.000,K2UWC,TS1 TS2
+K2UWC,Dade City,Florida,United States,Peer,1,443.68750,315160,Interstate-2 Network,315160,1,Interstate-2 Network<br>Port 32 on c-Bridge<br><br>Repeater carries 80+ Talkgroups<br><br>See www.delmarvadmr.com for more information and Talkgroup Assignments,+5.000,K2UWC,TS1 TS2
 NI5A,Jonesboro,Arkansas,United States,Master,1,444.47500,315161,BM,315161,1,None,5.000,NI5A,TS1 TS2
 KJ6GEW,fair bluff,North Carolina,United States,Peer,12,443.03750,315162,brand,315162,1,None,0.000,KJ6GEW,TS2
 KR4HVV,Kenbridge,Virginia,United States,Peer,1,444.17500,315163,brandmister,315163,1,None,+5.000,KR4HVV,TS1 TS2
@@ -9514,7 +9510,7 @@ N1DTA,brook,Kentucky,United States,Peer,1,442.43750,315187,kentuckydmr c bidge,3
 W3ETO,Enola,Pennsylvania,United States,Peer,1,443.30000,315188,SMRA EMCOMM,315188,1,"None<br>coverage Carlisle to eastern Cumberland County<br>I81,Rt15 Rt11 Pa Turnpike into Perry,Dauphin,York.Franklin County",5.000,"W3ETO, KB3TWW",TS1 TS2
 W3ETO,Heberling,Pennsylvania,United States,Peer,1,444.40000,315189,SMRA EMCOMM,315189,1,"Shippensburg to Carlisle<br>into Perry,Franklin County into Maryland, West Virginia, Virginia  I81, Pa Turnpike, Rt11",5.000,"KB3TWW, W3ETO",TS1 TS2
 N0EMR,Quincy,Illinois,United States,Master,1,442.62500,315190,N0EMR,315190,1,None,5.000,N0EMR,TS1 TS2
-KC0AHL,Bismarck,North Dakota,United States,Peer,1,444.65000,315191,RadioID,315191,1,,5.000,KC0AHL,TS1 TS2
+KC0AHL,Bismarck,North Dakota,United States,Peer,1,444.65000,315191,RadioID,315191,1,,5.000,"KC0AHL, N0DJP, W0CMB",TS1 TS2
 N2FED,Mount Freedom,New Jersey,United States,Master,1,441.35000,315192,DMR-SE,315192,1,"MMDVM Repeater - Multi-Mode<br>DMR TS1 TG 654 (N2FED), TS2 TG 31360 (TRI-STATE)<br>P25 Reflector - N2FED TG 654<br>NXDN Reflector - N2FED TG 654<br>YSF Reflector - US-N2FED 00654<br>XLX Reflector - XLXFED",+5.000,N2FED,Mixed Mode
 N2FED,Jefferson Twp,New Jersey,United States,Master,7,443.90000,315193,DMR-SE,315193,1,None,+5.000,N2FED,TS1 TS2
 KB0UPW,Saint Paul,Minnesota,United States,Peer,11,442.87500,315194,Brandmeister,315194,1,None,+5.000,KB0UPW,TS1 TS2
@@ -9540,6 +9536,7 @@ KE9CNK,Schaumburg,Illinois,United States,Peer,1,447.12500,315215,YSF14260,315215
 K0XM,Blue Springs,Missouri,United States,Peer,1,224.00000,315216,HBLink,315216,1,None,-1.600,K0XM,TS1 TS2
 W0MOD,Sioux Falls,South Dakota,United States,Peer,1,443.80000,315217,BrandMeister,315217,1,None,+5.000,W0MOD,TS1 TS2
 K2UWC,Haycock,Pennsylvania,United States,Peer,1,447.37500,315218,Interstate-4 Network Test Repeater,315218,1,None,-5.000,K2UWC,TS1 TS2
+KK7WRC,Sparks,Nevada,United States,Master,1,441.60000,315220,BrandMeister,315220,1,None,+5.000,"KK7WRC, W7OWC",TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,3,145.21000,315301,PNWDigital,315301,1,"Time Slot #1- Group Call 3153 = Washington Statewide 1<br>Time Slot #1- Group Call 3191 = Cascades 1<br><br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: http://www.pnwdigital.net",+2.78,NO7RF,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,0,443.15000,315302,NO7RF,315302,1,Demo/Testing,+5.000,NO7RF,TS1 TS2
 WA7DMR,Couer d Alene,Idaho,United States,Peer,1,440.92500,315303,PNWDigital,315303,1,"Time Slot #1- Group Call 3116 = Idaho Statewide 1<br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: https://pnwdigital.net",+5.000,NO7RF,TS1 TS2
@@ -10208,7 +10205,7 @@ BR7JBG,guangdongfoshan,Hunan Guangdong Guangxi Hainan,China,Master,1,439.45000,4
 BR8PUW,GuiYang,Sichuan Guizhou Chongqing Yunnan,China,Peer,9,436.75000,460155,4g,460155,1,None,5.000,BH8QWR,TS1 TS2
 BR1TZ,Tongzhou,Beijing,China,Peer,3,432.47500,460156,BrandMeister,460156,1,None,-6.400,BD1DTL,TS1 TS2
 BR3DQ,jiangsu,Shanghai Shandong Jiangsu,China,Master,1,438.09000,460157,4602,460157,1,,-8.000,BD4TGF,TS1 TS2
-BR3DQ,jiangsu,Shanghai Shandong Jiangsu,China,Master,1,438.09000,460158,4601,460158,1,,-8.000,BD4TGF,TS1 TS2
+BR3DQ,shandong,Shanghai Shandong Jiangsu,China,Master,1,438.09000,460158,4502,460158,1,,-8.000,BD4TGF,TS1 TS2
 BD1CHL,LANGFANG,Shanxi Hebei Tianjin,China,Master,8,439.52500,460159,,460159,1,None,-8.000,BD1CHL,Mixed Mode
 BR2AG,Harbin,Heilongjiang Jilin Liaoning,China,Master,1,145.77500,460206,china telcom,460206,1,,-0.600,BR2AG,TS2
 BR3GG,xilinhaote,Inner Mongolia,China,Peer,2,439.60000,460301,BM,460301,1,460479,-5.000,BG3IZM,TS1 TS2
