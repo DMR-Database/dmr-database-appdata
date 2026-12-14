@@ -751,7 +751,7 @@ ED6ZAB,Algaida,Baleares,Spain,Peer,1,438.45000,214602,DMR-plus,214602,1,,-7.600,
 ED7ZAJ,Gibalbin,Cadiz,Spain,Peer,1,438.60000,214701,DMR-plus,214701,1,,-7.600,EA7DYY,TS1 TS2
 ED7ZAC,Malaga,,Spain,,0,438.45000,214702,BM,214702,1,,-7.600,EA7BJ,TS1 TS2
 ED7YAU,Gibalbin,Cadiz,Spain,Peer,0,439.35000,214703,BM,214703,1,,-7.600,EA7DYY,TS1 TS2
-ED7ZAE,Granada,,Spain,,1,438.30000,214704,BrandMeister,214704,1,,-7.600,EA7UU,TS1 TS2
+ED7ZAE,Granada,Granada,Spain,Peer,1,438.30000,214704,BrandMeister,214704,1,,-7.600,EA7UU,TS1 TS2
 ED7YAF,Los Reales-Estepona,,Spain,,1,438.87500,214705,BM,214705,1,,-7.600,EA7FQB,TS1 TS2
 EA7URV,Velez-Milaga,,Spain,,1,438.75000,214706,BM,214706,1,,-7.600,EB7CSL,TS1 TS2
 ED7ZAK,Granada,,Spain,,1,438.00000,214707,DMR-plus,214707,1,,-7.600,EA7JOE,TS1 TS2
@@ -959,7 +959,7 @@ IR0DV,PULA,Lazio / Umbria / Sardinia,Italy,Peer,1,430.81250,222063,DMR-plus,2220
 IR1UIZ,Monte Giarolo,Piedmont / Liguria / Aosta,Italy,Master,1,431.43750,222064,BM,222064,1,,+1.600,IW1GHT,TS1 TS2
 IR9UBK,Catania,Sicily,Italy,Master,1,430.37500,222065,FREEDMR,222065,1,,+5.000,IW9BAX,TS1 TS2
 IR5ZYD,Borgo A Mozzano,Tuscany,Italy,Master,1,430.82500,222066,BM,222066,1,,+5.000,IU5JAE,TS1 TS2
-IR0UIX,GENNAGONNESA,,Italy,,1,430.93750,222067,None,222067,1,,5.000,IK2OVD,
+IR0UIX,GennaGonnesa,Lazio / Umbria / Sardinia,Italy,Peer,1,430.93750,222067,NoneADN -BM,222067,1,,5.000,IK2OVD,Mixed Mode
 IW0RQJ,Assisi,Lazio / Umbria / Sardinia,Italy,Master,1,430.93750,222068,BM,222068,1,,+5.000,IW0RQJ,TS1 TS2
 IR0UAS,pettino,Lazio / Umbria / Sardinia,Italy,Peer,1,430.23750,222069,HamThings,222069,1,,1.600,IW0RED,TS1 TS2
 IR0AY,Assisi,Lazio / Umbria / Sardinia,Italy,Peer,1,431.43750,222070,HamThings,222070,1,,1.600,IW0RED,TS1 TS2
@@ -3714,7 +3714,6 @@ DB0GAZ,Gross-Gerau,Hessen,Germany,Peer,1,438.85000,262688,BM,262688,1,,-7.600,DL
 DO0LF,Korbach/Goldhausen,Hessen,Germany,,1,439.23750,262689,None,262689,1,,7.600,DO4BOS,
 DM0GG,Gross-Gerau,Hessen,Germany,,1,438.22500,262690,BM,262690,1,,-7.600,DD2ZM,TS1 TS2
 DB0HTV,Frankfurt am Main,Hessen,Germany,Peer,1,439.42500,262691,Brandmeister,262691,1,,-7.600,"DL1XM, DG3FBL, DJ2VA",TS1 TS2
-DJ1US,Darmstadt,Hessen,Germany,,1,439.57500,262699,DMR-plus,262699,1,,-7.600,DJ1US,TS1 TS2
 DB0VSS,Schwenningen,Baden-Wuerttemberg,Germany,Peer,1,439.25000,262701,DMR-plus,262701,1,,-7.600,DC4GD,TS1 TS2
 DD9GJ,Villingen-Schwenning,Baden-Wuerttemberg,Germany,Peer,1,439.81250,262702,BM,262702,1,,-9.400,DD9GJ,TS1 TS2
 DB0TN,Brandenkopf,Baden-Wuerttemberg,Germany,Peer,1,439.87500,262703,BM,262703,1,,-9.400,DG1GDD,TS1 TS2
@@ -4248,25 +4247,25 @@ T79DMR,San Marino,All Regions,San Marino,Peer,1,430.17500,292001,BM,292001,1,,1.
 T79TG,San Marino,All Regions,San Marino,Peer,1,430.48750,292002,BM,292002,1,,5.000,T77NM,TS1 TS2
 S55DMR,Lisca,Posavska,Slovenia,Peer,1,439.07500,293001,BM,293001,1,,-7.600,S56CT,TS1 TS2
 S55DTR,Sv Planina,Zasavska,Slovenia,Peer,1,439.17500,293002,BM,293002,1,,-7.600,S56CT,TS1 TS2
-S55DZV,LJUBLJANA,Osrednjeslovenska,Slovenia,Peer,1,438.55000,293003,BM,293003,1,,-7.600,"S57NIX, S56CT",TS1 TS2
+S55DZV,Zagarski vrh,Osrednjeslovenska,Slovenia,Peer,1,438.55000,293003,BM,293003,1,,-7.600,"S57NIX, S56CT",TS1 TS2
 S55DZA,Mrzlica,Zasavska,Slovenia,Peer,1,438.30000,293004,BM,293004,1,,-7.600,S56CT,TS1 TS2
 S55UGO,Trstelj,Gorika,Slovenia,Peer,1,438.75000,293005,BM,293005,1,"TS1: 293, 293112<br>TS2: 2935, 29351",-7.600,"S52X, S56CT",TS1 TS2
-S55DMX,Maribor,Podravska,Slovenia,Peer,1,438.35000,293007,BrandMeister,293007,1,,-7.600,"S56WAN, S56CT",Mixed Mode
-S55DKN,Bovec,Gorika,Slovenia,Peer,1,439.30000,293008,BM,293008,1,,-7.600,"S57LR, S56CT",Mixed Mode
+S55DMX,Pohorje - Maribor,Podravska,Slovenia,Peer,1,438.35000,293007,BrandMeister,293007,1,,-7.600,"S56WAN, S56CT",Mixed Mode
+S55DKN,Kanin,Gorika,Slovenia,Peer,1,439.30000,293008,BM,293008,1,,-7.600,"S57LR, S56CT",Mixed Mode
 S55DKP,Nanos,Gorika,Slovenia,Peer,1,438.70000,293009,BrandMeister,293009,1,,-7.600,"S57NK, S56CT",TS1 TS2
 S55DKV,Krvavec,Gorenjska,Slovenia,Peer,1,438.47500,293011,BM,293011,1,,-7.600,S56CT,TS1 TS2
 S55DLJ,Krim,Osrednjeslovenska,Slovenia,Peer,1,438.20000,293013,Brandmeister,293013,1,,-7.600,"S51ZK, S56CT",TS1
 S55DSE,Laze,Posavska,Slovenia,Peer,1,438.40000,293014,BM,293014,1,,-7.600,S56CT,TS1 TS2
-S55URK,Ravne na Koroskem,Koroka,Slovenia,Peer,1,439.37500,293015,BM,293015,1,,-7.600,"S52EI, S56CT",TS1 TS2
-S55UTB,Radenci,Pomurska,Slovenia,Peer,1,438.72500,293017,DMR-plus,293017,1,,-7.600,"S55WT, S56CT",TS1 TS2
-S55DIB,Ilirska Bistrica,Primorsko - Notranjska,Slovenia,Peer,1,439.37500,293018,BM,293018,1,,-7.600,"S57DV, S56CT",Mixed Mode
-S55UBO,Bohinj,Gorenjska,Slovenia,Peer,1,439.02500,293019,BM,293019,1,,-7.600,"S53GA, S56CT",TS1 TS2
+S55URK,Urslja gora,Koroka,Slovenia,Peer,1,439.37500,293015,BM,293015,1,,-7.600,"S52EI, S56CT",TS1 TS2
+S55UTB,Zgornji Kocjan - Radenci,Pomurska,Slovenia,Peer,1,438.72500,293017,DMR-plus,293017,1,,-7.600,"S55WT, S56CT",TS1 TS2
+S55DIB,Grmada Ilirska Bistrica,Primorsko - Notranjska,Slovenia,Peer,1,439.37500,293018,BM,293018,1,,-7.600,"S57DV, S56CT",Mixed Mode
+S55UBO,Kobla,Gorenjska,Slovenia,Peer,1,439.02500,293019,BM,293019,1,,-7.600,"S53GA, S56CT",TS1 TS2
 S55DSX,Sv Rok,Posavska,Slovenia,Peer,1,439.05000,293020,BM,293020,1,,-7.600,S56CT,TS1 TS2
-S55DSL,Skofja Loka,Gorenjska,Slovenia,Peer,1,438.25000,293022,BM,293022,1,,-7.600,"S52O, S56CT",Mixed Mode
-S55DSK,Koper,Obalno - Kraka,Slovenia,Peer,1,439.22500,293023,BM,293023,1,,-7.600,"S57DV, S56CT",TS1 TS2
-S55DSN,Sezana,Obalno - Kraka,Slovenia,Peer,1,438.50000,293025,Brandmeister,293025,1,,-7.600,"S53X, S54B, S56CT",TS1 TS2
-S55DCS,Sentjur - City,Savinjska,Slovenia,Master,1,438.45000,293026,BM,293026,1,,-7.600,"S57RD, S56CT",TS1 TS2
-S55DKB,Kobarid,Gorika,Slovenia,Peer,2,439.35000,293027,BM,293027,1,,-7.600,"S52AC, S56CT",TS1 TS2
+S55DSL,Lubnik,Gorenjska,Slovenia,Peer,1,438.25000,293022,BM,293022,1,,-7.600,"S52O, S56CT",Mixed Mode
+S55DSK,Slavnik,Obalno - Kraka,Slovenia,Peer,1,439.22500,293023,BM,293023,1,,-7.600,"S57DV, S56CT",TS1 TS2
+S55DSN,Kokoska,Obalno - Kraka,Slovenia,Peer,1,438.50000,293025,Brandmeister,293025,1,,-7.600,"S53X, S54B, S56CT",TS1 TS2
+S55DCS,Sentjur pri Celju,Savinjska,Slovenia,Master,1,438.45000,293026,BM,293026,1,,-7.600,"S57RD, S56CT",TS1 TS2
+S55DKB,Kuk,Gorika,Slovenia,Peer,2,439.35000,293027,BM,293027,1,,-7.600,"S52AC, S56CT",TS1 TS2
 S55UKA,Velika planina,Osrednjeslovenska,Slovenia,Peer,1,438.92500,293028,BM,293028,1,,-7.600,S56CT,TS1 TS2
 S55DNM,Trdinov vrh,jugovzhodna Slovenija,Slovenia,Peer,1,439.33750,293029,BM,293029,1,,-7.600,S56CT,TS1 TS2
 S55DST,Novo mesto,jugovzhodna Slovenija,Slovenia,Peer,1,438.52500,293031,BM,293031,1,,-7.600,S56CT,Mixed Mode
@@ -4276,9 +4275,9 @@ S55USG,Korada,Gorika,Slovenia,Peer,1,439.07500,293035,BM,293035,1,"293, 293112, 
 S55DTO,Poljubinske ravne,,Slovenia,,1,439.27500,293036,BM,293036,1,,-7.600,S57ZL,TS1 TS2
 S55DRI,Travna gora,Osrednjeslovenska,Slovenia,Master,1,438.35000,293037,BM,293037,1,293,-7.600,"S51SK, S56CT",TS1 TS2
 S55UBC,Boc,Savinjska,Slovenia,Peer,1,438.82500,293038,BM,293038,1,,-7.600,S56CT,TS1 TS2
-S55UPI,PIRAN,Obalno - Kraka,Slovenia,Peer,1,438.80000,293040,ip,293040,1,,-7.600,S56RGA,TS1 TS2
-S55DCM,Malic - Lasko,Savinjska,Slovenia,Master,1,438.42500,293041,BM,293041,1,,-7.600,"S57RD, S56CT",TS1 TS2
-S55DKO,Slovenj Gradec,Koroka,Slovenia,Peer,1,438.32500,293043,BM,293043,1,,-7.600,"S57R, S56CT",TS1 TS2
+S55UPI,Beli Kriz - Piran,Obalno - Kraka,Slovenia,Peer,1,438.80000,293040,ip,293040,1,,-7.600,"S56RGA, S56CT",TS1 TS2
+S55DCM,Malic,Savinjska,Slovenia,Master,1,438.42500,293041,BM,293041,1,,-7.600,"S57RD, S56CT",TS1 TS2
+S55DKO,Mala Kopa,Koroka,Slovenia,Peer,1,438.32500,293043,BM,293043,1,,-7.600,"S57R, S56CT",TS1 TS2
 S55DMO,Golte,Savinjska,Slovenia,Peer,2,438.52500,293044,BM,293044,1,,-7.600,"S55L, S56CT",TS1 TS2
 S55DSV,Spanov vrh,Gorenjska,Slovenia,Peer,3,438.22500,293045,BM,293045,1,"293, 293112, 2934",-7.600,S56CT,Mixed Mode
 S55DTO,Tolmin,Primorsko - Notranjska,Slovenia,Peer,1,439.27500,293046,BM,293046,1,"TS1: 293, 293112<br>TS2: 2935, 29351",-7.600,"S52X, S56CT",TS1 TS2
@@ -4289,7 +4288,7 @@ S55DPT,Gomila,Podravska,Slovenia,Peer,2,438.20000,293053,BM,293053,1,"TS1 293, 2
 S55DKG,Srednji vrh,Gorenjska,Slovenia,Peer,3,438.35000,293054,BM,293054,1,TG293 TS1,-7.600,S56CT,Mixed Mode
 S55DLE,Vinarium Lendava,Pomurska,Slovenia,Peer,2,438.43750,293055,BM,293055,1,,-7.6,S56CT,Mixed Mode
 S55ULX,Jance,Osrednjeslovenska,Slovenia,Peer,1,438.87500,293058,BM,293058,1,Repeater is located on Jane and covers Sava valley between capital city Ljubljana and Litija.,-7.600,S56CT,Mixed Mode
-S55DGV,Gorenja vas,Gorenjska,Slovenia,Peer,1,438.72500,293100,BM,293100,1,,-7.600,"S56WDN, S56CT",TS1 TS2
+S55DGV,Ermanovec,Gorenjska,Slovenia,Peer,1,438.72500,293100,BM,293100,1,,-7.600,"S56WDN, S56CT",TS1 TS2
 Z35UIT,Skopje,All Regions,Macedonia,Master,2,438.65000,294001,BrandMeister,294001,1,,-7.600,Z32IT,TS1 TS2
 Z36AEC,Gostivar City,,Macedonia,,1,434.60000,294002,None,294002,0,,-1.600,Z31AEC,
 Z35UGV,Gostivar,All Regions,Macedonia,Master,1,434.60000,294003,"BM, DMR+, TGIF",294003,1,,-1.600,Z36AEC,TS1 TS2
@@ -7871,7 +7870,6 @@ N0LAK,Blanca,Colorado,United States,Master,5,449.20000,313387,BM,313387,1,open,-
 KE8BG,Denton,North Carolina,United States,Master,1,441.81250,313388,"BM,TGIF",313388,1,,+5.000,KE8BG,TS1 TS2
 N9CWM,Forest Park,Illinois,United States,Peer,2,442.12500,313389,ChicagoLand,313389,1,Private Restricted Access Repeater.,+5.000,N9CWM,TS1 TS2
 K4IJ,Wytheville,Virginia,United States,Master,1,443.26250,313390,PRN,313390,1,,+5.00,K4EZ,TS1 TS2
-K6DSA,Marana,Arizona,United States,Peer,1,445.15000,313391,TGIF,313391,1,TS1: TG527 - Southwest Community Radio System<br>TS2: All other TGIF TG's as keyed; do not use 777 (Scan),-5.00,K6DSA,TS1 TS2
 W9IPA,Champaign,Illinois,United States,Master,1,443.76875,313392,BM,313392,1,TS1 linked to 91 TS2 for local traffic and linked to a few Illinois TGs,+5.00,W9IPA,TS1 TS2
 W3ZTB,Harrisburg,Pennsylvania,United States,Master,1,443.12300,313393,BM,313393,1,,+5.000,W3ZTB,TS1
 KB7APU,BLUE RIVER--OR SAR,Oregon,United States,Peer,1,440.63750,313394,OR SAR,313394,1,"OREGON SAR REPEATER--SEE USER GUIDE--WWW.SARDMR.COM<br>TALK GROUPS--TS1  3187 PNW 1, NO QSO, CALLING ONLY<br>3141 OREGON 1, ACTIVATED BY SCHEDULE AND PTT ONLY<br>3153 WASHINGTON 1, PTT SPECIAL USE ONLY<br>3181 LOCAL 1--PRIMARY USE- ALL STATIONS ON THE NETWORK MONITOR LOCAL 1, LINKED WITH ALL REPEATERS<br>9998 PARROT AUDIO READBACK<br>TIME SLOT 2--3166 LOCAL 2, LOCAL REPEATER CHAT, DOES NOT TIE UP ENTIRE NETWORK<br>31771 PNW REGIONAL, ACTIVED BY SCHEDULE ONLY FOR NET<br>3 SEARCH AND RESCUE TALK GROUPS ARE NOT PUBLISHED BUT FOLKS ARE WELCOME TO LISTEN IN.<br>NOTE--NOT A BRANDMEISTER REPEATER.  ONLY USE SUPPORTED TALK GROUPS LISTED HERE.  SYSTEM SUPPORTS MOTOROLA ROAMING ONLY, NO OTHER ROAMING OR APRS SUPPORTED.",+5.00,KB7APU,TS1 TS2
@@ -9203,7 +9201,6 @@ WA5EOC,Montgomery,Texas,United States,None,7,445.37500,314885,BM,314885,1,,-5.00
 KN5TX,Weatherford,Texas,United States,Peer,1,440.35000,314886,Lonestar Network,314886,1,,+5.000,KN5TX,TS1 TS2
 WA5YST,Dallas,Texas,United States,None,1,444.35000,314887,Not sure,314887,1,,+5.000,WA5YST,TS1 TS2
 K7RPT,Portland,Oregon,United States,Peer,1,440.16250,314888,PNW Digital,314888,1,None,+5.000,N7LF,TS1 TS2
-KD5TKR,San Angelo,Texas,United States,Master,1,441.30000,314889,Mixed,314889,1,,+5.000,KD5TKR,TS1
 K5NOC,Amarillo,Texas,United States,Peer,14,444.96250,314890,Brandmister,314890,1,TS1: 3148 TEXAS<br>31480 TX CHAT<br>31481 NORTH TEXAS<br>31484 SOUTH EAST TEXAS<br>31488 CENTRAL TEXAS<br><br>TS2: 31483 West Texas<br>2 Local<br>31487 TEXAS ARES EMCOMM<br>3187707 Amarillo Allstar<br><br>Contact: Cory<br>Email: cory@KD5ROK.com,+5.000,K5NOC,TS1 TS2
 KC5TGF,Portable,Texas,United States,Peer,5,441.37500,314892,DCI,314892,1,,+5.000,K5TGF,Mixed Mode
 W5JSC,Magnolia,Texas,United States,Peer,7,440.71250,314894,Lone Star,314894,1,TBA,+5.000,N5LUY,TS1 TS2
@@ -9458,7 +9455,7 @@ KB8VLL,BAXTER SPRINGS,Kansas,United States,Peer,2,443.25000,315159,Brand Meister
 K2UWC,Dade City,Florida,United States,Peer,1,443.68750,315160,Interstate-2 Network,315160,1,Interstate-2 Network<br>Port 32 on c-Bridge<br><br>Repeater carries 80+ Talkgroups<br><br>See www.delmarvadmr.com for more information and Talkgroup Assignments,+5.000,K2UWC,TS1 TS2
 NI5A,Jonesboro,Arkansas,United States,Master,1,444.47500,315161,BM,315161,1,None,5.000,NI5A,TS1 TS2
 KJ6GEW,fair bluff,North Carolina,United States,Peer,12,443.03750,315162,brand,315162,1,None,0.000,KJ6GEW,TS2
-KR4HVV,Kenbridge,Virginia,United States,Peer,1,444.17500,315163,brandmister,315163,1,None,+5.000,KR4HVV,TS1 TS2
+KR4HVV,BLACKSTONE,Virginia,United States,Peer,1,444.17500,315163,brandmister,315163,1,None,+5.000,KR4HVV,TS1 TS2
 W4NQ,Elba,Alabama,United States,Peer,1,145.14000,315164,Amcomm,315164,1,None,-0.600,N4WFF,TS2
 KK7HEP,Roseburg,Oregon,United States,Peer,1,440.92500,315165,BM,315165,1,None,+5.000,K7CAM,TS2
 NE4SC,Green Sea,South Carolina,United States,Peer,1,147.33000,315166,Brandmeister,315166,1,None,+0.600,K4SHP,TS1 TS2
@@ -9506,7 +9503,7 @@ KB2AZG,Salisbury,North Carolina,United States,Peer,1,444.87000,315210,134.56.80.
 KK7VNR,Lynnwood,Washington,United States,Peer,1,442.51250,315211,BrandMeister,315211,1,None,5.000,KK7VNR,TS1 TS2
 KR4HVV,Kenbridge,Virginia,United States,Peer,1,145.05000,315212,brandmister,315212,1,None,-0.600,KR4HVV,TS1 TS2
 WD6AML,Alpine,California,United States,Master,1,447.90000,315213,Western States DMR,315213,1,See westernstatesdmr.com,-5.000,WA6PYJ,TS1 TS2
-W7PBC,Alsea,Oregon,United States,Master,7,443.65000,315214,BrandMesiter,315214,1,None,+5.000,W7PBC,Mixed Mode
+W7PBC,Alsea,Oregon,United States,Master,7,443.65000,315214,BrandMesiter,315214,1,,+5.000,W7PBC,TS1 TS2
 KE9CNK,Schaumburg,Illinois,United States,Peer,1,447.12500,315215,YSF14260,315215,1,In test phase,-5.000,KE9CNK,TS2
 K0XM,Blue Springs,Missouri,United States,Peer,1,224.00000,315216,HBLink,315216,1,None,-1.600,K0XM,TS1 TS2
 W0MOD,Sioux Falls,South Dakota,United States,Peer,1,443.80000,315217,BrandMeister,315217,1,None,+5.000,W0MOD,TS1 TS2
@@ -10100,7 +10097,7 @@ BR4SZD,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,438.72500,460057,BM4601,4
 BR4SZE,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,438.82500,460058,BM4601,460058,0,TS1:TG46001()<br>TS2:TG4600512,-7.250,BD4SQF,Mixed Mode
 BR4SZF,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,438.92500,460059,BM4601,460059,0,TS1:TG46001()<br>TS2:TG4600512,-7.250,BD4SQF,Mixed Mode
 BR4SZG,Suzhou,Shanghai Shandong Jiangsu,China,Master,0,439.02500,460060,BM4601,460060,0,TS1:TG46001()<br>TS2:TG4600512,-7.250,BD4SQF,Mixed Mode
-BR7JAE,guangdong shanwei lufeng,Hunan Guangdong Guangxi Hainan,China,Peer,1,439.30000,460061,172.0.0.1,460061,1,,-5.0000,"BD7IMB, BA7LBC, BA7ODN",TS1 TS2
+BR7JAE,Shanwei,Hunan Guangdong Guangxi Hainan,China,Master,1,439.30000,460061,43.129.83.124,460061,1,,-5.0000,"BD7IMB, BA7LBC, BA7ODN",TS1 TS2
 BR4UHM,Nantong,Shanghai Shandong Jiangsu,China,Master,1,437.25000,460062,BM,460062,0,TG46001,-5.000,BG4UOH,TS1 TS2
 BD6QX,Laohekou,Henan Hubei Anhui,China,Master,1,439.52500,460064,DMR,460064,1,,-0.500,BD6QX,TS1 TS2
 BR4UQD,Nan Tong,Shanghai Shandong Jiangsu,China,Master,1,439.30000,460065,BM,460065,0,,-5.000,BG4UVJ,TS1 TS2
@@ -10668,6 +10665,7 @@ CN8TET,CASA City,,Morocco,,1,145.78750,604006,BM,604006,0,,-0.600,CN8XA,TS1 TS2
 CN8TET,RABAT City,,Morocco,,1,145.78750,604007,BM,604007,0,,-0.600,CN8XA,TS1 TS2
 CN8TET,OujdaCity,,Morocco,,1,145.78750,604008,BM,604008,0,,-0.600,CN8XA,TS1 TS2
 CN8TET,BouZnika City,,Morocco,,1,145.78750,604009,BM,604009,0,,-0.600,CN8XA,TS1 TS2
+CN8MMC,Bouznika,All Regions,Morocco,Peer,1,439.85000,604010,BM,604010,1,,-9.600,CN8TAG,TS1 TS2
 CN8TWW,Bouznika,,Morocco,,1,439.85000,604011,BM,604011,0,,-9.600,CN8MMC,TS1 TS2
 5N0YEN,Lagos,All Regions,Nigeria,Master,1,439.80000,621001,Brandmeister,621001,1,None,-7.600,5N0YEN,Mixed Mode
 FR1ZAZ,LE PORT,,Reunion,PEER,1,430.57500,647001,BM,647001,0,,9.400,FR4NP,TS1 TS2
