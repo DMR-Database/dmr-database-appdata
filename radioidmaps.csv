@@ -2003,7 +2003,7 @@ MB5WP,Wakefield,England,United Kingdom,Master,3,50.76000,YN-DMR,53.6,-1.46,23415
 GB3WP,Wakefield,England,United Kingdom,Master,5,29.66000,YN-DMR,53.63,-1.41,234156,,-0.100,ACTIVE,M0YDG,TS2
 GB7GK,Keith Morayshire,Scotland,United Kingdom,Peer,1,439.48750,BM,57.575361,-2.786914,234157,23558<br>235405,-9.000,ACTIVE,GM0MEM,TS1 TS2
 GB3XB,Manchester,England,United Kingdom,Master,7,144.56200,IPSC2 DMR+ Network,53.44044,-2.10592,234158,Cross Band repeater FM ONLY to start then will be Multimode <br>Not yet active*,+288.237,ACTIVE,G1RUN,Mixed Mode
-MB5SX,BARNSLEY,England,United Kingdom,Master,7,430.93750,BM,53.59334,-1.50721,234159,,+7.6,ACTIVE,M1LOU,TS1 TS2
+MB5SX,BARNSLEY,England,United Kingdom,Master,7,430.95000,BM,53.59334,-1.50721,234159,,+7.6,ACTIVE,M1LOU,TS1 TS2
 GB3YN,Wakefield,England,United Kingdom,Master,5,430.98750,YorkshireDMR,53,-1,234160,,+7.600,ACTIVE,M0YDG,TS1 TS2
 MB5DV,Leeds,England,United Kingdom,Master,2,432.80000,FreeDMR+DVS Phoenix,53.7678,-1.3639,234161,"FreeDMR TG23450 Yorkshire Net on TS1, TG23556 XFN on TS2, DVSPh 860 on TS2, DVSPh 820 on TS2",-0.600,ACTIVE,M0VOB,TS1 TS2
 GB7IQ,LIVERTON,England,United Kingdom,Peer,3,439.57500,South West Cluster FreeDMR,50.54865,-3.67828,234162,"TS1 = TG9, Local and Dial-a-TalKgroup on FreeDMR<br>TS2 = TG950 - South West Cluster full area wide coverage by multiple repeaters.<br>See; http://www.thesouthwestcluster.co.uk",-9.000,ACTIVE,G3XOU,TS1 TS2
@@ -2687,7 +2687,7 @@ OH5RUA,Kotka,All Regions,Finland,Peer,1,434.56250,BM,60.631508,26.798513,244503,
 OH5DMRA,Imatra,,Finland,,1,434.52500,BM,61.197662,28.760160,244504,,-2.000,ACTIVE,OH5FQT,TS1 TS2
 OH5RUA,Kotka,All Regions,Finland,Peer,1,434.72500,rNet,60.631500,26.798500,244505,,-2.000,ACTIVE,OH5TEG,Mixed Mode
 OH5DMR,Lappeenranta,,Finland,,0,434.53750,BM,,,244599,,-2.000,ACTIVE,OH5HCJ,TS1 TS2
-OH6RUS,Jamsa,All Regions,Finland,Peer,1,434.56250,BM,61.884811,25.323298,244602,,-2.000,ACTIVE,OH6JAT,TS1 TS2
+OH6RUS,Jamsa,All Regions,Finland,Peer,1,438.08750,BM,61.884811,25.323298,244602,,-5.000,ACTIVE,OH6JAT,TS1 TS2
 OH6RUJ,Jyvaskyla,All Regions,Finland,Peer,1,434.53750,BM,62.258984,25.683514,244603,,-2.000,ACTIVE,OH5GE,TS1 TS2
 OH6RUE,Viitasaari,,Finland,,1,434.56250,BM,63.088932,25.837761,244604,,-2.000,ACTIVE,OH6MWQ,TS1 TS2
 OH6DMR,KP13MU,,Finland,,1,145.57500,BM,63.843315,23.059677,244605,,-0.600,ACTIVE,OH6LSL,TS1 TS2
@@ -3617,7 +3617,7 @@ DB0VR,Nordhelle Sauerland siebzig cm,Nordrhein-Westfalen,Germany,Peer,1,439.8875
 DB0PBS,Paderborn Germany,Nordrhein-Westfalen,Germany,,1,438.21250,DMR-plus,51.709301,8.768600,262471,,-7.600,ACTIVE,DL5YDJ,TS1 TS2
 DO0DMR,Ratingen,Nordrhein-Westfalen,Germany,,1,438.12500,DMR-plus,51.2973261,6.8493503,262472,,-7.600,ACTIVE,DO6ED,TS1 TS2
 DO0DMR,Ratingen,,Germany,Peer,1,438.20000,BM,51.339706,6.840071,262473,,-7.600,ACTIVE,DO6ED,TS1 TS2
-DB0BLB,Bad Berleburg,Nordrhein-Westfalen,Germany,,1,439.53750,BM,51.062359,8.406160,262474,,-7.600,ACTIVE,DL6DH,TS1 TS2
+DB0BLB,Bad Berleburg,Nordrhein-Westfalen,Germany,Peer,1,439.53750,BM,51.062359,8.406160,262474,,-7.600,ACTIVE,DL6DH,TS1 TS2
 DB0NIS,DB0NIS Nideggen,Nordrhein-Westfalen,Germany,Peer,1,438.47500,BM,50.657150,6.398041,262475,,7.600,ACTIVE,DL8KCS,TS1 TS2
 DB0DE,Kaarst,Nordrhein-Westfalen,Germany,,1,439.86250,BM,41.35433,4.27632,262478,,-9.400,ACTIVE,DG5EV,TS1 TS2
 DO0KVH,Kleve,Nordrhein-Westfalen,Germany,,2,439.40000,BM,51.7854839,6.131367415330141,262479,,-7.600,ACTIVE,DO1KVH,TS1 TS2
@@ -4195,6 +4195,8 @@ YM4KAL,Alanya,,Turkiye,,1,145.61250,BM,36.497875,32.157322,286071,,-0.600,ACTIVE
 YM3KCN,CANAKKALE,Marmara Region,Turkiye,Peer,1,439.26250,BM,39.8248600,26.4375600,286072,None,-7.600,ACTIVE,"TA3OER, TA3ONK, TA3OWL",TS1 TS2
 YM2KDB,KARAMURSEL,Marmara Region,Turkiye,Peer,2,439.37500,BM,40.6839290,29.6050380,286073,None,-7.600,ACTIVE,YM2KDB,TS1 TS2
 YM2KTR,Ankara,Central Anatolia Region,Turkiye,Peer,1,439.21250,KM69kv,39.9094000,32.8647000,286074,None,-7.600,ACTIVE,"YM2KTR, TA2GBO",Mixed Mode
+YM5KIS,HATAY,Mediterranean Region,Turkiye,Peer,1,145.75000,BM,36.5189300,36.2554140,286075,None,-0.600,ACTIVE,"TA5FW, TA5KW, YM5KIS",TS2
+YM2MVK,ANKARA,Central Anatolia Region,Turkiye,Master,1,439.37500,BREDMASTER,39.8443617,32.5452880,286076,None,7.600,ACTIVE,YM2VMK,Mixed Mode
 YM4KL,NAZILLI,,Turkiye,,1,439.20000,None,,,286092,,-7.600,ACTIVE,YM4KL,
 YM4KL,NAZILLI,,Turkiye,,1,439.20000,None,,,286093,,-7.600,ACTIVE,YM4KL,
 YM3KRM,Balkesir,,Turkiye,Master,1,439.16250,BM,39.683655,27.998053,286101,,-7.600,ACTIVE,TA3UYC,Mixed Mode
@@ -4750,8 +4752,8 @@ VE2RFH,LEVIS,Quebec,Canada,Peer,7,449.92500,Brandmeister,46.6662403,-71.2327123,
 VA2TIQ,TROIS RIVIERES,Quebec,Canada,Peer,1,446.80000,Brandmaster,46.3065390,-72.5601970,302469,None,-5.000,ACTIVE,VE2EM,TS1 TS2
 VA3DVI,Ballantrae,Ontario,Canada,Peer,1,145.17000,BM,44.0482900,-79.2899500,302470,None,-0.600,ACTIVE,VA3UV,TS1 TS2
 VA2XPR,Notre-Dame-du-Mont-Carmel,Quebec,Canada,Peer,1,449.82500,BrandMeister,46.5024323,-72.6355868,302471,None,-5.000,ACTIVE,"VA2XB, VE2NBZ, VE2TRF",TS1 TS2
-VA7UWR,Vancouver Island portable,British Columbia,Canada,Master,10,433.10000,Brandmeister,50.0000000,-126.0000000,302472,None,+5.000,ACTIVE,VA7UW,TS1 TS2
-VA7UW,Cambpell River,British Columbia,Canada,Master,1,145.35000,Brandmeister,50.0032000,-125.2456000,302473,None,-0.600,ACTIVE,VA7UW,TS1 TS2
+VA7UWR,Campbell River,British Columbia,Canada,Master,1,145.25000,Brandmeister,50.0032200,-125.2456300,302472,None,-0.600,ACTIVE,VA7UW,TS1 TS2
+VA7UWP,Vancouver Island,British Columbia,Canada,Master,10,433.10000,Brandmeister,50.0000000,-125.1800000,302473,None,+5.000,ACTIVE,VA7UWP,TS1 TS2
 VE4DRK,Winnipeg,Manitoba,Canada,Peer,1,146.97000,302,49.8368010,-97.0781430,302474,Testing configuration,-0.600,ACTIVE,VE4DRK,TS1 TS2
 VE2RXZ,Montreal,Quebec,Canada,Peer,0,444.60000,Brandmeister,45.5588560,-73.5519230,302475,None,5.000,ACTIVE,VE2TRF,TS1 TS2
 VE7RSX,Victoria,British Columbia,Canada,Peer,1,52.83000,BC-TURBO,48.44220000,-123.5697230,302476,None,-1.7,ACTIVE,VE7BEU,TS1 TS2
@@ -4768,6 +4770,7 @@ VA3GFY,Ottawa,Ontario,Canada,Peer,1,147.15000,tgif,45.4126390,-75.7078100,302486
 VA3URS,Ottawa,Ontario,Canada,Peer,1,442.95000,TGIF,45.4126390,-75.7078100,302487,None,+5.000,ACTIVE,VA3GFY,TS1
 VE7RSX,Victoria,British Columbia,Canada,Peer,1,52.83000,BC-TURBO,48.4422000,-123.5697230,302488,None,-1.7,ACTIVE,VE7BEU,TS1 TS2
 VE2REH,Gatineau,Quebec,Canada,Peer,10,444.10000,Brandmeister,45.5941670,-75.3958330,302489,None,+5.000,ACTIVE,VE2ZVL,TS1 TS2
+VA7ZAT,Kelowna,British Columbia,Canada,Peer,0,449.97500,BC-TRBO,49.9391264,-119.3944267,302490,None,-5.000,ACTIVE,VE7DC,TS1
 VE5DMR,Swift Current,Saskatchewan,Canada,None,1,443.00000,DMR-MARC Canada,50.30184070000001,-107.8393936,302501,Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 302 = Canada<br>Time Slot #1 - Group Call 310 = TAC310<br>Time Slot #1 - Group Call 9999 = Audio Test<br>Time Slot #2 - Group Call 3023 = Ontario<br>Time Slot #2 - Group Call 3022 = Quebec<br>Time Slot #2 - Group Call 3024 = Manitoba<br>Time Slot #2 - Group Call 3026 = Alberta<br>Time Slot #2 - Group Call 3029 = New Brunswick<br>Time Slot #2 - Group Call 3027 = British Columbia<br>Time Slot #2 - Group Call 2 = Local<br><br>You Must Have [ARS] Disabled in Your Radio<br><br>Contact: VE5EN<br>Contact email: ve5en@shaw.com,+5.000,ACTIVE,VE5EN,TS1 TS2
 VE6VPR,Edmonton,Alberta,Canada,Peer,1,440.80000,DMR-MARC Canada,53.5265078,-113.3021517,302600,Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 302 = Canada <br>Time Slot #1 - Group Call 310 = TAC310 <br>Time Slot #1 - Group Call 9999 = Audio Test<br>Time Slot #2 - Group Call 3023 = Ontario<br>Time Slot #2 - Group Call 3022 = Quebec<br>Time Slot #2 - Group Call 3024 = Manitoba <br>Time Slot #2 - Group Call 3026 = Alberta <br>Time Slot #2 - Group Call 3029 = New Brunswick <br>Time Slot #2 - Group Call 3027 = British Columbia<br>Time Slot #2 - Group Call 2 = Local<br><br>You Must Have [ARS] Disabled in Your Radio<br><br>Contact: VE6AEW<br>Contact email:,+5.000,ACTIVE,VE6AEW,TS1 TS2
 VE6RYC,Calgary,Alberta,Canada,Master,1,444.00000,DMR-MARC Canada,51.0448476,-114.0710449,302601,"Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 302 = Canada <br>Time Slot #1 - Group Call 310 = TAC310 <br>Time Slot #1 - Group Call 9999 = Audio Test<br>Time Slot #2 - Group Call 3023 = Ontario<br>Time Slot #2 - Group Call 3022 = Quebec<br>Time Slot #2 - Group Call 3024 = Manitoba <br>Time Slot #2 - Group Call 3026 = Alberta <br>Time Slot #2 - Group Call 3029 = New Brunswick <br>Time Slot #2 - Group Call 3027 = British Columbia<br>Time Slot #2 - Group Call 2 = Local<br><br>You Must Have [ARS] Disabled in Your Radio<br><br>Contact: Doug Howard, VE6CID<br>Contact email:ve6cid@me.com",+5.000,ACTIVE,VE6CID,TS1 TS2
@@ -7407,7 +7410,7 @@ K7LWV,Salem,Oregon,United States,Master,1,145.35000,PNW Digital,44.970237,-123.1
 KE5FSY,Morrilton,Arkansas,United States,Master,1,443.87500,BM,35.135092,-92.850606,312894,TS1-3105 and 9<br>TS2-dynamic,+5.000,ACTIVE,N5DDW,TS1 TS2
 KC7DMF,Culver,Oregon,United States,Master,1,444.42500,BM,44.5255448,-121.2130857,312895,,+5.000,ACTIVE,KC7DMF,TS1 TS2
 KC7DMF,Bend,Oregon,United States,Master,1,147.26000,BM,44.174963,-121.256022,312896,,+0.600,ACTIVE,KC7DMF,TS1 TS2
-KC7DMF,Culver,Oregon,United States,Master,1,147.24000,BM,44.5255448,-121.2130857,312897,,+0.600,ACTIVE,KC7DMF,TS1 TS2
+KC7DMF,Culver,Oregon,United States,Master,1,147.28000,BM,44.5255448,-121.2130857,312897,,+0.600,ACTIVE,KC7DMF,TS1 TS2
 KC7RJK,Eugene,Oregon,United States,Master,1,440.00000,BM,44.0505054,-123.0950506,312898,Western Oregon,+5.0,ACTIVE,KC7RJK,TS1 TS2
 KO4NCX,Ashburn,Virginia,United States,Master,1,447.67500,BM,39.030019100000004,-77.46964646557657,312899,,-5.000,ACTIVE,KO4NCX,TS1 TS2
 WB0YRG,Kansas City,Missouri,United States,Peer,1,927.11250,Brandmesiter,39.100105,-94.5781416,312901,None,-25.000,ACTIVE,W0NQX,Mixed Mode
@@ -11064,7 +11067,7 @@ PY2KNF,SAO PAULO,Sao Paulo,Brazil,Master,1,147.27000,Brandmaister,-23.5505199,-4
 PY5AMZ,UMUARAMA,Parana,Brazil,Master,1,439.75000,BM,-23.74821,-53.31276,724242,,-5.000,ACTIVE,"PY4EI, PY5ID",TS1 TS2
 PY4FT,Lavras,Minas Gerais,Brazil,Master,1,439.70000,DMR+,-21.324725,-45.00891055555556,724243,,-5.000,ACTIVE,PY4CT,TS1 TS2
 PY4GDM,Belo Horizonte,Minas Gerais,Brazil,Master,1,439.15000,BM,-20.01615,-43.98109,724244,,-5.000,ACTIVE,PY4BN,TS1 TS2
-PY2KJH,Duartina,Sao Paulo,Brazil,Master,1,439.15000,BM,0.0,0.0,724245,,-5.000,ACTIVE,PY2IKE,TS1 TS2
+PY2KYV,Duartina,Sao Paulo,Brazil,Master,1,147.06000,BM,-22.3284110,-49.4330400,724245,,-0.600,ACTIVE,PY2IKE,TS1 TS2
 PY3KDA,Sao Leopoldo,Rio Grande do Sul,Brazil,Master,1,439.45000,BM,-29.736780023050382,-51.17170207450812,724246,,-5.000,ACTIVE,PY3NY,TS1 TS2
 PP5CAP,Florianopolis,Santa Catarina,Brazil,Master,1,145.35000,BM,-27.6344,-48.5147,724247,,-0.600,ACTIVE,PP5FMM,TS1 TS2
 PU4ARA,mateus leme,Minas Gerais,Brazil,Master,0,439.79000,DMR,-19.9868979,-44.4286997,724248,,-5.000,ACTIVE,PU4ARA,Mixed Mode
