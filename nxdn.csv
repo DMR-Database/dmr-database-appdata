@@ -317,7 +317,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 325,N6AYF,Steven,La Canada,California,United States
 326,KC7ZIE,Todd,Las Vegas,Nevada,United States
 327,N2NGP,Federico,Fort Lee,New Jersey,United States
-328,KP3AV,Julio,Toa Alta,,Puerto Rico
+328,KP3AV,Julio,Toa Alta,All Regions,Puerto Rico
 329,WB0HTW,Carl,Overland,Missouri,United States
 330,VE2SK,Martin,Sherbrooke,Quebec,Canada
 331,N9WNH,Dan,Columbia City,Indiana,United States
@@ -2829,6 +2829,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2899,GM1KHU,Chris,Insch,Scotland,United Kingdom
 2900,6K2KXA,Moo,Seongnam Si  Bundang Gu,Gyeonggi Province,Korea Republic of
 2901,BH8AGX,Dexie,Chengdu,,China
+2902,CE2FDL,Juan,Quilpue,Valparaiso,Chile
 2903,VA7WPU,Keaton,Langley,British Columbia,Canada
 2904,KO4TXG,Michael,Kernersville,North Carolina,United States
 2906,CA3RSY,Renato,Santiago,Reg.Metr. de Santiago,Chile
@@ -3140,7 +3141,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3219,MW6AWX,Andrew,uk,Wales,United Kingdom
 3220,AA0GP,Tom,North Sioux City,South Dakota,United States
 3221,KO4ZVW,Mark,Richmond Hill,Georgia,United States
-3222,9M2MJH,Mohd,Kroh Perak,East Malaysia,Malaysia
+3222,9M2MJH,Jamel,Kroh Perak,West Malaysia,Malaysia
 3223,E22UYE,Jirasake,Klongluang,Pathum Thani,Thailand
 3224,OK2UQE,Ladislav,Cesky Tesin,Moravian-Silesian Region,Czech Republic
 3225,HS5ORL,จักพงศ์,เมือง,Chiang Mai,Thailand
@@ -6354,7 +6355,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 6498,OK2IT,Jiri,,South Moravian Region,Czech Republic
 6499,SP3TOM,Tomasz,Krzyszkowo,wielkopolskie,Poland
 6500,M6IGE,Stealthkilla,Gloucester,,United Kingdom
-6501,HB9SLK,Michele,Zürich,Zurich,Switzerland
 6502,MW5AAO,Gary,Cardiff,,United Kingdom
 6503,LZ1YTF,Miroslav,Sofia,,Bulgaria
 6504,W9LT,Thomas,Safety Harbor,Florida,United States
@@ -8566,7 +8566,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 8757,KQ4VSA,Christopher,Inverness,Florida,United States
 8758,DG5NFY,Markus,Lkr AB,Bayern,Germany
 8759,N0AKA,Tom,Belleview,Nebraska,United States
-8760,M0DHT,Jorge,Byfleet - Surrey,England,United Kingdom
+8760,M0DHT,Jorge,Byfleet - Surrey - United Kingdom,England,United Kingdom
 8761,KJ4ODU,Terrell,Carrollon,Georgia,United States
 8762,CT7BOT,David,Pedralva,Regiao Norte,Portugal
 8763,DL2DID,Dincho,Berlin,Berlin  Brandenburg,Germany
@@ -13304,7 +13304,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 13584,KK4ZNJ,Lucas,Lawrenceburg,Kentucky,United States
 13585,KB2EDD,Ed,Bellmore,New York,United States
 13587,N2TH,Bernard,East Millstone,New Jersey,United States
-13588,BG9HUF,HE,Lanzhou,Shaanxi Ningxia Gansu Qinghai,China
+13588,BG9HUF,HE,Lanzhou,,China
 13589,4G1IYM,Abraham,Malabon City,National Capital Region,Philippines
 13590,VK5TT,Tony,Adelaide,South Australia,Australia
 13591,KC3YGF,Jeffrey,Middle River,Maryland,United States
@@ -13474,6 +13474,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 13758,W7FDX,Harrison,Turbotville,Pennsylvania,United States
 13759,E76DI,Sanel,Doboj Istok,All Regions,Bosnia and Hercegovina
 13760,SV4FFS,Dimos,Volos,Thessalia,Greece
+13761,TA4UZE,Uzeyir,Nazilli,Aegean Region,Turkiye
 13762,K1BU,Joe,Laconia,New Hampshire,United States
 13763,NC1L,Eugene,Matthews,North Carolina,United States
 13764,IZ0CZW,Giovanni,Monte San Biagio,Lazio  Umbria  Sardinia,Italy
@@ -14576,7 +14577,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 14874,VK3VB,Phil,Cranbourne North Victoria,Victoria,Australia
 14875,G3SBF,Steve,Leicestershire,,United Kingdom
 14876,HP1LDF,Luis,Las Cumbres,Panama,Panama
-14877,HJ5DAY,John,El Dovio  Valle Del Cauca,Valle del Cauca,Colombia
 14878,K9JCM,Jason,Avon,Indiana,United States
 14879,KJ5LUB,Konnor,Sarepta,Louisiana,United States
 14880,ZL2BBR,Peter,Wellington,North Island 1,New Zealand
@@ -18030,7 +18030,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 18367,KB9MVW,Chuck,Wonder Lake,Illinois,United States
 18368,IZ0NJQ,Matteo,Atina,,Italy
 18369,KO6MEZ,Steven,Jackson,California,United States
-18370,KR4QIX,Wayne,Monticello,Florida,United States
+18370,WB4WWB,Wayne,Monticello,Florida,United States
 18371,KJ4MES,James,Grand Ledge,Michigan,United States
 18372,JA2IZU,Fukata-Shu,Toyonaka-Shi Osaka,Kinki,Japan
 18373,JJ2ZAV,DEJIPIKEN,Nabari,Tokai,Japan
@@ -19218,8 +19218,74 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 19557,ZL3TS,Steve,Christchurch,South Island,New Zealand
 19558,KO6ODT,Robert,San Diego,California,United States
 19559,AC0BA,Matthew,Deansboro,New York,United States
+19560,AA3SO,Robert,Youngwood,Pennsylvania,United States
+19561,KE2CQQ,Carlos,Port Jefferson Stati,New York,United States
+19562,N0NKI,Eric,Minneapolis,Minnesota,United States
+19563,DO1VM,Michael,Saarbruecken Ensheim,Rheinland-Pfalz  Saarland,Germany
+19564,KG4MRF,Christopher,Largo,Florida,United States
+19565,EB1R,Angel,oviedo,Asturias,Spain
+19566,W0CSG,Chet,Laramie,Wyoming,United States
+19567,N5ZDV,Joseph,Petal,Mississippi,United States
 19568,KD0NEZ,Barbara,Urbandale,Iowa,United States
 19569,TB2DUS,Selimt,Istanbul,Marmara Region,Turkiye
+19570,YO3SRJ,Sergiu,Bucharest,Bucuresti  Ilfov,Romania
+19571,SP7UTO,Tomasz,Sieradz,łódzkie,Poland
+19572,GD5MUP,Mark,Douglas,Isle of Man,United Kingdom
+19573,DD6VL,Sven,Berlin - Spandau,Berlin  Brandenburg,Germany
+19574,CT7ABP,Pedro,Alcochete,Regiao de Lisboa,Portugal
+19575,KE5UZU,Raymond,England,Arkansas,United States
+19576,IW1DPR,Giuseppe,Torino,Piedmont  Liguria  Aosta,Italy
+19577,KB7MLK,Ronald,The Colony,Texas,United States
+19578,YU4MIZ,Mario,Pancevo,All Regions,Serbia
+19579,KE9CCX,Robert,Kokomo,Indiana,United States
+19580,IU7MZC,Tiziano,Adelfia,Apulia  Basilicata,Italy
+19581,DB9MAT,Mathis,Berlin,,Germany
+19582,VE2CL,Cedric,La Prairie,Quebec,Canada
+19583,VE2ABI,Christopher,Saint Gabriel De Brandon,Quebec,Canada
+19584,M7WUB,Jason,London,England,United Kingdom
+19585,ZS5BR,Brian,Waterfall,Kwazulu-Natal,South Africa
+19586,KR4RBR,Brendan,Springfield,Virginia,United States
+19587,M7HNI,Steve,Evesham,England,United Kingdom
+19588,KE8VKY,Vicky,Lambertville,Michigan,United States
+19589,VE1SK,Stephen,Wellington,Nova Scotia,Canada
+19590,F6HCM,Pascal,MIMIZAN-Plage,Nouvelle-Aquitaine,France
+19591,N9JR,Joseph,Milwaukee,Wisconsin,United States
+19592,F4NPZ,Jean-Christophe,Aimargues,Occitanie,France
+19593,HJ3PPL,Joseluisg,,Cundinamarca,Colombia
+19594,RW3AUK,Sergey,Moscow,All Regions,Russia
+19595,KR4GRW,Graeme,Statesboro,Georgia,United States
+19596,KE2CTG,Paul,Jackson Heights,New York,United States
+19597,KD8LNM,Todd,Houghton,Michigan,United States
+19598,WD5M,David,Rhome,Texas,United States
+19599,TB2TVS,Halil,Amasra,Black Sea Region,Turkiye
+19600,KG4QCR,Emmet,Sarasota,Florida,United States
+19601,DH1KC,Claus,Leverkusen,,Germany
+19602,M0LTN,Alan,Dunstable,,United Kingdom
+19603,PU2MLJ,Jonis,Ribeirao Preto,Sao Paulo,Brazil
+19604,GJ6WRI,Steve,St Peter,Channel Isles,United Kingdom
+19605,SP5QWV,Jaroslaw,Kobylka,,Poland
+19606,KE9AHU,Patrick,Madison,Wisconsin,United States
+19607,K9POP,Jeremy,Colorado Springs,Colorado,United States
+19608,KR4KII,William,Frostproof,Florida,United States
+19609,SA1ODB,Atef,Stenkyrka,Gotland,Sweden
+19610,GI1UPS,Raymond,Derry,Northern Ireland,United Kingdom
+19611,N8PHV,Mel,Punta Gorda,Florida,United States
+19612,KF8FBB,David,Westland,Michigan,United States
+19613,OE3AHU,Walter,Eggendorf im Thale,,Austria
+19614,DG1TAL,Max,Berlin,Berlin  Brandenburg,Germany
+19615,N5STR,Timothy,Lamar,Missouri,United States
+19616,W4KRS,Kris,Fairhope,Alabama,United States
+19617,VE2YUC,Martin,Sorel-Tracy,Quebec,Canada
+19618,KJ5EVH,Paul,Arlington,Texas,United States
+19619,AC3LX,Ronald,Ebensburg,Pennsylvania,United States
+19620,KC1QPB,Andrew,Townsend,Massachusetts,United States
+19621,VE2QMO,Marc-Olivier,Levis,Quebec,Canada
+19622,W2IF,Hugh,Nicholasville,Kentucky,United States
+19623,N6HU,Randy,Soledad,California,United States
+19624,N3EMY,Gary,Ocean City,New Jersey,United States
+19625,KF0ZFX,Tyson,Wahpeton,North Dakota,United States
+19626,N1MMO,Mark,Duncan,South Carolina,United States
+19627,VA2BTQ,Steve,Saint-Lin-Laurentides,Quebec,Canada
 19992,BI3VQK,Liuxin,Taiyuan,Shanxi Hebei Tianjin,China
 19997,BG6QBX,Likun,Huanggang,Henan Hubei Anhui,China
 19998,9W2RAR,Terry,Kuala Lumpur,East Malaysia,Malaysia
