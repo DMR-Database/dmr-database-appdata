@@ -1892,7 +1892,6 @@ GB7WT,Omagh,Northern Ireland,United Kingdom,Peer,1,439.60000,BM,54.5992486,-7.39
 GB7GW,Washington,England,United Kingdom,Master,10,430.81250,SystemX,54.915579,-1.50349,234009,"Multimode Repeater covering Washington & Sunderland areas of NE England. Analogue (CTCSS=103.5), DMR, DSTAR & FUSION.",+7.600,ACTIVE,G7LBU,TS1 TS2
 GB3BW,Wakefield,England,United Kingdom,Master,4,430.81250,YN-DMR,53.6829541,-1.4967286,234010,,+7.600,ACTIVE,M0YDG,TS1 TS2
 GB7BT,Bristol,England,United Kingdom,Peer,3,439.63750,Southwest Cluster,51.4538022,-2.5972985,234011,,-9.0,ACTIVE,G7FBD,Mixed Mode
-GB7HT,Ashington,England,United Kingdom,Peer,10,439.73750,"BM, IPSC2",55.1832364,-1.57027,234012,"BM 2350 Ts2, BM23561 TS1<br>IPSC2 235 TS1",-9.000,ACTIVE,G4NAB,TS1 TS2
 GB7GY,Guernsey,Channel Isles,United Kingdom,Master,5,439.68750,DMR,49.46,-2.5400000,234013,,-9.000,ACTIVE,GU7DAI,TS1 TS2
 GB7GJ,St Helier  Jersey,Channel Isles,United Kingdom,Peer,1,430.90000,BM,49.199722,2.115,234014,GB7GJ Analogue/DMR repeater UHF,+7.6,ACTIVE,GJ8PVL,TS2
 GB7EZ,Solihull,England,United Kingdom,Master,14,439.77500,DMR Plus,52.4130189,-1.7768935,234015,,-9.000,ACTIVE,M0SNR,TS1 TS2
@@ -2053,6 +2052,7 @@ GB7BG,BATHGATW,Scotland,United Kingdom,Peer,1,439.66250,BM,55.896844,-3.631808,2
 GB7BU,Bude,England,United Kingdom,Peer,1,439.62500,SW Cluster,50.82681,-4.507346,234213,,-9.000,ACTIVE,G1BHM,TS1 TS2
 GB7VM,Aylesbury,England,United Kingdom,Peer,3,439.75000,BM,51.88805,-0.818413,234214,TS 1 RAYNET UK TS 2 BM,-9.00,ACTIVE,G0RAS,TS1 TS2
 MB5YN,Wakefield,England,United Kingdom,Master,4,433.12500,YNDMR,53.0,-1.00,234215,,+5.000,ACTIVE,M0YDG,Mixed Mode
+MB5HT,Ashington,England,United Kingdom,Peer,10,430.90000,BM,55.1810000,-1.5465000,234216,None,+7.600,ACTIVE,G4NAB,TS1 TS2
 GB7LJ,Manchester,England,United Kingdom,Master,1,439.67500,TGIF,53.558,-2.286,234217,Repeater under construction<br>Talkgroups TBA,-9.000,ACTIVE,G4FZP,TS1 TS2
 GB7RO,Haslingden,England,United Kingdom,Peer,3,430.26250,IPSC2-FreeSTAR,53.7053270,-2.3119420,234218,"Situated at 1000 ft above Haslingden. Overlooking the Rossendale Valley, Bury, Manchester and beyond.<br>Hoping to improve DMR coverage south of Rossendale, particularly for the North West of England users.",+9.000,ACTIVE,M0LMN,TS1 TS2
 GB3RV,Haslingden,England,United Kingdom,Master,1,145.73750,BM_2341_United_Kingdom,53.7053270,-2.3119420,234219,None,-0.600,ACTIVE,M0LMN,TS2
@@ -8423,7 +8423,7 @@ W5PAA,Cement,Oklahoma,United States,Peer,1,444.40000,BM 3102,34.9320104,-98.1403
 N4RDB,Lawton,Oklahoma,United States,Peer,1,442.00000,Brandmeister,34.6086854,-98.3903305,314028,,+5.000,ACTIVE,N4RDB,TS1 TS2
 AA5KD,Oklahoma City,Oklahoma,United States,Peer,1,444.57500,BM,35.383881,-97.429161,314029,,+5.000,ACTIVE,AA5KD,TS1 TS2
 WX5OU,Broken Arrow,Oklahoma,United States,None,1,443.50000,Brandmeister,36.0525993,-95.7908195,314030,,+5.000,ACTIVE,WX5OU,TS1 TS2
-NG6K,Cedar Hills,Utah,United States,Peer,1,927.96250,AmComm,40.4284970,-111.7561180,314031,Motorola XPR8380,-25.000,ACTIVE,NG6K,TS1 TS2
+NG6K,Cedar Hills,Utah,United States,Peer,1,927.96250,AmComm,40.2594490,-111.6475380,314031,Motorola XPR8380,-25.000,ACTIVE,NG6K,TS1 TS2
 K7VU,Sheridan,Wyoming,United States,Peer,1,449.97500,BM,44.691248,-106.971981,314032,,-5.000,ACTIVE,K7VU,Mixed Mode
 K3OTW,Frankfort,Kentucky,United States,Master,8,442.87500,KentuckyDMR,38.1735,-84.8963,314033,,+5.000,ACTIVE,K3OTW,TS1 TS2
 AA4CD,Los Angeles,California,United States,Peer,1,447.54000,BM,34.227,-118.067,314034,www.papasys.com,-5.000,ACTIVE,AA4CD,TS1 TS2
@@ -9382,7 +9382,7 @@ KD6PAP,Bakersfield,California,United States,Peer,2,443.27500,ATT,35.4010200,-118
 W4BAD,Carolina Beach,North Carolina,United States,Peer,1,444.26250,Brandmeister,36.3120000,-78.9699940,315094,This repeater is part of the 15 repeaters on the Roaming Bad Boy Cluster. Use Color Code 1 Time Slot 2 and Talkgroup 2 on all repeaters. Linked Repeaters See Facebook Group W4BAD DMR CLUSTER for details.<br><br>DO NOT LINK ANY OTHER TALKGROUPS ON SLOT 2 IT IS SETUP FOR ROAMING ONLY !! Do not link to 91 Worldwide or 3100 USA on any of the Repeaters!!,5.000,ACTIVE,"W4BAD, K4MJO",TS1 TS2
 N5EPP,Philadelphia,Mississippi,United States,Peer,1,147.33000,Brandmiester,32.7186000,-89.0900000,315095,None,0.600,ACTIVE,K5NDW,TS2
 KK6X,Fairfield,California,United States,Peer,0,443.40000,Brandmeister,38.2492400,-122.0438800,315096,None,+5.000,ACTIVE,KK6X,TS1 TS2
-NG6K,Layton,Utah,United States,Peer,1,927.26250,AmComm,41.0253890,-111.8379100,315097,None,-25.000,ACTIVE,NG6K,TS1 TS2
+NG6K,Layton,Utah,United States,Peer,1,927.26250,AmComm,41.0253790,-111.8377940,315097,None,-25.000,ACTIVE,NG6K,TS1 TS2
 KK7GKG,Salt Lake City,Utah,United States,Peer,1,447.85000,Brandmeister,40.6596793,-112.2024700,315098,None,-5.000,ACTIVE,"K7JL, KK7GKG",TS1 TS2
 W4RAT,Richmond,Virginia,United States,Peer,1,443.58750,DMRVA,37.5130335,-77.6019806,315101,List of talkgroups at this link: http://www.dmrva.org/talkgroups/<br>See full system information at: http://www.dmrva.org/,+5.000,ACTIVE,"KD4BPZ, KG4PEQ",TS1 TS2
 WX4F,Fancy Gap,North Carolina,United States,Peer,1,443.93750,NC-PRN-,36.6474353,-80.6437257,315102,"Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #1 - Group Call 3 = N. America<br>Time Slot #2 - Group Call 2 = North Carolina/Tennessee<br><br>You Must Have [ARS] Disabled Within Your Radio<br><br>Click here to view the Repeater's Coverage Area (http://24.172.25.174:85/resources/fancy_gap_coverage_map.jpg) <br><br>Contact Name: Gray, WX4F<br><br>Email: grayfulk@embarqmail.com",+5.000,ACTIVE,WX4F,TS1 TS2
@@ -9472,7 +9472,7 @@ KC0AHL,Bismarck,North Dakota,United States,Peer,1,444.65000,RadioID,46.8049100,-
 N2FED,Mount Freedom,New Jersey,United States,Master,1,441.55000,N2FED DMR Master,40.8311800,-74.5349900,315192,"MMDVM Repeater - Multi-Mode<br>DMR TS1 TG 654 (N2FED), TS2 TG 31360 (TRI-STATE)<br>P25 Reflector - N2FED TG 654<br>NXDN Reflector - N2FED TG 654<br>YSF Reflector - US-N2FED 00654<br>XLX Reflector - XLXFED",+5.000,ACTIVE,N2FED,Mixed Mode
 N2FED,Jefferson Twp,New Jersey,United States,Master,7,443.90000,N2FED DMR Master,40.9403000,-74.6129700,315193,None,+5.000,ACTIVE,N2FED,TS1 TS2
 KB0UPW,Saint Paul,Minnesota,United States,Peer,11,442.87500,Brandmeister,45.0219223,-93.0786598,315194,None,+5.000,ACTIVE,KB0UPW,TS1 TS2
-NG6K,Saratoga Springs,Utah,United States,Peer,1,927.01250,AmComm,40.2831760,-111.9374500,315195,None,-25.000,ACTIVE,NG6K,TS1 TS2
+NG6K,Saratoga Springs,Utah,United States,Peer,1,449.25000,AmComm,40.2831760,-111.9374500,315195,None,-5.000,ACTIVE,NG6K,TS1 TS2
 KE2BNX,Wantage,New Jersey,United States,Peer,7,447.82500,Private,41.2460000,-74.5840000,315196,None,-5.000,ACTIVE,KE2BNX,Mixed Mode
 KE2BNX,Wantage,New Jersey,United States,Peer,7,223.46000,Private,41.2460000,-74.5850000,315197,None,+1.600,ACTIVE,KE2BNX,Mixed Mode
 KM4VIQ,Morganton,North Carolina,United States,Peer,1,442.30000,WNC DMR Amateur Radio Group,35.7234635,-81.6084279,315198,None,5.000,ACTIVE,KM4VIQ,TS1
@@ -9841,7 +9841,7 @@ P43ARC,Oranjestad,,Aruba,Peer,1,439.40000,BM,12.48741,-69.94052,363001,Home brew
 P43WST,Oranjestad,All Regions,Aruba,Master,1,448.67500,BM,12.5634514,-70.0515192,363002,TS2 TG363<br>TESTING PHASE,-5.000,ACTIVE,P43P,TS1 TS2
 J73Z,Canefield East,George,Dominica,Peer,1,444.70000,TGIF,15.33185,-61.389351,366001,TS 1 talkgroup : CDARIN 4201<br>TS 2 Talkgroup: TGIF 31665,+5.000,ACTIVE,J73Z,TS1 TS2
 CO9ECC,Cardenas Matanzas,All Regions,Cuba,Peer,1,145.78000,BrandMeister,23.022684,-81.200417,368001,,1.380,ACTIVE,CM5LIC,TS1
-HI6DMM,Azua de Compostela,Azua,Dominican Republic,Peer,1,446.26000,BrandMeister,18.4517443,-70.750141,370002,TG 37030 SKYNET  TS2  static,-5.000,ACTIVE,HI6DMM,TS1
+HI6B,Azua de Compostela,Azua,Dominican Republic,Peer,1,446.26000,BrandMeister,18.4517443,-70.750141,370002,TG 37030 SKYNET  TS2  static,-5.000,ACTIVE,HI6B,TS1
 HI3MAC,Urb Los Alamos Santiago,Santiago,Dominican Republic,Peer,3,443.65000,BrandMeister,19.5146184,-70.6531728,370003,TG 37030 Static On TS2,+5.000,ACTIVE,HI3MAC,1&2
 HI3MAC,Urb Los Alamos Santiago,Santiago,Dominican Republic,Peer,3,147.33000,BrandMeister,19.5146184,-70.6531728,370004,TS2 TG37030 Static,+0.600,ACTIVE,HI3MAC,1&2
 HI3MAC,Tenares Sanfrancisco,Duarte,Dominican Republic,40k,3,448.09000,BrandMeister,0.0,0.0,370005,,-5.000,ACTIVE,HI3MAC,1&2

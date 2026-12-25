@@ -1892,7 +1892,6 @@ GB7WT,Omagh,Northern Ireland,United Kingdom,Peer,1,439.60000,234008,BM,234008,1,
 GB7GW,Washington,England,United Kingdom,Master,10,430.81250,234009,SystemX,234009,1,"Multimode Repeater covering Washington & Sunderland areas of NE England. Analogue (CTCSS=103.5), DMR, DSTAR & FUSION.",+7.600,G7LBU,TS1 TS2
 GB3BW,Wakefield,England,United Kingdom,Master,4,430.81250,234010,YN-DMR,234010,1,,+7.600,M0YDG,TS1 TS2
 GB7BT,Bristol,England,United Kingdom,Peer,3,439.63750,234011,Southwest Cluster,234011,1,,-9.0,G7FBD,Mixed Mode
-GB7HT,Ashington,England,United Kingdom,Peer,10,439.73750,234012,"BM, IPSC2",234012,1,"BM 2350 Ts2, BM23561 TS1<br>IPSC2 235 TS1",-9.000,G4NAB,TS1 TS2
 GB7GY,Guernsey,Channel Isles,United Kingdom,Master,5,439.68750,234013,DMR,234013,1,,-9.000,GU7DAI,TS1 TS2
 GB7GJ,St Helier  Jersey,Channel Isles,United Kingdom,Peer,1,430.90000,234014,BM,234014,1,GB7GJ Analogue/DMR repeater UHF,+7.6,GJ8PVL,TS2
 GB7EZ,Solihull,England,United Kingdom,Master,14,439.77500,234015,DMR Plus,234015,1,,-9.000,M0SNR,TS1 TS2
@@ -2053,6 +2052,7 @@ GB7BG,BATHGATW,Scotland,United Kingdom,Peer,1,439.66250,234212,BM,234212,1,TG1 2
 GB7BU,Bude,England,United Kingdom,Peer,1,439.62500,234213,SW Cluster,234213,1,,-9.000,G1BHM,TS1 TS2
 GB7VM,Aylesbury,England,United Kingdom,Peer,3,439.75000,234214,BM,234214,1,TS 1 RAYNET UK TS 2 BM,-9.00,G0RAS,TS1 TS2
 MB5YN,Wakefield,England,United Kingdom,Master,4,433.12500,234215,YNDMR,234215,1,,+5.000,M0YDG,Mixed Mode
+MB5HT,Ashington,England,United Kingdom,Peer,10,430.90000,234216,BM,234216,1,None,+7.600,G4NAB,TS1 TS2
 GB7LJ,Manchester,England,United Kingdom,Master,1,439.67500,234217,TGIF,234217,1,Repeater under construction<br>Talkgroups TBA,-9.000,G4FZP,TS1 TS2
 GB7RO,Haslingden,England,United Kingdom,Peer,3,430.26250,234218,IPSC2-FreeSTAR,234218,1,"Situated at 1000 ft above Haslingden. Overlooking the Rossendale Valley, Bury, Manchester and beyond.<br>Hoping to improve DMR coverage south of Rossendale, particularly for the North West of England users.",+9.000,M0LMN,TS1 TS2
 GB3RV,Haslingden,England,United Kingdom,Master,1,145.73750,234219,BM_2341_United_Kingdom,234219,1,None,-0.600,M0LMN,TS2
@@ -9472,7 +9472,7 @@ KC0AHL,Bismarck,North Dakota,United States,Peer,1,444.65000,315191,RadioID,31519
 N2FED,Mount Freedom,New Jersey,United States,Master,1,441.55000,315192,N2FED DMR Master,315192,1,"MMDVM Repeater - Multi-Mode<br>DMR TS1 TG 654 (N2FED), TS2 TG 31360 (TRI-STATE)<br>P25 Reflector - N2FED TG 654<br>NXDN Reflector - N2FED TG 654<br>YSF Reflector - US-N2FED 00654<br>XLX Reflector - XLXFED",+5.000,N2FED,Mixed Mode
 N2FED,Jefferson Twp,New Jersey,United States,Master,7,443.90000,315193,N2FED DMR Master,315193,1,None,+5.000,N2FED,TS1 TS2
 KB0UPW,Saint Paul,Minnesota,United States,Peer,11,442.87500,315194,Brandmeister,315194,1,None,+5.000,KB0UPW,TS1 TS2
-NG6K,Saratoga Springs,Utah,United States,Peer,1,927.01250,315195,AmComm,315195,1,None,-25.000,NG6K,TS1 TS2
+NG6K,Saratoga Springs,Utah,United States,Peer,1,449.25000,315195,AmComm,315195,1,None,-5.000,NG6K,TS1 TS2
 KE2BNX,Wantage,New Jersey,United States,Peer,7,447.82500,315196,Private,315196,1,None,-5.000,KE2BNX,Mixed Mode
 KE2BNX,Wantage,New Jersey,United States,Peer,7,223.46000,315197,Private,315197,1,None,+1.600,KE2BNX,Mixed Mode
 KM4VIQ,Morganton,North Carolina,United States,Peer,1,442.30000,315198,WNC DMR Amateur Radio Group,315198,1,None,5.000,KM4VIQ,TS1
@@ -9841,7 +9841,7 @@ P43ARC,Oranjestad,,Aruba,Peer,1,439.40000,363001,BM,363001,0,Home brew MMDVM rep
 P43WST,Oranjestad,All Regions,Aruba,Master,1,448.67500,363002,BM,363002,0,TS2 TG363<br>TESTING PHASE,-5.000,P43P,TS1 TS2
 J73Z,Canefield East,George,Dominica,Peer,1,444.70000,366001,TGIF,366001,0,TS 1 talkgroup : CDARIN 4201<br>TS 2 Talkgroup: TGIF 31665,+5.000,J73Z,TS1 TS2
 CO9ECC,Cardenas Matanzas,All Regions,Cuba,Peer,1,145.78000,368001,BrandMeister,368001,1,,1.380,CM5LIC,TS1
-HI6DMM,Azua de Compostela,Azua,Dominican Republic,Peer,1,446.26000,370002,BrandMeister,370002,1,TG 37030 SKYNET  TS2  static,-5.000,HI6DMM,TS1
+HI6B,Azua de Compostela,Azua,Dominican Republic,Peer,1,446.26000,370002,BrandMeister,370002,1,TG 37030 SKYNET  TS2  static,-5.000,HI6B,TS1
 HI3MAC,Urb Los Alamos Santiago,Santiago,Dominican Republic,Peer,3,443.65000,370003,BrandMeister,370003,1,TG 37030 Static On TS2,+5.000,HI3MAC,1&2
 HI3MAC,Urb Los Alamos Santiago,Santiago,Dominican Republic,Peer,3,147.33000,370004,BrandMeister,370004,1,TS2 TG37030 Static,+0.600,HI3MAC,1&2
 HI3MAC,Tenares Sanfrancisco,Duarte,Dominican Republic,40k,3,448.09000,370005,BrandMeister,370005,0,,-5.000,HI3MAC,1&2
