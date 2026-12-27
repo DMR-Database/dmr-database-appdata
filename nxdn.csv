@@ -1334,7 +1334,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1364,G0GEP,Graham,Birmingham,England,United Kingdom
 1365,AF4V,James,Elgin,South Carolina,United States
 1366,IK2ZEM,Diego,Merate,,Italy
-1367,DC6RN,Norbert,KÜMMERSBRUCK,Bayern,Germany
+1367,DC6RN,Norbert,Kuemmersbruck,Bayern,Germany
 1368,K9BDW,Brian,Ellsworth,Wisconsin,United States
 1369,CE2IEN,Guillermo,Vina Del Mar,Valparaiso,Chile
 1370,KF0BOE,T,Colorado Springs,Colorado,United States
@@ -2714,7 +2714,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2783,IU1QAA,Andrea,Cameri,Piedmont  Liguria  Aosta,Italy
 2784,SP7TECH,Klub,Lodz,łódzkie,Poland
 2785,MW8KUZ,Mostyn,Cwmbran,Wales,United Kingdom
-2786,VA3BVC,Shan,Ontario,Ontario,Canada
+2786,VA3BVC,Shan,,Ontario,Canada
 2787,DO8PE,Gary,Münster-Sarmsheim,Rheinland-Pfalz  Saarland,Germany
 2788,WQ9V,Kenneth,Brownsville,Texas,United States
 2789,KP4ABR,Amado,Florida,,United States
@@ -8271,7 +8271,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 8454,W4BWB,Barry,Deland,Florida,United States
 8455,K1JGR,Jose,Beaumont,Texas,United States
 8456,W8SJW,Shawn,Keyser,West Virginia,United States
-8457,JN1OLJ,Seiichi,kawasaki,Kanto,Japan
+8457,JN1OLJ,Morikawa,kawasaki,Kanto,Japan
 8458,BH1UGN,Zhang,BeiJing,Beijing,China
 8459,K4SDV,Anton,Youngsville,North Carolina,United States
 8460,K4QXN,Keith,Clover,South Carolina,United States
@@ -12009,6 +12009,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 12262,N3BBF,Abe,Potomac,Maryland,United States
 12263,TA2DLP,Doruk,Istanbul,Marmara Region,Turkiye
 12264,IU5RBY,Francesco,Montevarchi,Tuscany,Italy
+12265,HL5JTB,Hwankwan,Seoul,Seoul,Korea Republic of
 12266,N9DAK,Peter,Corona,New York,United States
 12267,M7GFP,Tony,Shepton Mallet,England,United Kingdom
 12268,PD2ROB,Robert,Lelystad,Flevoland,Netherlands
@@ -18856,7 +18857,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 19194,KJ5RZH,Ricky,Floresville,Texas,United States
 19195,W1SMC,Steven,Weston,Vermont,United States
 19196,ON7VN,Erwin,Boom,Antwerp,Belgium
-19197,AP2RD,Irfan,,,Pakistan
+19197,AP2RD,Irfan,Rawalpindi,All Regions,Pakistan
 19198,KJ4ISQ,Curtis,Atoka,Tennessee,United States
 19199,KO6OJW,Amanda,Thousand Oaks,California,United States
 19200,WD5MHZ,Micheal,Arkoma,Oklahoma,United States
@@ -19235,7 +19236,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 19574,CT7ABP,Pedro,Alcochete,Regiao de Lisboa,Portugal
 19575,KE5UZU,Raymond,England,Arkansas,United States
 19576,IW1DPR,Giuseppe,Torino,Piedmont  Liguria  Aosta,Italy
-19577,KB7MLK,Ronald,The Colony,Texas,United States
+19577,KB7MLK,Ron,The Colony,Texas,United States
 19578,YU4MIZ,Mario,Pancevo,All Regions,Serbia
 19579,KE9CCX,Robert,Kokomo,Indiana,United States
 19580,IU7MZC,Tiziano,Adelfia,Apulia  Basilicata,Italy
@@ -19441,7 +19442,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 19780,W9LW,Jay,Fort Wayne,Indiana,United States
 19781,KJ4DSY,Matt,,Florida,United States
 19782,KF4MWX,Michael,Morganton,North Carolina,United States
-19783,KO4DDV,Dan,Lexington,Kentucky,United States
+19783,KO4DDV,Dan,,Kentucky,United States
 19784,N3UOO,Chad,Red Lion,Pennsylvania,United States
 19785,W0SY,Alan,Haysville,Kansas,United States
 19786,VE2EBM,Eric,Sainte Anne De Sorel,Quebec,Canada
@@ -19520,6 +19521,64 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 19859,PU1JTL,Cicero,Campos Dos Goytacazes,Rio de Janeiro,Brazil
 19860,K0RIB,Mark,Valley Center,Kansas,United States
 19861,N5TKD,Huey,Waggaman,Louisiana,United States
+19862,WA7DJS,Doug,Lynden,Washington,United States
+19863,PU2NHV,Cristian,Sao Paulo,Sao Paulo,Brazil
+19864,VE6RDY,Rudy,Calgary,Alberta,Canada
+19865,KK4PTC,Ali,,Washington,United States
+19866,KB7AWG,Shawn,Las Vegas,Nevada,United States
+19867,KW7JOE,Joseph,Saint Maries,Idaho,United States
+19868,G6NJM,Chris,Southampton,England,United Kingdom
+19869,KD7HGL,Josh,Shoreline,Washington,United States
+19870,SO5WZ,Wojciech,Warszawa,mazowieckie,Poland
+19871,VK3AIL,Joseph,Altona Meadows,Victoria,Australia
+19872,OK4IMK,Martin,Stara Ves,Moravian-Silesian Region,Czech Republic
+19873,F8BUU,Patrice,Mimizan,Nouvelle-Aquitaine,France
+19874,VR2YVK,ison,Tuen Mun,Hong Kong,Hong Kong
+19875,9W2WSB,Shukor,Kuala Nerus,East Malaysia,Malaysia
+19876,TA5WKY,Kirac,ADANA,Mediterranean Region,Turkiye
+19877,I6CGE,Ernesto,Pescara,Marche  Abruzzo,Italy
+19878,SP5TNT,Tomasz,Pruszkow,mazowieckie,Poland
+19879,BH6TJY,Robin,Wuhan Hubei,Henan Hubei Anhui,China
+19880,WA3YER,David,Pittsburgh,Pennsylvania,United States
+19881,PV2PFP,Fabio,Paulinia,Sao Paulo,Brazil
+19882,PY2WFI,Fabio,Santo Andre,Sao Paulo,Brazil
+19883,KR4AMO,Jacob,Woodland,North Carolina,United States
+19884,KC9MLN,Douglas,Merrillville,Indiana,United States
+19885,VA6PB,Peter,Calgary,Alberta,Canada
+19886,KC8CMQ,John,Lewiston,Michigan,United States
+19887,SQ6MNW,Sylwek,Kedzierzyn Kozle,opolskie,Poland
+19888,KJ5PDD,Kelby,Mountain Home,Arkansas,United States
+19889,IU1FJU,Paris,Villaromagnano,Piedmont  Liguria  Aosta,Italy
+19890,SN9GK,Grzegorz,Krakow,małopolskie,Poland
+19891,W7OWL,Jeff,Prairie Grove,Arkansas,United States
+19892,W1BAW,Bruce,Mapleville,Rhode Island,United States
+19893,EA5HJ,Jose,Murcia,,Spain
+19894,KM7JEH,Josh,,,United States
+19895,IZ4HZA,Mauro,Salsomaggiore PR,Emilia-Romagna,Italy
+19896,DB9CR,Christian,Bayreuth,Bayern,Germany
+19897,TB3POP,Ertugrul,Bursa,Black Sea Region,Turkiye
+19898,CN8SNR,Noureddine,OUJDA,All Regions,Morocco
+19899,N9NDS,Brad,Cloverdale,Indiana,United States
+19900,M3LUR,Jonathan,Redcar,England,United Kingdom
+19901,SQ6NCN,Sylwester,Wroclaw,dolnośląskie,Poland
+19902,KR4DSO,Tyler,Tallahassee,Florida,United States
+19903,KC8OCF,Jason,Salem,Ohio,United States
+19904,SP3IPA,Krzysztof,Wolsztyn,wielkopolskie,Poland
+19905,DB3SP,Sebastian,Herzogenrath,Nordrhein-Westfalen,Germany
+19906,CR7BUJ,Angelo,Alcabideche,Regiao de Lisboa,Portugal
+19907,SP8NCG,Tomasz,Lublin,,Poland
+19908,KR4MYC,Kayla,Byron,Georgia,United States
+19909,SP7AW,Artur,Miedziana Gora,świętokrzyskie,Poland
+19910,AB1QL,Felix,,Connecticut,United States
+19911,KF8RM,Richard,Oak Hill,Ohio,United States
+19912,VK2ACX,Dan,Mount Isa,Queensland,Australia
+19913,LU2CPJ,Victor,Ciudad De Buenos Aires,Ciudad de Buenos Aires,Argentina Republic
+19914,KR4OVT,Francis,Lancaster,South Carolina,United States
+19915,NT1M,John,Weeki Wachee,Florida,United States
+19916,M7XIB,Dave,Barnsley,England,United Kingdom
+19917,KE0QQD,Wesley,Hanlontown,Iowa,United States
+19918,W2ASM,Andrew,Brooklyn,New York,United States
+19919,NB2H,Brian,Waretown,New Jersey,United States
 19992,BI3VQK,Liuxin,Taiyuan,Shanxi Hebei Tianjin,China
 19997,BG6QBX,Likun,Huanggang,Henan Hubei Anhui,China
 19998,9W2RAR,Terry,Kuala Lumpur,East Malaysia,Malaysia

@@ -752,7 +752,7 @@ ED7YAU,Gibalbin,Cadiz,Spain,Peer,0,439.35000,214703,BM,214703,1,,-7.600,EA7DYY,T
 ED7ZAE,Granada,Granada,Spain,Peer,1,438.30000,214704,BrandMeister,214704,1,,-7.600,EA7UU,TS1 TS2
 ED7YAF,Los Reales-Estepona,,Spain,,1,438.87500,214705,BM,214705,1,,-7.600,EA7FQB,TS1 TS2
 EA7URV,Velez-Milaga,,Spain,,1,438.75000,214706,BM,214706,1,,-7.600,EB7CSL,TS1 TS2
-ED7ZAK,Granada,,Spain,,1,438.00000,214707,DMR-plus,214707,1,,-7.600,EA7JOE,TS1 TS2
+ED7ZAK,Granada,Granada,Spain,Peer,1,438.00000,214707,DMR-plus,214707,1,,-7.600,EA7JOE,TS1 TS2
 ED7ZAI,Sevilla,,Spain,,1,439.00000,214708,DMR-plus,214708,1,,-7.600,EA7KE,TS1 TS2
 ED7ZAH,ALMERIA,Almeria,Spain,Peer,1,438.42500,214710,Brandmeister,214710,1,,-7.600,EA7BHR,TS1 TS2
 ED7YAV,Puerto Real,Cadiz,Spain,Peer,1,438.95000,214711,DMR-plus,214711,1,,-7.600,EA7DYY,TS1 TS2
@@ -3050,6 +3050,7 @@ SP7FFY,Staszow,witokrzyskie,Poland,Peer,1,440.50000,260075,260,260075,1,None,7.6
 SR8AGA,Domaradz,podkarpackie,Poland,Master,1,439.35000,260076,BM,260076,1,None,-7.600,"SP8SMA, SQ8RFU",TS1 TS2
 SR8UVC,Chotylow,lubelskie,Poland,Master,1,145.77500,260077,BM_2602_Poland,260077,1,None,-0.600,SP8QEO,TS1 TS2
 SR9OJP,Ruda Slaska,lskie,Poland,Master,1,438.98750,260078,BrandMeister,260078,1,None,-7.600,SP9OJP,TS1 TS2
+SR5KBK,Kobylka,mazowieckie,Poland,Peer,5,438.65000,260079,KO02oi,260079,1,None,-7.600,SO5WZ,TS1 TS2
 SR1KG,Kolobrzeg,zachodniopomorskie,Poland,Master,1,439.22500,260101,Brandmeister,260101,1,TG260 TG2601,-7.600,SQ1KW,TS1 TS2
 SR1UVX,Stargard,zachodniopomorskie,Poland,Master,1,439.38750,260102,Brandmeister,260102,1,,-7.600,SQ1GZG,TS1 TS2
 SR1UVH,Uznam Island,zachodniopomorskie,Poland,Master,1,439.02500,260103,Brandmeister,260103,1,,-7.600,SP1WSX,TS1 TS2
@@ -3860,7 +3861,7 @@ DB0RTA,Gilching,Bayern,Germany,Master,1,439.16250,262868,BM,262868,1,,-7.600,DK5
 DB0NOT,Unterhaching,Bayern,Germany,,1,438.33750,262869,None,262869,1,,7.600,DL3RJ,
 DB0TS,Moosbach,Bayern,Germany,Master,1,439.16250,262870,BM,262870,1,,-7.600,DM3TS,TS1 TS2
 DM0ESS,Sonthofen-Allgaeu,Bayern,Germany,Peer,1,439.31250,262871,BM,262871,1,,-7.600,DB7MJ,TS1 TS2
-DB0CJ,Amberg,Bayern,Germany,,1,439.43750,262872,BM,262872,1,,-7.600,DC6RN,TS1 TS2
+DB0CJ,Amberg,Bayern,Germany,Peer,1,439.43750,262872,BM,262872,1,,-7.600,DC6RN,TS1 TS2
 DB0BAY,Schwandorf,Bayern,Germany,,1,438.25000,262873,BM,262873,1,,-7.600,DK5RQ,TS1 TS2
 DB0HOB,Hochries,Bayern,Germany,,1,439.90000,262874,None,262874,1,,-9.400,DB6BD,
 DB0POB,Pobenhausen,Bayern,Germany,Peer,1,439.07500,262875,analog only,262875,1,,-7.600,DH6MBT,Mixed Mode
@@ -3936,7 +3937,7 @@ DB0DE,Kaarst,Nordrhein-Westfalen,Germany,,1,438.07500,263410,None,263410,1,,7.60
 DB0WG,Warstein-Suttrop,Nordrhein-Westfalen,Germany,,1,144.85000,263444,None,263444,1,,0.000,DL3SS,
 DB0ERK,hueckelhoven,Nordrhein-Westfalen,Germany,Master,1,438.83750,263499,BM,263499,1,hckelhoven,-7.600,DG2KCB,TS1 TS2
 DB0HAS,Zeil am Main,Bayern,Germany,,1,439.97500,263801,DMR-plus,263801,1,,-9.400,DG8NCY,TS1 TS2
-DB0AM,Amberg,Bayern,Germany,,1,438.28750,263803,DMR-plus,263803,1,,0.000,DC6RN,TS1 TS2
+DB0AM,Amberg,Bayern,Germany,Master,1,438.28750,263803,DMR-Brandmeister,263803,1,,0.000,DC6RN,TS1 TS2
 DB0BMW,Pentling,Bayern,Germany,,1,438.76250,263804,None,263804,1,,7.600,DL7GA,
 DB0GJ,Marloffstein,Bayern,Germany,Peer,1,439.12500,263805,Brandmeister,263805,1,,-7.600,DL2NEW,TS1 TS2
 DB0PE,Pfoerring,Bayern,Germany,Master,1,438.46250,263810,BM,263810,1,,-7.600,DG2MMK,TS1 TS2
@@ -6067,7 +6068,7 @@ W6CRC,Poway,California,United States,Peer,2,446.05000,311412,DMR-MARC,311412,1,D
 WA4FC,Richmond,Virginia,United States,Peer,1,147.18000,311413,DMRVA,311413,1,List of talkgroups at this link: http://www.dmrva.org/talkgroups/<br><br>See full system information at: http://www.dmrva.org/,+0.600,KD4BPZ,TS1 TS2
 N9UMJ,Bedford,Indiana,United States,Peer,1,442.47500,311415,SIN Network,311415,1,Test Repeater,+5.00,N9UMJ,Mixed Mode
 K6IOK,Rocklin,California,United States,Peer,1,442.52500,311416,BRANDMEISTER,311416,1,This DMR repeater will sometimes be used for CA OES for nets & Testing. Thanks for your patience!,+5.00,AK6OK,TS1 TS2
-WB0VHB,Mt. Pleasant,Iowa,United States,Peer,1,444.52500,311417,Brandmeister,311417,1,,+5.000,WB0VHB,TS1 TS2
+WB0VHB,Mt Pleasant,Iowa,United States,Peer,1,444.52500,311417,Brandmeister,311417,1,,+5.000,WB0VHB,TS1 TS2
 W6FBK,Menlo Park,California,United States,Peer,11,440.90000,311418,BrandMeister,311418,1,,+5.000,W7VAI,TS1 TS2
 N2CID,Hamburg,New York,United States,Peer,1,442.36250,311419,N2CID - DSTAR-DMR,311419,1,,+5.000,N2CID,TS1 TS2
 W1KGK,Plains,Montana,United States,Master,2,444.00000,311420,BrandMeister,311420,1,TS 1 3130  Montana<br>TS 1 31302 mprg2  <br>TS 1 31303 bgv<br>TS 1 3130029 W1kgk<br><br>TS 2  31301 MPRG!<br>,+5.00,W1KGK,TS1 TS2
@@ -6492,7 +6493,7 @@ N9KET,Fenwick Island,Delaware,United States,Peer,2,441.65000,311897,Interstate,3
 KB2CHM,churchville,New York,United States,Peer,1,443.90000,311898,brandmeister,311898,1,,+5.00,KB2CHM,TS1 TS2
 N9BIG,Virden,Illinois,United States,Master,7,443.05000,311899,BM,311899,1,WWW.N9BIG.COM,+5.0,N9BIG,TS1 TS2
 K0HU,Humboldt,Iowa,United States,Peer,1,147.18000,311900,DCI,311900,1,"Time Slot #2 - Group Call 3161 = DMR-MARC World Wide<br>Time Slot #2 - Group Call 3163 = DMR-MARC U.S. / English Speaking Countries<br>Time Slot #1- Group Call 3160 = DCI 1<br>Time Slot #2 - Group Call 3119 = Iowa 2<br><br>Contact Name: Richie Thompson, KHU<br>Email: radiorick@msn.com",+0.600,K0HU,TS1 TS2
-WB0VHB,Mt. Pleasant,Iowa,United States,Peer,1,444.52500,311901,BrandMeister,311901,1,,+5.000,WB0VHB,TS1 TS2
+WB0VHB,Mt Pleasant,Iowa,United States,Peer,1,444.52500,311901,BrandMeister,311901,1,,+5.000,WB0VHB,TS1 TS2
 WA0RJR,Nebraska City,Nebraska,United States,Peer,1,442.80000,311902,DMR-MARC,311902,1,,+5.000,KC0HYI,TS1 TS2
 W0ALO,Waterloo,Iowa,United States,Peer,1,444.90000,311903,DCI,311903,1,,+5.000,W0ALO,TS1 TS2
 NO3R,Vinton,Iowa,United States,Peer,1,442.00000,311904,BrandMeister,311904,1,Demo/test repeater,+5.000,NO3R,TS1 TS2
@@ -6717,7 +6718,7 @@ N6JFO,Pahrump,Nevada,United States,Peer,15,445.02500,312146,BM,312146,1,"PINOY-L
 N6JFO,Santa Ynez,California,United States,Peer,15,447.70000,312147,BM,312147,1,Santa Ynez<br>TG51522<br>TG51505<br><br>,-5.00,N6JFO,TS1 TS2
 WA7DMR,Low Gap,Washington,United States,Peer,1,440.73750,312148,PNWDigital,312148,1,Removed from service per DNR,+5.0000,NO7RF,TS1 TS2
 KB7APU,MMDVM LINK,Oregon,United States,Peer,1,440.63750,312149,OR SAR,312149,1,"OREGON SAR REPEATER--SEE USER GUIDE--WWW.SARDMR.COM<br>TALK GROUPS--TS1  3187 PNW 1, NO QSO, CALLING ONLY<br>3141 OREGON 1, ACTIVATED BY SCHEDULE AND PTT ONLY<br>3153 WASHINGTON 1, PTT SPECIAL USE ONLY<br>3181 LOCAL 1--PRIMARY USE- ALL STATIONS ON THE NETWORK MONITOR LOCAL 1, LINKED WITH ALL REPEATERS<br>9998 PARROT AUDIO READBACK<br>TIME SLOT 2--3166 LOCAL 2, LOCAL REPEATER CHAT, DOES NOT TIE UP ENTIRE NETWORK<br>31771 PNW REGIONAL, ACTIVED BY SCHEDULE ONLY FOR NET<br>3 SEARCH AND RESCUE TALK GROUPS ARE NOT PUBLISHED BUT FOLKS ARE WELCOME TO LISTEN IN.<br>NOTE--NOT A BRANDMEISTER REPEATER.  ONLY USE SUPPORTED TALK GROUPS LISTED HERE.  SYSTEM SUPPORTS MOTOROLA ROAMING ONLY, NO OTHER ROAMING OR APRS SUPPORTED.",+5.00,KB7APU,TS1 TS2
-K0XM,Blue Springs,Missouri,United States,Peer,1,443.45000,312150,HBLink,312150,1,,+5.000,K0XM,TS1 TS2
+K0XM,Blue Springs,Missouri,United States,Peer,1,442.02500,312150,HBLink,312150,1,,+5.000,K0XM,TS1 TS2
 K0XM,Blue Springs,Missouri,United States,Peer,1,441.06250,312151,BM,312151,1,,+5.0,K0XM,TS1 TS2
 N7GV,Green Valley,Arizona,United States,Peer,1,449.37500,312152,BM,312152,1,,-5.000,N7GV,TS1 TS2
 WB9COY,Del Mar,California,United States,Master,1,449.46250,312153,BM,312153,1,"This is a multi mode repeater based on the KI6ZUM MMDVM board.  The repeater is linked to the YSF America network, BM and P25.",-5.000,WB9COY,Mixed Mode
@@ -9499,6 +9500,7 @@ N4DBM,Laurinburg,North Carolina,United States,Peer,1,444.73750,315222,BM,315222,
 KE9CKT,Selby,South Dakota,United States,Peer,1,147.17500,315223,N/A,315223,1,None,+0.600,KE9CKT,Mixed Mode
 K4BLA,Florence,South Carolina,United States,Peer,1,442.30000,315224,Brandmeister,315224,1,None,5.000,K4BLA,TS1 TS2
 KE9EDF,lewistown,Illinois,United States,Peer,11,147.22000,315225,brandmeister,315225,1,None,+0.600,KE9EDF,Mixed Mode
+W5KA,Austin,Texas,United States,Peer,1,145.18000,315226,AARC,315226,1,Run by Austin Amateur Radio Club - austinhams.org,-0.600,W5KA,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,3,145.21000,315301,PNWDigital,315301,1,"Time Slot #1- Group Call 3153 = Washington Statewide 1<br>Time Slot #1- Group Call 3191 = Cascades 1<br><br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: http://www.pnwdigital.net",+2.78,NO7RF,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,0,443.15000,315302,NO7RF,315302,1,Demo/Testing,+5.000,NO7RF,TS1 TS2
 WA7DMR,Couer d Alene,Idaho,United States,Peer,1,440.92500,315303,PNWDigital,315303,1,"Time Slot #1- Group Call 3116 = Idaho Statewide 1<br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: https://pnwdigital.net",+5.000,NO7RF,TS1 TS2
@@ -10171,8 +10173,8 @@ BR8NBI,liupanshui,Sichuan Guizhou Chongqing Yunnan,China,Peer,1,439.75000,460158
 BD1CHL,LANGFANG,Shanxi Hebei Tianjin,China,Master,8,439.52500,460159,,460159,1,None,-8.000,BD1CHL,Mixed Mode
 BR4OP,jiangsu,Shanghai Shandong Jiangsu,China,Master,1,438.08000,460160,4602,460160,1,Network:BrandMeister --Color Code:1 Assigned Linked TS1:46001 TS2:460539 Operator:BD4TGF ID:4608888 Time Slot 1# - Group Call 46001 = China National group Time Slot 2# - Group Call 460539 = LinYi Local groups,-8.000,BD4TGF,TS1 TS2
 BR8RUW,liupanshui,Sichuan Guizhou Chongqing Yunnan,China,Peer,0,147.62500,460161,192.168.1.200,460161,1,None,-3.500,"BH8PPE, BH8QVL",Mixed Mode
-BR8PKZ,liupanshui,Sichuan Guizhou Chongqing Yunnan,China,Master,1,439.95000,460162,192.168.101.53,460162,1,None,-5.000,"BR8PKZ, BH8QVL",Mixed Mode
-BR8QNB,liupanshui,Sichuan Guizhou Chongqing Yunnan,China,Master,1,439.70000,460163,192.168.1.202,460163,1,None,-5.000,"BR8PKZ, BH8QVL, BH8RBW",Mixed Mode
+BR8PKZ,liupanshui,Sichuan Guizhou Chongqing Yunnan,China,Master,1,439.95000,460162,192.168.101.53,460162,1,None,-5.000,"BH8QVL, BH8PPE",Mixed Mode
+BR8QNB,liupanshui,Sichuan Guizhou Chongqing Yunnan,China,Master,1,439.70000,460163,192.168.1.202,460163,1,None,-5.000,BH8QVL,Mixed Mode
 BR2AG,Harbin,Heilongjiang Jilin Liaoning,China,Master,1,145.77500,460206,china telcom,460206,1,,-0.600,BR2AG,TS2
 BR3GG,xilinhaote,Inner Mongolia,China,Peer,2,439.60000,460301,BM,460301,1,460479,-5.000,BG3IZM,TS1 TS2
 BR3OM,Tangshan,Shanxi Hebei Tianjin,China,Peer,8,144.82000,460302,dm,460302,1,,+0.600,BG3MIO,TS2
@@ -10296,7 +10298,7 @@ VK5RWN,Modbury,South Australia,Australia,Master,1,438.90000,505089,VK-DMR Networ
 VK4RAI,Ipswich,Queensland,Australia,Master,1,438.83750,505090,DMR-MARC,505090,1,,-7.00,VK4WIP,TS1 TS2
 VK2RBT,Wyangala Dam,New South Wales,Australia,Peer,1,438.82500,505091,BrandMeister,505091,1,,-7.000,VK2HEY,Mixed Mode
 VK3RLE,Mansfield,Victoria,Australia,Peer,1,438.12500,505093,VK-DMR Network,505093,1,TS 1 - TG 1 = Worldwide Calling (2 min max)<br>TS 1 - TG 5 = VK-DMR Club & Amateur Broadcasts<br>TS 1 - TG 9 = Local Repeater only<br>TS 1 - TG 13 = Worldwide English<br>TS 1 - TG 30 = Jota for VK<br>TS 1 - TG 53 = User Activated for chatting<br>TS 1 - TG 113= User Activated English 1<br>TS 1 - TG 123= User Activated English 2<br>TS 1 - TG 133 = DMR+ USA<br>TS 1 - TG 143 = DMR+ UK<br>TS 1 - TG 153 = DMR+ South Pacific<br>TS 2 - TG 505 = VK DMR Linked repeaters<br>TS 1 - TG 3801 ~ 3808 General Chat<br>TS 1 - TG 3809 = Second TS for chatting<br>TS 1 - TG 3810 = WICEN<br><br>You Must Have [ARS] Disabled Within Your Radio.<br>You Must Have [GPS] Disabled Within Your Radio.<br><br>Contact: Peter Brennan VK3TE<br>Email: VK3TE@bigpond.com,-5.000,VK3TE,TS1 TS2
-VK2ACX,Mount Isa,Queensland,Australia,Master,1,439.12500,505094,test,505094,0,,-7.000,VK2ACX,TS1 TS2
+VK2ACX,Mount Isa,Queensland,Australia,Master,1,439.12500,505094,test,505094,1,,-7.000,VK2ACX,TS1 TS2
 VK3RYN,Yallourn North,Victoria,Australia,Peer,1,146.82500,505095,VK-DMR,505095,1,,-0.600,VK3AJ,TS1 TS2
 VK5RMU,Murray Bridge,South Australia,Australia,Peer,1,438.91250,505096,DMR-MARC,505096,1,505,-7.000,VK5DMR,TS1 TS2
 VK3RME,White Hills,Victoria,Australia,Master,1,439.45000,505097,BM,505097,1,,-9.00,VK3EME,TS1 TS2
