@@ -502,7 +502,7 @@ F1ZDD,Dangolsheim,Alsace,France,Peer,1,430.28750,DMR-plus,48.5564300,7.4575500,2
 F1ZKT,ENTZHEIM,Alsace,France,Peer,1,430.28750,DMR-plus,48.5416600,7.6231600,208406,http://ipsc2fr.radio-amat.fr/ipsc,+9.400,ACTIVE,F4AVI,TS1 TS2
 F1ZMC,Cosnes et Romain,Auvergne-Rhone-Alpes,France,,2,439.90000,DMR-plus,49.52809,5.74874,208409,,-9.400,ACTIVE,F1POQ,TS1 TS2
 F1ZKQ,Villers les Nancy,Grand Est,France,Master,1,439.50000,BM,48.653801,6.109500,208454,,-7.600,ACTIVE,F4GEN,TS1 TS2
-F5ZEE,Vosges du Nord,Auvergne-Rhone-Alpes,France,,1,439.80000,DMR-plus,0.0,0.0,208467,,-9.400,ACTIVE,F4FXL,TS1 TS2
+F5ZEE,Vosges du Nord,Auvergne-Rhone-Alpes,France,Peer,1,439.80000,DMR-plus,48.9786700,7.6151700,208467,,-9.400,ACTIVE,F4FXL,TS1 TS2
 F5ZLX,JN38XV,Auvergne-Rhone-Alpes,France,,1,430.52500,DMR-plus,,,208475,,9.400,ACTIVE,F5BLD,TS1 TS2
 F1ZDZ,Haguenau,Auvergne-Rhone-Alpes,France,,1,430.37500,BM,48.7822,7.8667,208490,,9.400,ACTIVE,F4GDL,TS1 TS2
 F5ZLM,Gondreville (54),Auvergne-Rhone-Alpes,France,,1,439.55000,DMR-plus,0.0,0.0,208499,,-7.600,ACTIVE,F5LHJ,TS1 TS2
@@ -1171,7 +1171,7 @@ IR2UDJ,Monte Orfano BS,Lombardy,Italy,Peer,1,430.36250,BM,45.589699,9.951200,222
 IR2UFS,Selva Piana BS,Lombardy,Italy,Peer,1,431.58750,BM,45.619400,10.452600,222294,,+1.600,ACTIVE,IZ2FTR,TS1 TS2
 IR2UFF,Montichiari BS,Lombardy,Italy,Peer,1,431.55000,BM,45.411301,10.399100,222295,,+1.600,ACTIVE,IZ2FTR,TS1 TS2
 IR2UFR,Desenzano BS,Lombardy,Italy,Peer,1,431.52500,BM,45.469840,10.538550,222296,,+1.600,ACTIVE,IZ2FTR,TS1 TS2
-IH9GSM,Pantelleria,Sicily,Italy,Master,1,430.37500,BM,36.7783330,12.0033890,222297,,+1.600,ACTIVE,IH9GSM,TS1 TS2
+IR9ZVX,Pantelleria,Sicily,Italy,Master,1,430.37500,BM,36.7783330,12.0033890,222297,,+1.600,ACTIVE,IH9GSM,TS1 TS2
 IR1ZZI,COCCONATO -AT-,Piedmont / Liguria / Aosta,Italy,Peer,10,430.33750,BM,45.0520,8.0226,222299,,+1.600,ACTIVE,IK1JTD,TS1 TS2
 IR3UJI,Paganella,Veneto / Trentino-AA / Friuli-VG,Italy,Peer,1,430.96250,BM,46.138461,11.041179,222300,,+5.000,ACTIVE,IW3BYL,TS1 TS2
 IK3HHG,Col Visentin,,Italy,Peer,1,430.70000,DMR-plus,46.0561851,12.2823289,222301,,5.000,ACTIVE,IK3HHG,TS1 TS2
@@ -4401,7 +4401,6 @@ VE3XLX,Toronto,Ontario,Canada,Peer,1,146.65500,BrandMeister,43.669991,-79.385590
 VA6EDN,CALGARY,Alberta,Canada,Master,1,445.00000,AREDN,51.143368,-114.176788,302095,Peer into AREDN network,-26.0,ACTIVE,VE6VH,TS2
 VE3STP,Renfrew,Ontario,Canada,Peer,1,147.06000,BrandMeister,45.314729,-76.895139,302096,,-0.600,ACTIVE,VE3EFF,TS1 TS2
 VE7SUN,Delta,British Columbia,Canada,Master,1,440.72500,BrandMeister,49.156921,-122.904900,302097,,+5.000,ACTIVE,VE7ABW,TS1 TS2
-VA6DMR,Red Deer County,Alberta,Canada,Peer,7,145.79000,BrandMeister,52.2453371,-113.849259,302098,"https://brandmeister.network/?page=repeater&id=302098<br><br>Static talkgroups:<br><br>Manitoba 3024, TS1<br>Alberta 3026, TS2<br>Local 9, TS2",+1.615,ACTIVE,VA6SM,TS1 TS2
 VE6AFP,Edmonton,Alberta,Canada,Peer,1,444.37500,DMR-MARC/CAN_TRBO,53.551667,-113.589167,302099,,+5.00,ACTIVE,VE6AFP,TS1 TS2
 VE3GOB,Sudbury,Ontario,Canada,Master,1,444.85000,BrandMeister,46.500387,-81.004512,302100,Analog - Working CTCSS=123.0<br>DMR - Build in progress,+5.000,ACTIVE,VA3TDG,Mixed Mode
 VE1XPR,Springhill,Nova Scotia,Canada,Peer,1,145.29000,CAN-TRBO,45.6486482,-64.0599649,302101,"Time Slot #1 - Group Call 1 = World Wide<br>Time Slot #1 - Group Call 13 = WW English<br>Time Slot #2 - Group Call 11 = WW French<br>Time Slot #1 - Group Call 3 = North America<br>Time Slot #1 - Group Call 302 = Canada <br>Time Slot #1 - Group Call 310 = TAC310 <br>Time Slot #1 - Group Call 9999 = Audio Test<br>Time Slot #2 - Group Call 3023 = Ontario<br>Time Slot #2 - Group Call 3022 = Quebec<br>Time Slot #2 - Group Call 3024 = Manitoba <br>Time Slot #2 - Group Call 3026 = Alberta <br>Time Slot #2 - Group Call 3029 = New Brunswick <br>Time Slot #2 - Group Call 3027 = British Columbia<br>Time Slot #2 - Group Call 3181 = New England<br>Time Slot #2 - Group Call 3123 = Maine Statewide<br>Time Slot #2 - Group Call 2 = Local<br><br>You Must Have [ARS] Disabled in Your Radio<br><br>Contact: Tobie Boutot, VE9XAB<br>Email: mib@rogers.com <br>Website: http://www.nbdmr.com",-0.600,ACTIVE,VE1BXK,TS1 TS2
@@ -4481,7 +4480,6 @@ VE3EU,Hillsburgh,Ontario,Canada,Master,1,444.68750,BM,43.841667,-80.176111,30217
 VA6DRU,Calgary,Alberta,Canada,Master,1,147.42000,TGIF,51.0460954,-114.065465,302180,Hardlinked to the 420 Ham Radio Network,-1.000,ACTIVE,VA6DRU,TS2
 VE7EVS,Qualicum Beach,British Columbia,Canada,Master,1,440.85000,BM,49.3479861,-124.4439409,302181,Club Repeater,+5.000,ACTIVE,VE7EVS,TS1
 VE2SUS,Montreal,Quebec,Canada,Master,1,443.42500,VESUS Internetwork,45.5031824,-73.5698065,302182,TS1= TG3021256<br>TS2=TG302(BM) TG3022(BM) TG3029(BM) TG6969699(parrot) TG4000-4026(XLX969)<br><br>This repeater is linked with 2 others <br>XLX184<br>see www.ve2sus.com for more details.<br>This Repeater Does FM also 88.5,+5.000,ACTIVE,VE2SUS,Mixed Mode
-VA6DMR,Red Deer County,Alberta,Canada,Peer,6,443.66250,BrandMeister,52.1422376,-113.9326087,302183,"https://brandmeister.network/?page=repeater&id=302183<br><br>Static talkgroups:<br><br>Manitoba 3024<br><br>NOTE: This is a P25 repeater with software bridge (P252DMR), which is transcoding P25/DMR. Please access repeater via P25 mode, utilizing your RadioID.net Radio ID. Talkgroup 3024, NAC 6C3.",+5.0000,ACTIVE,VA6SM,TS1 TS2
 VE3DWI,Kitchener,Ontario,Canada,Peer,7,444.53750,dmr-marc,43.427711,-80.521925,302184,,+5.000,ACTIVE,VE3DWI,TS1 TS2
 VE3DJZ,Hamilton,Ontario,Canada,Master,1,443.50000,BM,43.2560802,-79.8728583,302185,,+0.600,ACTIVE,VE3DJZ,TS1 TS2
 VA2REX,Covey Hill,Quebec,Canada,Peer,293,147.31500,P25Link | P25NX,45.0171603,-73.7962499,302186,NAC: 293,+0.600,ACTIVE,VA2WE,Mixed Mode
@@ -4681,7 +4679,7 @@ VE4SLK,Selkirk,Manitoba,Canada,Peer,1,444.15000,Manitoba,50.1449237,-96.829977,3
 VE4DMR,Winnipeg,Manitoba,Canada,Peer,4,443.67500,BrandMeister,49.878900,-97.150560,302402,Time Slot 1 - Group Call 3024 = Manitoba<br>Time Slot 2 - Group Call 9 = Local<br>Time Slot 2 - Group Call 30241 = True North<br>Time Slot 2 - Group Call 31273 = NorthStar,+5.000,ACTIVE,VE4CA,TS1 TS2
 VE4UHF,Steinbach,Manitoba,Canada,Peer,4,444.65000,BrandMeister,49.582893,-96.697037,302403,Time Slot 1 - Group Call 3024 = Manitoba<br>Time Slot 2 - Group Call 9 = Local<br>Time Slot 2 - Group Call 30241 = True North<br>Time Slot 2 - Group Call 31273 = NorthStar,+5.000,ACTIVE,VE4CA,TS1 TS2
 VA4DMR,Falcon Lake,Manitoba,Canada,Peer,4,444.43750,BrandMeister,49.698299,-95.317902,302404,Time Slot 1 - Group Call 3024 = Manitoba<br>Time Slot 2 - Group Call 9 = Local<br>Time Slot 2 - Group Call 30241 = True North<br>Time Slot 2 - Group Call 31273 = NorthStar,+5.000,ACTIVE,VE4CA,TS1 TS2
-VA2XGA,Montreal,Quebec,Canada,Master,1,448.07500,BM,45.5542800,-73.6702600,302405,TS1=TG3022; TS2=Everything else,-5.000,ACTIVE,VE2YMM,TS1 TS2
+VA2XGA,Montreal,Quebec,Canada,Master,1,448.07500,BM,45.5542800,-73.6702600,302405,,-5.000,ACTIVE,VE2YMM,TS1 TS2
 VA2RXP,Notre-dame-du-Mont-Carmel,Quebec,Canada,Peer,1,446.76250,N/A,46.5013000,-72.6363000,302406,None,-5.000,ACTIVE,VA2XB,Mixed Mode
 VA2ORP,Batiscan,Quebec,Canada,Peer,1,442.05000,Brandmeister,46.4979100,-72.2514660,302407,TG8 302245,+5.000,ACTIVE,"VE2IV, VE2NFT",TS1 TS2
 VE3KJN,Inverary,Ontario,Canada,Master,1,442.67500,BM,44.3886,-76.4732,302408,,+5.0,ACTIVE,VE3KJN,TS1 TS2
@@ -5561,7 +5559,7 @@ N0SZ,Canon City,Colorado,United States,Peer,15,438.00000,RMHAM,38.4423644,-105.2
 N0PKT,Colorado Springs,Colorado,United States,Peer,3,442.20000,RMHAM,38.742401,-104.864700,310857,,+5.000,ACTIVE,N0PKT,TS1 TS2
 KO4MZ,Greer,South Carolina,United States,Master,1,145.43000,C Bridge,34.9381361,-82.2272119,310858,,-0.600,ACTIVE,KO4MZ,1 & 2
 KG6TN,San Mateo,California,United States,Master,1,443.92500,None,37.56,-122.33,310859,,+5.000,ACTIVE,KG6TN,1
-WD5EFY,Lufkin,Texas,United States,Peer,9,440.00000,CBridge 2.0,34.3442,-94.7305,310860,,+5.000,ACTIVE,WD5EFY,TS1 & TS2
+WD5EFY,Lufkin,Texas,United States,Peer,9,440.00000,CBridge 2.0,31.3233000,-94.7897000,310860,,+5.000,ACTIVE,WD5EFY,TS1 TS2
 W9YZI,Princeton,Minnesota,United States,master,3,442.50000,brandmister,45.509054,-93.527126,310861,WELCOME TO MY DMR REPEATER  PLEASE ENJOY IT  73 FROM W9YZI <br>,+5.000,ACTIVE,W9YZI,1&2
 KD7HP,Stevensville,Montana,United States,peer,1,449.42500,Brandmeister,46.4725,-114.0755,310862,dynamic,-5,ACTIVE,KD7HP,TS1 TS2
 KH7MS,Lani Kona,Hawaii,United States,Peer,1,145.41000,BrandMeister,19.094498,-155.756092,310863,Static Talkgroups:<br>TG 311551 Hawaii TAC 1 TS 1<br>TG 31153 Hawaii County TS 1<br>TG 310745 Hawaii Tech Net,-0.600,ACTIVE,KH7MS,TS1 TS2
@@ -9998,7 +9996,7 @@ DS1TSY,GURO-GU,Seoul,Korea Republic of,Master,0,433.45000,DMR,37.48619975,126.89
 DS4HKD,jeonnam najudaehogil76-8,Jeonlla Nam Do,Korea Republic of,Peer,4500825,439.50000,bm,0.0,0.0,450039,,+0.6000,ACTIVE,DS4HKD,TS1 TS2
 DS5QDR,Gimhae,KyungSang Nam-Do,Korea Republic of,Master,1,445.00000,BM,35.1667,128.8283,450040,DS5QDR Repeater #1,-5.000,ACTIVE,DS5QDR,TS1 TS2
 DS1TSY,GURO-GU,Seoul,Korea Republic of,Master,1,438.80000,DMR,37.48619975,126.89037652807453,450041,,+5.000,ACTIVE,DS1TSY,TS1
-DS1TWS,Seoul,Seoul,Korea Republic of,Peer,1,438.80000,BM,37.53073485,126.97432813339083,450042,,+5.000,ACTIVE,DS1TWS,TS1 TS2
+DS1TWS,Seoul,Seoul,Korea Republic of,Peer,1,433.50000,BM,37.5161000,126.8626000,450042,,+5.000,ACTIVE,DS1TWS,TS1 TS2
 DS5QDR,Gimhae,KyungSang Nam-Do,Korea Republic of,Master,1,438.60000,BM,35.166,128.828,450043,Local HAM Club Repeater #2,-5.000,ACTIVE,DS5QDR,TS1 TS2
 6K5CMC,ulsan,UlSan Si,Korea Republic of,Master,1,439.30000,BM,0.0,0.0,450044,450<br>450001~450777,-5.000,ACTIVE,6K5CMC,TS1 TS2
 6M0UN,ulsan,UlSan Si,Korea Republic of,Peer,1,439.30000,BM,0.0,0.0,450045,,-5.000,ACTIVE,6K5CMC,TS1 TS2
