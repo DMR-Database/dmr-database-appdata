@@ -16,7 +16,6 @@ KF6YB,El Cajon,California,United States,Master,1,449.90000,110620,Brandmeister,1
 AD1U,SAN JOSE,California,United States,Peer,1,441.82500,110621,PDMR,110621,1,,+5.000,AD1U,TS1 TS2
 W6ELL,Horseshoe Bend,California,United States,Peer,1,446.26000,110622,Brandmeister,110622,1,,-5.000,W6ELL,TS1 TS2
 N6JLY,Glendale,California,United States,None,1,445.68000,110626,None,110626,1,,-5.000,N6PET,Mixed Mode
-K6TZ,Santa Barbara,California,United States,Peer,1,445.48000,110629,BM,110629,1,,-5.000,K6TZ,TS1 TS2
 WB6PQM,WALNUT CREEK,California,United States,Peer,3,927.50000,110630,Brandmeister,110630,1,,-25.000,WB6PQM,TS1 TS2
 WA6JQV,Vacaville,California,United States,None,1,927.38750,110631,BM,110631,1,,-25.000,WA6JQV,TS1
 AB6BP,Mariposa,California,United States,Master,1,442.70000,110632,4852,110632,1,,+5.000,AB6BP,Mixed Mode
@@ -2000,7 +1999,6 @@ GB3WU,Maryport,England,United Kingdom,Master,0,430.98750,234154,cumbriaCQ.com,23
 MB5WP,Wakefield,England,United Kingdom,Master,3,50.76000,234155,YN-DMR,234155,1,,+0.500,M0YDG,TS2
 GB3WP,Wakefield,England,United Kingdom,Master,5,29.66000,234156,YN-DMR,234156,1,,-0.100,M0YDG,TS2
 GB7GK,Keith Morayshire,Scotland,United Kingdom,Peer,1,439.48750,234157,BM,234157,1,23558<br>235405,-9.000,GM0MEM,TS1 TS2
-GB3XB,Manchester,England,United Kingdom,Master,7,144.56200,234158,IPSC2 DMR+ Network,234158,1,Cross Band repeater FM ONLY to start then will be Multimode <br>Not yet active*,+288.237,G1RUN,Mixed Mode
 MB5SX,BARNSLEY,England,United Kingdom,Master,7,430.95000,234159,BM,234159,1,,+7.6,M1LOU,TS1 TS2
 GB3YN,Wakefield,England,United Kingdom,Master,5,430.98750,234160,YorkshireDMR,234160,1,,+7.600,M0YDG,TS1 TS2
 MB5DV,Leeds,England,United Kingdom,Master,2,432.80000,234161,FreeDMR+DVS Phoenix,234161,1,"FreeDMR TG23450 Yorkshire Net on TS1, TG23556 XFN on TS2, DVSPh 860 on TS2, DVSPh 820 on TS2",-0.600,M0VOB,TS1 TS2
@@ -2333,7 +2331,7 @@ OZ9RTD,Aabenraa,Syddanmark,Denmark,,13,434.75000,238332,DMR-plus,238332,1,,2.000
 OZ8REC,Esbjerg,Syddanmark,Denmark,Peer,13,434.66250,238333,DMR-plus,238333,1,Time Slot # 1 - Group Call 238 = DK 238<br>Time Slot # 1 - Group Call 262 = DE 262<br>Time Slot # 2 - Group Call 2386 = QSY 1<br>Time Slot # 2 - Group Call 2387 = QSY 2<br>Time Slot # 2 - Group Call 2387 = DCS004B D-Star DK<br>Time Slot # 2 - Group Call 4703 = Syddanmark,-2.000,OZ1LNI,TS1 TS2
 OZ2RJG,Jegum Ferieland,Syddanmark,Denmark,,12,434.58750,238350,None,238350,1,,-2.000,OZ1LDO,TS1 TS2
 OZ3REP,Oedis Tower,Midtjylland,Denmark,,13,432.62500,238384,None,238384,0,,-2.000,OZ5WU,TS1 TS2
-OZ4DMR,Herlev,Hovedstaden,Denmark,Master,0,434.00000,238400,DMR-plus,238400,0,,0.000,OZ3MAJ,TS1 TS2
+OZ4DMR,Herlev,Hovedstaden,Denmark,Master,0,434.00000,238400,DMR-plus,238400,1,,0.000,OZ3MAJ,TS1 TS2
 OZ8DMR,Farum,,Denmark,Peer,4,434.76250,238401,DMR-plus,238401,0,,-2.000,OZ8ABB,TS1 TS2
 OZ7DMR,Vejby,Hovedstaden,Denmark,Peer,4,434.75000,238402,DMR-plus,238402,1,,-2.000,OZ8ABB,TS1 TS2
 OZ8HYT,Humlebaek,Hovedstaden,Denmark,,9,434.68750,238403,BM,238403,1,,-2.000,OZ8D,TS1 TS2
@@ -2361,7 +2359,7 @@ OZ6REC,Regstrup,,Denmark,Peer,5,434.65000,238501,DMR-plus,238501,0,,-2.000,OZ1BC
 OZ3DMR,Nykoebing TEST,Sjaelland,Denmark,Peer,5,434.76250,238502,DMR-plus,238502,0,,-2.000,OZ5X,TS1 TS2
 OZ0DMR,Ebberup Sj.,Sjaelland,Denmark,Peer,5,434.73750,238504,DMR-plus,238504,0,,-2.000,OZ1BCG,TS1 TS2
 OZ5DMR,Sengeloese Test,Hovedstaden,Denmark,Peer,5,434.70000,238505,DMR-plus,238505,1,,-2.000,OZ1BZJ,TS1 TS2
-OZ2REN,STEVNS,Sjaelland,Denmark,,5,434.80000,238506,DMR-plus,238506,1,,-2.000,OZ3MAJ,TS1 TS2
+OZ2REN,STEVNS,Sjaelland,Denmark,Master,5,434.80000,238506,DMR-plus,238506,1,,-2.000,OZ3MAJ,TS1 TS2
 OZ25REQ,Bandholm,Sjaelland,Denmark,,5,434.71250,238510,Motorola,238510,0,,-2.000,OZ1DOX,
 OZ22REQ,Slagelse,Sjaelland,Denmark,,5,434.75000,238511,DMR-plus,238511,1,,-2.000,OZ1DOX,TS1 TS2
 OZ0MOG,Praesoe Landevej 83,Sjaelland,Denmark,,15,434.60000,238512,DMR-plus,238512,1,,-2.000,OZ3AB,TS1 TS2
@@ -2748,7 +2746,6 @@ R0AFJ,,,Russia,,1,0.00000,250001,BM,250001,0,,,R0AFJ,TS1 TS2
 RR9UAA,Kemerovo,All Regions,Russia,Master,1,439.40000,250004,BM,250004,1,"2501, 250942, 250142",-7.600,R9UHI,Mixed Mode
 R0AET,Taejnyy,All Regions,Russia,Peer,1,145.62500,250005,MiniDMR,250005,1,None,-0.600,R0AET,TS1 TS2
 RR0AAA,,,Russia,,1,145.75000,250006,BM,250006,1,,-0.600,R0BB,TS1 TS2
-RU0LA,,,Russia,,1,0.00000,250007,BM,250007,0,,,RU0LA,TS1 TS2
 R0HZ,,,Russia,,1,0.00000,250008,BM,250008,0,,,R0HZ,TS1 TS2
 UB0AGO,,,Russia,,1,0.00000,250009,BM,250009,0,,,UB0AGO,TS1 TS2
 UA0LKX,,,Russia,,1,0.00000,250010,BM,250010,1,,,UA0LKX,TS1 TS2
@@ -2927,6 +2924,7 @@ UR0UUP,Kyiv,,Ukraine,Peer,1,439.10000,255014,BM,255014,1,,-7.600,UZ5DU,TS1 TS2
 UR0TTX,Netishyn,All Regions,Ukraine,Master,1,438.20000,255015,"BM, TGIF Network",255015,1,PSC Network: BM - Color Code:1 - Assigned: - TS Linked:TS1 TS2 - Operator: UR5TNF<br>Time Slot #1Group Call 9 = Local<br>Time Slot #2 Group Call =  2555,-7.6,UR5TNF,TS1 TS2
 UR0UUJ,Kyiv,All Regions,Ukraine,Master,1,439.02500,255016,BM,255016,1,"R-85 Kyiv<br>25501, 255, TG 9",-7.6,UT3USZ,Mixed Mode
 UR4QWW,Zaporizhzhya,All Regions,Ukraine,Peer,1,439.37500,255017,Brandmeister,255017,1,None,6.500,"UR4QWW, UR3QKC",TS1 TS2
+UR0UAJ,Kyiv,All Regions,Ukraine,Master,1,439.15000,255018,BM,255018,1,None,-7.600,UT3USZ,Mixed Mode
 UR0VAB,kro,All Regions,Ukraine,Peer,1,438.97500,255255,not,255255,1,,-7.600,"UT0VA, UR0VS",TS1 TS2
 UR0UUT,KO50ID,,Ukraine,,1,438.97500,255264,None,255264,1,,-7.600,UR4UPB,
 UR0EUF,Kiev,,Ukraine,,1,439.00000,255310,BM,255310,1,,-7.600,UZ5DU,TS1 TS2
@@ -3021,7 +3019,7 @@ SR8Y,Rzeszow,podkarpackie,Poland,Peer,8,145.65000,260046,BM,260046,1,,-0.600,SP8
 SR9OMP,Cieszyn,lskie,Poland,Master,1,438.93750,260047,Brandmeister,260047,1,,-7.600,SQ9NOO,TS1 TS2
 SR6MI,Milkowice,dolnolskie,Poland,Master,1,438.15000,260048,"BM,TGIF,ADN",260048,1,"BM<br>TS2 26067 26068<br>TGIF<br>TS1 26066<br>TS2 26067<br>ADN<br>TS2 26066, 26067",-7.6,SP6AW,TS1 TS2
 SR3DKA,Kalisz,wielkopolskie,Poland,Master,1,438.40000,260049,"Brandmeister, BM",260049,1,DMR::D-STAR::C4FM/Fusion,-7.600,SP3VZT,TS1 TS2
-SR9PSD,Pszw,lskie,Poland,Master,9,439.31250,260050,BM,260050,1,,-7.600,SQ9DIQ,TS1 TS2
+SR9PSD,Pszow,lskie,Poland,Master,9,439.31250,260050,BM,260050,1,,-7.600,SQ9DIQ,TS1 TS2
 SR2GG,Szubin,kujawsko-pomorskie,Poland,Master,12,439.90000,260051,BM,260051,1,,-9.400,SP2GG,TS1 TS2
 SR9GLC,Gliwice,lskie,Poland,Master,1,439.22500,260052,Bramdmeister,260052,1,260,-7.600,SP9GWP,TS1 TS2
 SR3OW,Ostrow Wlkp,wielkopolskie,Poland,Peer,1,439.05000,260053,Bramdmeister,260053,1,,-7.600,SP3OW,TS1 TS2
@@ -5133,7 +5131,7 @@ KC8BPE,Delaware,Ohio,United States,Peer,1,442.13750,310385,Brandmeister,310385,1
 KD9LUJ,Crystal Falls,Michigan,United States,Peer,9,434.35000,310386,Brandmeister,310386,1,Rule The World,+5.000,WA8OOM,TS1 TS2
 W4JEW,Atlanta,Georgia,United States,Master,1,440.92500,310387,Ham Digital,310387,1,,+5.00,W4JEW,TS2
 N1CIV,Norwich,Vermont,United States,Peer,7,145.13000,310388,BrandMeister,310388,1,"TS2 TG9 Local<br>TS1, TG313324 GMARS 2<br>TS1, TG3150 VT Statewide<br><br>http://www.wx1nh.us",-0.600,N1CIV,TS1 TS2
-KC1KPC,Machias,Maine,United States,Peer,1,444.50000,310389,IPSC2 XLX,310389,0,,+5.00,KC1JUP,1
+KC1KPC,Machias,Maine,United States,Peer,1,444.50000,310389,IPSC2 XLX,310389,0,,+5.00,"KC1JUP, W1BSB",Mixed Mode
 WW8TF,Rittman,Ohio,United States,Peer,1,442.37500,310390,Brandmeister,310390,1,"Low profile repeater, coverage about 10 mile radius from Rittman OH. Multi-mode digital.",+5.000,WW8TF,TS1 TS2
 W9LP,Naples,Florida,United States,Peer,1,442.67500,310391,BrandMeister,310391,1,,+5.000,W9LP,TS1 TS2
 KB7APU,Colton- GOAT MTN,Oregon,United States,Peer,1,927.15000,310392,OR SAR,310392,1,"Open use 900 meg repeater, for info go to www.sardmr.com",-25.000,KB7APU,TS1 TS2
@@ -7488,7 +7486,6 @@ WA7U,Bozeman,Montana,United States,Peer,1,447.95000,313012,Brandmeister,313012,1
 KL7JGS,Bozeman,Montana,United States,Master,1,448.35000,313013,Brandmeister,313013,1,,-5.000,KL7JGS,Mixed Mode
 KL7JGS,Bozeman,Montana,United States,Peer,1,444.10000,313014,Brandmeister,313014,1,,+5.000,KL7JGS,Mixed Mode
 NW7RG,BOULDER,Montana,United States,Master,1,443.62500,313015,Brandmeister,313015,1,,+5.000,KC7MRQ,TS1 TS2
-KC8VJK,Gallipolis,Ohio,United States,Peer,7,444.11250,313016,BM,313016,1,,+5.000,KC8VJK,TS1 TS2
 KL7JGS,Big Sky,Montana,United States,Peer,1,447.00000,313017,Brandmeister,313017,1,,-5.000,KL7JGS,Mixed Mode
 AE7NZ,Butte,Montana,United States,Peer,1,444.00000,313018,Brandmeister,313018,1,,+5.000,KL7JGS,Mixed Mode
 NE7AL,Bigfork,Montana,United States,Peer,1,444.32500,313019,Brandmeister,313019,1,,+5.000,NE7AL,TS1 TS2
@@ -9483,6 +9480,7 @@ KE9EDF,lewistown,Illinois,United States,Peer,11,147.22000,315225,brandmeister,31
 W5KA,Austin,Texas,United States,Peer,1,145.18000,315226,AARC,315226,1,Run by Austin Amateur Radio Club - austinhams.org,-0.600,W5KA,TS1 TS2
 N5BDJ,Houston,Texas,United States,Master,0,443.12500,315227,BM,315227,1,,5.000,N5BDJ,TS1 TS2
 N4LLY,Hixson,Tennessee,United States,Peer,1,440.67500,315228,tgif,315228,1,None,+5.000,N4LLY,TS2
+K6TZ,Santa Barbara,California,United States,Peer,1,445.48000,315229,BM,315229,1,,-5.000,K6TZ,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,3,145.21000,315301,PNWDigital,315301,1,"Time Slot #1- Group Call 3153 = Washington Statewide 1<br>Time Slot #1- Group Call 3191 = Cascades 1<br><br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: http://www.pnwdigital.net",+2.78,NO7RF,TS1 TS2
 NO7RF,Mazama,Washington,United States,Peer,0,443.15000,315302,NO7RF,315302,1,Demo/Testing,+5.000,NO7RF,TS1 TS2
 WA7DMR,Couer d Alene,Idaho,United States,Peer,1,440.92500,315303,PNWDigital,315303,1,"Time Slot #1- Group Call 3116 = Idaho Statewide 1<br><br>Contact Name: Mike, NO7RF<br>Email: no7rf@pnwdigital.net<br><br>Website: https://pnwdigital.net",+5.000,NO7RF,TS1 TS2
