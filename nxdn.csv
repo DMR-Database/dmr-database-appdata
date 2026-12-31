@@ -1449,6 +1449,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1482,IZ8DQG,Enzo,Battipaglia,,Italy
 1483,KB7SIK,Ryan,Deary,Idaho,United States
 1484,PY2FG,Wladimir,SP,Sao Paulo,Brazil
+1485,KR1RRC,Richard,Cross Junction,Virginia,United States
 1486,KL3IT,Takeshi,Wasilla,Alaska,United States
 1487,KF5ZSR,Benjamin,New Iberia,Louisiana,United States
 1488,G4YKJ,Graham,Ipswich,England,United Kingdom
@@ -2795,7 +2796,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2864,W4AMA,Adam,Attalla,Alabama,United States
 2865,K9PWZ,David,San Jose,California,United States
 2866,BI6MWQ,Liu,Henanshengzhengzhou,Henan Hubei Anhui,China
-2867,DS1MGO,David,Seoul,Seoul,Korea Republic of
+2867,DS1MGO,James,Seoul,Seoul,Korea Republic of
 2868,KD2VXU,Nick,Oxford,Pennsylvania,United States
 2869,KD8ZER,Robert,Walled Lake,Michigan,United States
 2870,IT9CCU,Carmelo,Ispica Ragusa,Sicily,Italy
@@ -11349,7 +11350,6 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 11588,KN4TGV,STEFANOS,SAINT AUGUSTINE,Florida,United States
 11589,M7JPY,Jason,Somerton,England,United Kingdom
 11590,WA5AUX,Harris County Auxiliary Communications,Tomball,Texas,United States
-11591,KE8FOH,Ornan,Mason,Michigan,United States
 11592,JP1HBT,Riri,Kofu,Kanto,Japan
 11593,M0RTO,Paul,Scotland,Scotland,United Kingdom
 11594,GM4AOR,Ken,Killiecrankie,Scotland,United Kingdom
@@ -11776,7 +11776,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 12028,F4EWG,Durquety,Robert,Nouvelle-Aquitaine,France
 12029,2E0NXK,Gary,MILTON KEYNES,England,United Kingdom
 12030,SP5BOM,Tomasz,Warszawa,mazowieckie,Poland
-12031,VE3ILN,Jason,Orangeville,Ontario,Canada
+12031,VE3TYG,Jason,Orangeville,Ontario,Canada
 12032,NG6D,Bruce,Nipomo,California,United States
 12033,KJ3C,Robert,Ormond Beach,Florida,United States
 12034,EA7LNK,Jose,HUELVA,Huelva,Spain
@@ -12767,7 +12767,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 13036,SP5WSL,Janusz,Warszawa,mazowieckie,Poland
 13037,DV3FLG,Argien,Arayat  Pampanga,Central Luzon,Philippines
 13038,N4FRL,Ferrell,Cumming,Georgia,United States
-13039,W5CPU,Shane,Albuquerque,New Mexico,United States
+13039,N5DC,Shane,Albuquerque,New Mexico,United States
 13040,F6BAZ,Henri,PIBLANGE,,France
 13041,E25VDV,Phukhan,Thailand,Ubon Ratchathani,Thailand
 13042,LA6CDA,Jon,Kongsberg,Buskerud,Norway
@@ -17568,7 +17568,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 17908,TA2UHL,Abdulhalim,Sakarya,Marmara Region,Turkiye
 17909,SP3ADA,Adrianna,Gniezno,wielkopolskie,Poland
 17910,KD2TOO,Glenn,Brentwood,New York,United States
-17911,KP4LB,Luis,West Springfield,Massachusetts,Puerto Rico
+17911,KP4LB,Luis,Springfield,,Puerto Rico
 17912,VA4GUN,Joeseph,Rosebrook,Manitoba,Canada
 17913,EB7BSZ,Juan,Alcala La Real,Jaen,Spain
 17914,KM7DZR,Nathan,Ridgefield,Washington,United States
@@ -19478,7 +19478,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 19822,IW1GJH,Pietro,,Piedmont  Liguria  Aosta,Italy
 19823,KB9NWU,Dean,Three Rivers,Michigan,United States
 19824,PA0LUB,Ton,Wilnis,,Netherlands
-19825,KG0AGC,Mark,Sioux Falls,South Dakota,United States
+19825,W0VEL,Mark,Sioux Falls,South Dakota,United States
 19826,VA7HOA,Aarron,Burnaby,British Columbia,Canada
 19827,KJ5SYT,Jeffrey,Saint George,Louisiana,United States
 19828,CD3MYE,Gabriel,Curico,Maule,Chile
@@ -19689,7 +19689,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 20034,VO1BBQ,Stephen,,Newfoundland,Canada
 20035,IU5FFO,Steppenwolfe,Firenze,,Italy
 20036,KK7ZZN,Troy,Rigby,Idaho,United States
-20037,R6OJK,Igor,,All Regions,Russia
+20037,R6OJK,Igor,Donetsk,,Russia
 20038,IU3POA,Alberto,Venezia,Veneto  Trentino-AA  Friuli-VG,Italy
 20039,KE9GVI,Patrick,Savanna,Illinois,United States
 20040,TA3NHM,Huseyin,Manisa,Aegean Region,Turkiye
@@ -19697,7 +19697,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 20042,F4MOZ,Eric,Choisy,Auvergne-Rhone-Alpes,France
 20043,K2BRY,Justin,Santa Ana,California,United States
 20044,TA5YER,Yusuf,Konya,Central Anatolia Region,Turkiye
-20045,VK4DEV,David,Wodonga,Victoria,Australia
+20045,VK4DEV,David,Brisbane,Queensland,Australia
 20046,KD7YQT,Scott,Buckley,Washington,United States
 20047,VA7NMD,JPPhaneuf,Chilliwack,British Columbia,Canada
 20048,KE0OHF,Robert,Grand Junction,Colorado,United States
@@ -19808,8 +19808,63 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 20153,W4LDS,Luis,Palm Beach Gardens,Florida,United States
 20154,KJ4QOG,Christopher,Senoia,Georgia,United States
 20155,KD9RSE,Roy,Flossmoor,Illinois,United States
+20156,KY4RTL,Ricky,Pikeville,Kentucky,United States
+20157,K4NEV,Jim,Sparks,Nevada,United States
+20158,K4HSM,Greg,Knoxville,Tennessee,United States
 20159,DL1HQN,Martin,Grosskugel,,Germany
+20160,CA4JBI,Juanca,Talca,Maule,Chile
+20161,W8JAY,Jay,Glenview,Illinois,United States
+20162,KR4HDA,Andres,Lilburn,Georgia,United States
+20163,VK5POC,Peter,Aldinga Beach,South Australia,Australia
+20164,W8FRD,Fred,Columbus,Ohio,United States
+20165,KC8DSZ,Jason,Rittman,Ohio,United States
+20166,EA4ETX,Jose,MADRID,Madrid,Spain
+20167,KB5EDB,David,San Angelo,Texas,United States
+20168,EA5SW,Jose,Valencia,Valencia,Spain
+20169,SQ9HZY,Michal,Jastrzebie-Zdroj,śląskie,Poland
+20170,G0LZX,Ricky,Liverpool,England,United Kingdom
+20171,G7ISD,Carlo,Chichester,England,United Kingdom
+20172,G7CIY,Keith,Woodbridge,,United Kingdom
+20173,YD8BGE,Suherman,Soppeng,Sulawesi Selatan,Indonesia
+20174,KE8JNH,Douglas,Rittman,Ohio,United States
+20175,N8NCR,Nolan,Beech Creek,Pennsylvania,United States
+20176,EA5KDB,Francisco,Alcoy,Alicante,Spain
+20177,KR4BGU,Maxim,Charlotte,North Carolina,United States
+20178,R6LMZ,Valentin,Rostov-na-Donu,,Russia
+20179,N9HQ,Kenneth,West Chicago,Illinois,United States
+20180,WA1KEN,Adam,Baytown,Texas,United States
+20181,N4YKN,Chad,Winter Haven,Florida,United States
+20182,KO6QOO,Vytas,Los Angeles,California,United States
+20183,SY3FAY,Sotiris,Patras,Peloponnisos,Greece
+20184,ES5DOG,Siim,Tartu MK,All Regions,Estonia
+20185,TA1TS,Fatih,Istanbul,Marmara Region,Turkiye
+20186,SP3TEJ,Krzysztof,Poznan,wielkopolskie,Poland
+20187,SQ8AQO,Jacek,Skrzyszow,podkarpackie,Poland
+20188,W7HVJ,Jeff,Yamhill,Oregon,United States
+20189,WA1CXF,Bradford,Reading,Massachusetts,United States
+20190,K5NEV,Brian,Sparks,Nevada,United States
+20191,KE5EUA,Michael,Baton Rouge,Louisiana,United States
+20192,KB3HAK,Earl,Accokeek,Maryland,United States
+20193,N1TOP,Malcolm,Stratham,New Hampshire,United States
+20194,KD3DVU,Jeffrey,Pittsburgh,Pennsylvania,United States
+20195,W1YEE,Bill,Newton,Massachusetts,United States
+20196,KJ5FTE,Jeromy,Oklahoma City,Oklahoma,United States
+20197,EB2DST,Bert,,Gipuzkoa,Spain
+20198,RK3AAG,Artem,Moscow,,Russia
+20199,9A7PSK,Kresimir,Bisag,Varaždin,Croatia
+20200,EA5KIP,Antonio,Las Torres De Cotillas,Murcia,Spain
 20202,SQ7LQZ,Ryszard,Ruda,świętokrzyskie,Poland
+20203,AD2Q,Ryan,N Ridgeville,Ohio,United States
+20204,KF8IBC,Aaron,Oberlin,Ohio,United States
+20205,KB5SOD,Bradley,Carrollton,Texas,United States
+20206,IU3UNB,Luciano,Monselice  Pd,Veneto  Trentino-AA  Friuli-VG,Italy
+20207,YD2BET,Ali,Tangerang Selatan,Banten,Indonesia
+20208,N8PNZ,James,Copperhill,Tennessee,United States
+20209,M7OUW,Barry,,England,United Kingdom
+20210,K4AGR,Bobby,Rehobeth,Alabama,United States
+20211,WW7N,James,Nashville,Tennessee,United States
+20212,PY1RV,Vargas,Niteroi,Rio de Janeiro,Brazil
+20213,KQ4OQL,Dalton,Auburn,Kentucky,United States
 20240,KE0NTT,Kevin,Lawrence,Kansas,United States
 20241,JA2MSP,Toshiyuki,Tagata,Tokai,Japan
 20242,SQ8ISH,Adam,Biala Podlaska,lubelskie,Poland

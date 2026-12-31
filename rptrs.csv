@@ -577,7 +577,7 @@ F5ZFV,Jo00sb,,France,,1,430.20000,208925,BM,208925,1,,1.600,F6BGR,TS1 TS2
 F5ZPD,JN16GI,,France,,1,430.37500,208927,DMR-plus,208927,1,,9.400,F5ODK,TS1 TS2
 F1ZWB,Achres,,France,,1,430.12500,208928,DMR-plus,208928,0,,9.400,F4CQA,TS1 TS2
 F5ZPD,JN16GI,,France,,1,430.37500,208929,None,208929,1,,9.400,F5ODK,
-F5ZMB,Feignies,,France,,0,439.50000,208930,BM,208930,1,,-9.400,F5UGX,TS1 TS2
+F5ZMB,Feignies,Hauts-de-France,France,Peer,1,439.50000,208930,BM,208930,1,,-9.400,F5UGX,TS1 TS2
 F5ZKN,THIONVILLE,Grand Est,France,Master,1,438.50000,208931,DMR-MARC,208931,1,,-7.600,F6HJC,TS1
 F1ZJR,MOIRANS-EN-MONTAGNE,,France,,1,430.38750,208939,BM,208939,1,,9.400,F4ALM,TS1 TS2
 F1ZKS,MOIRANS-EN-MONTAGNE,,France,,0,145.70000,208940,BM,208940,1,,-0.600,F4ALM,TS1 TS2
@@ -816,10 +816,8 @@ E79VZA,Zavidovici,All Regions,Bosnia and Hercegovina,Peer,1,145.57500,218008,BM,
 E79DTB,Tesanj,,Bosnia and Hercegovina,,1,438.80000,218009,None,218009,1,,-7.600,E75R,
 E79DPA,Pale Goli Koran,,Bosnia and Hercegovina,,1,438.50000,218010,None,218010,1,,-7.600,E73ZZ,
 E79DBL,Banja Luka,All Regions,Bosnia and Hercegovina,Peer,1,438.27500,218012,BM,218012,1,TS1 218<br>TS2 21810 21812 218012,-7.600,E74BYZ,TS1 TS2
-E79UZE,Zenica,All Regions,Bosnia and Hercegovina,Master,1,438.62500,218013,BM,218013,1,,-7.600,E70BA,TS1 TS2
 E79VTB,Trebinje,All Regions,Bosnia and Hercegovina,Master,1,145.65000,218014,BM,218014,1,,-0.600,E73S,TS1 TS2
 E79XPD,Prijedor,,Bosnia and Hercegovina,Peer,1,438.55000,218015,BM,218015,1,,-7.6,E73EP,TS1 TS2
-E79VZE,Zenica,All Regions,Bosnia and Hercegovina,Master,1,145.62500,218016,BM,218016,1,,-0.600,E70BA,Mixed Mode
 E70DNE,Neum,All Regions,Bosnia and Hercegovina,Master,1,438.42500,218017,BM,218017,1,,-7.600,E77X,TS1 TS2
 E79DBI,Bihac,All Regions,Bosnia and Hercegovina,Peer,1,438.20000,218018,Brandmeister,218018,1,"UHF DMR Repeater in the city of Bihac, Bosnia and Herzegovina.<br>TS1 TG218<br>TS2 TG218037",-7.600,"E73AG, E70BA, E77SKY",TS1 TS2
 E79DME,Medjugorje,All Regions,Bosnia and Hercegovina,Master,1,438.95000,218019,BM,218019,1,,-7.600,E77X,TS1 TS2
@@ -1083,7 +1081,6 @@ IR2CO,Campo dei Fiori,Lombardy,Italy,Peer,1,430.93750,222202,DMR-plus,222202,1,,
 IR2UFH,Gambolo,,Italy,Peer,1,430.13750,222203,IT-DMR-Network,222203,0,,5.000,IK2XYP,TS1 TS2
 IR2UDS,Monte Penice,Lombardy,Italy,Master,1,431.37500,222204,DMR-plus,222204,1,,1.600,IW2MIL,TS1 TS2
 IR2UDM,Valcava,Lombardy,Italy,,1,144.62500,222205,BM,222205,1,,1.363,IW2DCK,TS1 TS2
-IR2UFO,Sulzano,Lombardy,Italy,,1,430.35000,222206,DMR-plus,222206,1,,5.500,IW2KPM,TS1 TS2
 IR2UEW,Almenno S. Salvatore,Lombardy,Italy,,1,431.41250,222207,BM,222207,1,,1.600,IW2DCK,TS1 TS2
 IR2UCS,M. CAMPIONE (BS),Lombardy,Italy,,1,430.25000,222208,BM,222208,1,,1.600,IW2DCK,TS1 TS2
 IR2UED,Valcava  (LC),Lombardy,Italy,,1,431.51250,222209,BM,222209,1,,1.600,IW2DCK,TS1 TS2
@@ -9190,7 +9187,7 @@ W7CRC,Saint George,Utah,United States,Master,3,447.35000,314914,Brandmeister,314
 K7BBR,Woods Cross,Utah,United States,Master,1,447.37500,314915,Brandmeister,314915,1,,-5.000,K7BBR,TS1 TS2
 K4BLA,Whiteville i,North Carolina,United States,Peer,1,442.56250,314916,BM,314916,1,"Please use TS1 for all Brandmeister dynamic talk groups and TS2 for local/regional (31373 NC East Coast and NE4SC Cluster ""Myrtle Link 8"" is locked on TS2).  For more information, visit https://www.qrz.com/db/k4bla",+5.000,K4BLA,TS1 TS2
 KE2BNX,WANTAGE,New Jersey,United States,Peer,7,145.75000,314917,Brandmeister,314917,1,313333,0.000,KE2BNX,TS2
-K7RPT,Menan,Idaho,United States,Peer,1,440.00000,314918,PNW Digital,314918,1,None,+5.000,N7LF,TS1 TS2
+K7RPT,Menan,Idaho,United States,Peer,1,449.30000,314918,PNW Digital,314918,1,None,-5.000,N7LF,TS1 TS2
 K7RPT,Lehi,Utah,United States,Peer,1,445.13750,314919,PNW Digital,314919,1,None,-5.000,N7LF,TS1 TS2
 K9PC,Valparaiso,Indiana,United States,Master,15,442.25000,314920,Brandmeister,314920,1,None,+5.000,"KD9NSC, N9TAX, W9ML",TS1 TS2
 W8OAK,Pontiac,Michigan,United States,Peer,2,146.90000,314921,BM,314921,1,None,-0.600,WW2MI,TS1 TS2
@@ -11159,6 +11156,7 @@ CE2IEN,Vina Del Mar,Valparaiso,Chile,Master,1,145.67500,730038,DMR-MARC,730038,1
 CE4FVS,Rancagua,O'Higgins,Chile,Master,1,433.62500,730039,"BM, FREEDMR",730039,1,"730, 7304, 730911",+5.000,CE4FVS,TS1 TS2
 CA4PGL,morales,O'Higgins,Chile,Master,1,145.70000,730040,BrandMeister,730040,0,,-0.600,CA4PGL,TS1
 CE2GVM,Vina Del Mar,Valparaiso,Chile,Master,1,146.92500,730041,BM,730041,1,,-0.600,CE2GVM,TS1 TS2
+CE1ILI,Iquique,Tarapac,Chile,Peer,1,145.50000,730042,BrandMeister,730042,1,None,-0.600,CE1ILI,TS1
 XQ1KN,Antofagasta,Antofagasta,Chile,Peer,1,145.20000,730043,BM,730043,1,,-0.600,XQ1KN,TS1 TS2
 CE1RCD,Caldera,Atacama,Chile,Master,1,147.19000,730044,BM,730044,0,,+0.600,CE1RCD,TS1 TS2
 CE2RGM,Coquimbo,Coquimbo,Chile,Peer,1,146.94000,730045,BM,730045,1,,-0.600,CE2RGM,TS2
